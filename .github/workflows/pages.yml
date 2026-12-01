@@ -50,6 +50,15 @@ jobs:
           key: radar-data-${{ github.run_id }}
           restore-keys: |
             radar-data-
+      - name: Restore project checkpoint
+        uses: actions/cache/restore@v4
+        with:
+          path: .radar-project-checkpoint/innovation-projects.json
+          key: radar-project-checkpoint-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: |
+            radar-project-checkpoint-
+      - name: Recover newer project data
+        run: node scripts/restore-project-checkpoint.mjs
       - name: Refresh reports
         run: npm run use
         env:
@@ -57,6 +66,16 @@ jobs:
           DEEPSEEK_API_KEY: ${{ secrets.DEEPSEEK_API_KEY }}
           SILICONFLOW_API_KEY: ${{ secrets.SILICONFLOW_API_KEY }}
           DASHSCOPE_API_KEY: ${{ secrets.DASHSCOPE_API_KEY }}
+      # Preserve collection results before deployment. Never checkpoint Feishu send state here.
+      - name: Stage project checkpoint
+        run: |
+          mkdir -p .radar-project-checkpoint
+          cp data/innovation-projects.json .radar-project-checkpoint/innovation-projects.json
+      - name: Save project checkpoint
+        uses: actions/cache/save@v4
+        with:
+          path: .radar-project-checkpoint/innovation-projects.json
+          key: radar-project-checkpoint-${{ github.run_id }}-${{ github.run_attempt }}
       - name: Prepare Pages artifact
         run: npm run pages:prepare
       - name: Configure Pages
@@ -64,9 +83,19 @@ jobs:
         with:
           enablement: true
       - name: Upload Pages artifact
+        id: upload-pages
         uses: actions/upload-pages-artifact@v3
         with:
           path: _site
+      - name: Wait for the uploaded Pages artifact
+        timeout-minutes: 2
+        uses: actions/github-script@ed597411d8f924073f98dfc5c65a23a2325f34cd # v8
+        env:
+          PAGES_ARTIFACT_ID: ${{ steps.upload-pages.outputs.artifact_id }}
+        with:
+          script: |
+            const { waitForUploadedPagesArtifact } = require('./scripts/wait-for-pages-artifact.cjs');
+            await waitForUploadedPagesArtifact(process.env.PAGES_ARTIFACT_ID, core.info);
       - name: Deploy Pages
         id: deployment
         uses: actions/deploy-pages@v4
