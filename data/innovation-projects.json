@@ -1,22 +1,22 @@
 {
-  "generatedAt": "2026-11-30T08:15:43.193Z",
-  "sourceGeneratedAt": "2026-11-30T08:15:36.771Z",
+  "generatedAt": "2026-12-01T10:53:32.795Z",
+  "sourceGeneratedAt": "2026-12-01T10:53:26.401Z",
   "criteriaVersion": 2,
   "stats": {
     "scannedThisRun": 158,
-    "acceptedThisRun": 8,
-    "newThisRun": 0,
-    "projectCount": 125,
+    "acceptedThisRun": 10,
+    "newThisRun": 1,
+    "projectCount": 126,
     "categoryCount": 7,
     "sourceCount": 22,
-    "withImageCount": 110
+    "withImageCount": 111
   },
   "categoryCounts": {
     "专业影像新技术": 41,
     "空间影像与显示": 27,
     "创新光学与传感": 26,
     "智能相机与机器人": 13,
-    "运动影像与航拍": 8,
+    "运动影像与航拍": 9,
     "AI 与计算影像": 6,
     "便携与移动创作": 4
   },
@@ -55,7 +55,7 @@
       ],
       "baseScore": 66,
       "firstSeenAt": "2026-11-27T18:57:07.238Z",
-      "lastSeenAt": "2026-11-30T08:15:43.193Z",
+      "lastSeenAt": "2026-12-01T10:53:32.795Z",
       "imageUrl": "https://static.makuake.com/upload/project/54742/main_54742.png?version=1795779421&amp;width=690&amp;height=388",
       "imageCheckedAt": "2026-11-27T18:57:07.238Z"
     },
@@ -93,9 +93,53 @@
       ],
       "baseScore": 77,
       "firstSeenAt": "2026-11-26T23:50:50.135Z",
-      "lastSeenAt": "2026-11-30T08:15:43.193Z",
+      "lastSeenAt": "2026-12-01T10:53:32.795Z",
       "imageUrl": "https://static.makuake.com/upload/project/54707/main_54707.png?version=1795674317&amp;width=690&amp;height=388",
       "imageCheckedAt": "2026-11-26T23:50:50.135Z"
+    },
+    {
+      "id": "98d8fe82848edf653791c716d1c5c11319e3f90a",
+      "title": "Ruko brings a 1,200-nit touchscreen controller to its latest camera drone",
+      "titleZh": "Ruko brings a 1,200-nit touchscreen controller to its latest camera drone",
+      "summary": "Ruko is giving its F11PRO 2 Plus camera drone a significant controller upgrade, making it easier for pilots to get airborne without relying on a smartphone. The newly launched F11PRO 2 Plus (RC4) combines an integrated 5.5-inch touchscreen remote with 8K still photography, 4K video recording, a three-axis gimbal, and several intelligent flight features. more…",
+      "summaryZh": "Ruko is giving its F11PRO 2 Plus camera drone a significant controller upgrade, making it easier for pilots to get airborne without relying on a smartphone. The newly launched F11PRO 2 Plus (RC4) combines an integrated 5.5-inch touchscreen remote with 8K still photography, 4K video recording, a three-axis gimbal, and several intelligent flight features. more…",
+      "url": "https://dronedj.com/2026/12/01/new-ruko-drone-screen-controller/",
+      "normalizedUrl": "https://dronedj.com/2026/12/01/new-ruko-drone-screen-controller",
+      "publishedAt": "2026-12-01T08:58:18.000Z",
+      "source": {
+        "id": "dronedj",
+        "name": "DroneDJ",
+        "category": "无人机/运动影像",
+        "priority": "P1",
+        "language": "en",
+        "region": "US"
+      },
+      "projectCategory": "运动影像与航拍",
+      "projectStage": "已公布",
+      "projectFormat": "硬件产品",
+      "innovationScore": 81,
+      "innovationReasons": [
+        "模块化工作流"
+      ],
+      "references": [
+        {
+          "title": "Ruko brings a 1,200-nit touchscreen controller to its latest camera drone",
+          "url": "https://dronedj.com/2026/12/01/new-ruko-drone-screen-controller/",
+          "source": "DroneDJ",
+          "publishedAt": "2026-12-01T08:58:18.000Z"
+        },
+        {
+          "title": "Ruko F11PRO 2 Plus (RC4) Drone Introduced – 5.5-Inch 1,200-Nit Controller, and More",
+          "url": "https://www.cined.com/ruko-f11pro-2-plus-rc4-drone-introduced-5-5-inch-1200-nit-controller-and-more/",
+          "source": "CineD",
+          "publishedAt": "2026-11-30T15:00:13.000Z"
+        }
+      ],
+      "baseScore": 81,
+      "firstSeenAt": "2026-12-01T10:53:32.795Z",
+      "lastSeenAt": "2026-12-01T10:53:32.795Z",
+      "imageUrl": "https://dronedj.com/wp-content/uploads/sites/2/2026/12/new-ruko-drone-f11-pro-plus-2-rc4-touchscreen-controller.jpg?quality=82&strip=all&resize=1200,628",
+      "imageCheckedAt": "2026-12-01T10:53:32.795Z"
     },
     {
       "id": "41d5425edb91b16aaf77d8aa408e607a85d616ec",
@@ -721,7 +765,7 @@
       ],
       "baseScore": 81,
       "firstSeenAt": "2026-11-15T01:53:53.293Z",
-      "lastSeenAt": "2026-11-30T08:15:43.193Z",
+      "lastSeenAt": "2026-12-01T10:53:32.795Z",
       "imageUrl": "https://liliputing.com/wp-content/uploads/2026/11/librem-5v2-e1794696405875.jpg",
       "imageCheckedAt": "2026-11-15T01:53:53.293Z"
     },
@@ -1510,7 +1554,7 @@
       ],
       "baseScore": 74,
       "firstSeenAt": "2026-11-04T21:20:28.318Z",
-      "lastSeenAt": "2026-11-30T08:15:43.193Z",
+      "lastSeenAt": "2026-12-01T10:53:32.795Z",
       "imageUrl": "https://liliputing.com/wp-content/uploads/2026/11/featured-another-mini-laptop-for-distraction-free.webp",
       "imageCheckedAt": "2026-11-04T21:20:28.318Z"
     },
@@ -1631,7 +1675,7 @@
       ],
       "baseScore": 73,
       "firstSeenAt": "2026-11-03T02:54:59.857Z",
-      "lastSeenAt": "2026-11-30T08:15:43.193Z",
+      "lastSeenAt": "2026-12-01T10:53:32.795Z",
       "imageUrl": "https://liliputing.com/wp-content/uploads/2026/11/featured-zotacs-new-fanless-wildcat-lake-mini-pc-a.webp",
       "imageCheckedAt": "2026-11-03T02:54:59.857Z"
     },
@@ -2121,7 +2165,7 @@
       ],
       "baseScore": 89,
       "firstSeenAt": "2026-10-28T21:02:49.460Z",
-      "lastSeenAt": "2026-11-30T08:15:43.193Z",
+      "lastSeenAt": "2026-12-01T10:53:32.795Z",
       "imageUrl": "https://liliputing.com/wp-content/uploads/2026/10/featured-gpd-win-mini-ultra-mini-laptop-with-intel.webp",
       "imageCheckedAt": "2026-10-28T21:02:49.460Z"
     },
@@ -4908,7 +4952,7 @@
       ],
       "baseScore": 66,
       "firstSeenAt": "2026-10-27T16:37:49.137Z",
-      "lastSeenAt": "2026-11-30T08:15:43.193Z",
+      "lastSeenAt": "2026-12-01T10:53:32.795Z",
       "imageUrl": "",
       "imageCheckedAt": "2026-10-27T16:37:49.137Z"
     },
@@ -5023,7 +5067,7 @@
       ],
       "baseScore": 85,
       "firstSeenAt": "2026-11-26T23:50:50.135Z",
-      "lastSeenAt": "2026-11-30T08:15:43.193Z",
+      "lastSeenAt": "2026-12-01T10:53:32.795Z",
       "imageUrl": "",
       "imageCheckedAt": "2026-11-26T23:50:50.135Z"
     }
