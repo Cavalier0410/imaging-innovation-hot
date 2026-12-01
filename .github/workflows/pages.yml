@@ -68,6 +68,7 @@ jobs:
           DASHSCOPE_API_KEY: ${{ secrets.DASHSCOPE_API_KEY }}
       # Preserve collection results before deployment. Never checkpoint Feishu send state here.
       - name: Stage project checkpoint
+        id: stage-project-checkpoint
         run: |
           mkdir -p .radar-project-checkpoint
           cp data/innovation-projects.json .radar-project-checkpoint/innovation-projects.json
@@ -106,6 +107,14 @@ jobs:
           FEISHU_WEBHOOK: ${{ secrets.FEISHU_WEBHOOK }}
           FEISHU_SECRET: ${{ secrets.FEISHU_SECRET }}
           FEISHU_SCHEDULED: "1"
+      # Only expose failed publishes to the standalone digest via this recovery path.
+      # Successful/in-progress publishes keep the existing Pages digest fallback.
+      - name: Save failed publish for standalone digest
+        if: ${{ failure() && steps.stage-project-checkpoint.outcome == 'success' }}
+        uses: actions/cache/save@v4
+        with:
+          path: .radar-project-checkpoint/innovation-projects.json
+          key: radar-digest-recovery-${{ github.run_id }}-${{ github.run_attempt }}
       - name: Notify Feishu about failure
         if: failure()
         continue-on-error: true
