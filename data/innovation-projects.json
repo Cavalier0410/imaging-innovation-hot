@@ -1,23 +1,23 @@
 {
-  "generatedAt": "2026-12-01T10:53:32.795Z",
-  "sourceGeneratedAt": "2026-12-01T10:53:26.401Z",
+  "generatedAt": "2026-12-02T08:59:22.043Z",
+  "sourceGeneratedAt": "2026-12-02T08:59:15.490Z",
   "criteriaVersion": 2,
   "stats": {
-    "scannedThisRun": 158,
-    "acceptedThisRun": 10,
-    "newThisRun": 1,
-    "projectCount": 126,
+    "scannedThisRun": 169,
+    "acceptedThisRun": 11,
+    "newThisRun": 2,
+    "projectCount": 128,
     "categoryCount": 7,
     "sourceCount": 22,
-    "withImageCount": 111
+    "withImageCount": 113
   },
   "categoryCounts": {
-    "专业影像新技术": 41,
+    "专业影像新技术": 42,
     "空间影像与显示": 27,
     "创新光学与传感": 26,
     "智能相机与机器人": 13,
     "运动影像与航拍": 9,
-    "AI 与计算影像": 6,
+    "AI 与计算影像": 7,
     "便携与移动创作": 4
   },
   "projects": [
@@ -55,9 +55,48 @@
       ],
       "baseScore": 66,
       "firstSeenAt": "2026-11-27T18:57:07.238Z",
-      "lastSeenAt": "2026-12-01T10:53:32.795Z",
+      "lastSeenAt": "2026-12-02T08:59:22.043Z",
       "imageUrl": "https://static.makuake.com/upload/project/54742/main_54742.png?version=1795779421&amp;width=690&amp;height=388",
       "imageCheckedAt": "2026-11-27T18:57:07.238Z"
+    },
+    {
+      "id": "acf466a0399e5686f6842d98a21b961cefe319db",
+      "title": "滑るも、撮るも。これ1本。スマホ・カメラを装着できる撮影ロッド内蔵スキーポール",
+      "titleZh": "滑るも、撮るも。これ1本。スマホ・カメラを装着できる撮影ロッド内蔵スキーポール",
+      "summary": "「リターン品の配送が完了するまで、異国商会（IKOKU-SHOKAI）はShotPolesの日本における独占販売権を有する正規代理店です。詳細に関しては、ページ下部のリスク＆チャレンジをご確認ください。」 滑るためのスキーポールが、撮るための自撮り棒にもなる。スキーと撮影を1本で楽しめる新しいアウトドアギアです。 スキーポールに、もっと多くの役割を果たしてほしいと思ったことはありませんか？ ShotPolesは、スキーポール、トレッキングポール、自撮り棒などの機能をひとつにまとめた画期的なアウトドアギアです。 普段は通常のスキーポールとして、撮影したいときは内蔵ロッドを伸ばすだけ。 ポール自体に撮影機能を組み込んでいるため、外付けクランプなどの追加パーツも必要ありません。 撮影しないときはロッドを取り外すこともでき、シーンに合わせて使い分けられます。別の自撮り棒を持ち歩く必要がなく、滑走に必要な道具と撮影機能を1本にまとめられます。 セットには、撮影機能付きポール1本と通常のポール1本が付属。 左右に1本ずつ持つ、バランスの取れた使い方ができます。 グリップ上部に内蔵された撮影用ロッドは、最大約60cmまで伸長。 スマートフォンやGoProなどを取り付けて、撮影する位置や角度を自由に変えられます。 自分の滑走シーンをはじめ、仲間との集合写真や雪山の壮大な景色まで。普段の手持ち撮影とは違うアングルから、スキーの臨場感や思い出を映像に残せます。 ポール本体の長さも約94〜135cmの範囲で調整可能。 しっかり固定できるクランプ方式を採用。自分の身長や使いやすい長さに調整し、固定することがきます。 一般的な三脚にも使われる1/4-20UNCを採用。 GoProやInsta360、一般的なカメラはもちろん、スマートフォン用ホルダーや双眼鏡用マウント、スポッティングスコープなど、さまざまな機器を取り付けられます。 お手持ちの撮影機器を活用して、自分好みのスタイルで撮影を楽しめます。 ※機器によっては別売りの対応アダプターが必要です。 本体には、航空機グレードの7075アルミニウム合金を採用。 軽量でありながら高い強度を備え、雪山でのアクティブな使用をしっかり支えます。 カメラポールは約357g、標準ポールは約277gと、軽さにもこだわった設計です。 グリップには、握りやすく滑りにくいフォーム素材を採用。 冒険が激しくなる場面でもしっかりと握れるよう、スキーポールとしての使いやすさにもこだわりました。 標準バスケット、パウダーバスケット、ラバートレッキングパッドが付属。 圧雪されたゲレンデから柔らかい雪まで、さまざまな環境に合わせて付け替える事ができます。 ポールは分解でき、最短約80.6cmまでコンパクトに収納可能。車への積載や旅行にも便利です。交換パーツにも対応し、",
+      "summaryZh": "「リターン品の配送が完了するまで、異国商会（IKOKU-SHOKAI）はShotPolesの日本における独占販売権を有する正規代理店です。詳細に関しては、ページ下部のリスク＆チャレンジをご確認ください。」 滑るためのスキーポールが、撮るための自撮り棒にもなる。スキーと撮影を1本で楽しめる新しいアウトドアギアです。 スキーポールに、もっと多くの役割を果たしてほしいと思ったことはありませんか？ ShotPolesは、スキーポール、トレッキングポール、自撮り棒などの機能をひとつにまとめた画期的なアウトドアギアです。 普段は通常のスキーポールとして、撮影したいときは内蔵ロッドを伸ばすだけ。 ポール自体に撮影機能を組み込んでいるため、外付けクランプなどの追加パーツも必要ありません。 撮影しないときはロッドを取り外すこともでき、シーンに合わせて使い分けられます。別の自撮り棒を持ち歩く必要がなく、滑走に必要な道具と撮影機能を1本にまとめられます。 セットには、撮影機能付きポール1本と通常のポール1本が付属。 左右に1本ずつ持つ、バランスの取れた使い方ができます。 グリップ上部に内蔵された撮影用ロッドは、最大約60cmまで伸長。 スマートフ",
+      "url": "https://www.makuake.com/project/shotpoles/",
+      "normalizedUrl": "https://makuake.com/project/shotpoles",
+      "publishedAt": "2026-12-12T03:00:00.000Z",
+      "source": {
+        "id": "makuake",
+        "name": "Makuake",
+        "category": "众筹/日本",
+        "priority": "P1",
+        "language": "ja",
+        "region": "JP"
+      },
+      "projectCategory": "专业影像新技术",
+      "projectStage": "持续观察",
+      "projectFormat": "硬件产品",
+      "innovationScore": 81,
+      "innovationReasons": [
+        "新视角采集",
+        "新产品形态"
+      ],
+      "references": [
+        {
+          "title": "滑るも、撮るも。これ1本。スマホ・カメラを装着できる撮影ロッド内蔵スキーポール",
+          "url": "https://www.makuake.com/project/shotpoles/",
+          "source": "Makuake",
+          "publishedAt": "2026-12-12T03:00:00.000Z"
+        }
+      ],
+      "baseScore": 81,
+      "firstSeenAt": "2026-12-02T08:59:22.043Z",
+      "lastSeenAt": "2026-12-02T08:59:22.043Z",
+      "imageUrl": "https://static.makuake.com/upload/project/54774/main_54774.jpg?version=1796126058&amp;width=690&amp;height=388",
+      "imageCheckedAt": "2026-12-02T08:59:22.043Z"
     },
     {
       "id": "11e8b76afd167269ad6bef8253ed062b93946f1d",
@@ -93,9 +132,48 @@
       ],
       "baseScore": 77,
       "firstSeenAt": "2026-11-26T23:50:50.135Z",
-      "lastSeenAt": "2026-12-01T10:53:32.795Z",
+      "lastSeenAt": "2026-12-02T08:59:22.043Z",
       "imageUrl": "https://static.makuake.com/upload/project/54707/main_54707.png?version=1795674317&amp;width=690&amp;height=388",
       "imageCheckedAt": "2026-11-26T23:50:50.135Z"
+    },
+    {
+      "id": "dca48690e612e7854566610d22f1115665061de2",
+      "title": "OpenMV Announces Pre-Orders for a New Lidar and Camera Combo — And Quadruples Its Resolution",
+      "titleZh": "OpenMV Announces Pre-Orders for a New Lidar and Camera Combo — And Quadruples Its Resolution",
+      "summary": "A compact neural network running on-device gives STMicro's VL53L9CX lidar sensor a big gain in usable resolution.",
+      "summaryZh": "A compact neural network running on-device gives STMicro's VL53L9CX lidar sensor a big gain in usable resolution.",
+      "url": "https://www.hackster.io/news/openmv-announces-pre-orders-for-a-new-lidar-and-camera-combo-and-quadruples-its-resolution-5ddae87503d8",
+      "normalizedUrl": "https://hackster.io/news/openmv-announces-pre-orders-for-a-new-lidar-and-camera-combo-and-quadruples-its-resolution-5ddae87503d8",
+      "publishedAt": "2026-12-01T16:31:30.000Z",
+      "source": {
+        "id": "hackster",
+        "name": "Hackster News",
+        "category": "新兴产品/创客",
+        "priority": "P1",
+        "language": "en",
+        "region": "Global"
+      },
+      "projectCategory": "AI 与计算影像",
+      "projectStage": "已公布",
+      "projectFormat": "硬件产品",
+      "innovationScore": 86,
+      "innovationReasons": [
+        "AI 影像",
+        "便携形态"
+      ],
+      "references": [
+        {
+          "title": "OpenMV Announces Pre-Orders for a New Lidar and Camera Combo — And Quadruples Its Resolution",
+          "url": "https://www.hackster.io/news/openmv-announces-pre-orders-for-a-new-lidar-and-camera-combo-and-quadruples-its-resolution-5ddae87503d8",
+          "source": "Hackster News",
+          "publishedAt": "2026-12-01T16:31:30.000Z"
+        }
+      ],
+      "baseScore": 86,
+      "firstSeenAt": "2026-12-02T08:59:22.043Z",
+      "lastSeenAt": "2026-12-02T08:59:22.043Z",
+      "imageUrl": "https://hackster.imgix.net/uploads/attachments/2032552/_vmPdGL4Ogv.blob?auto=compress%2Cformat&amp;w=600&amp;h=450&amp;fit=min",
+      "imageCheckedAt": "2026-12-02T08:59:22.043Z"
     },
     {
       "id": "98d8fe82848edf653791c716d1c5c11319e3f90a",
@@ -137,7 +215,7 @@
       ],
       "baseScore": 81,
       "firstSeenAt": "2026-12-01T10:53:32.795Z",
-      "lastSeenAt": "2026-12-01T10:53:32.795Z",
+      "lastSeenAt": "2026-12-02T08:59:22.043Z",
       "imageUrl": "https://dronedj.com/wp-content/uploads/sites/2/2026/12/new-ruko-drone-f11-pro-plus-2-rc4-touchscreen-controller.jpg?quality=82&strip=all&resize=1200,628",
       "imageCheckedAt": "2026-12-01T10:53:32.795Z"
     },
@@ -765,7 +843,7 @@
       ],
       "baseScore": 81,
       "firstSeenAt": "2026-11-15T01:53:53.293Z",
-      "lastSeenAt": "2026-12-01T10:53:32.795Z",
+      "lastSeenAt": "2026-12-02T08:59:22.043Z",
       "imageUrl": "https://liliputing.com/wp-content/uploads/2026/11/librem-5v2-e1794696405875.jpg",
       "imageCheckedAt": "2026-11-15T01:53:53.293Z"
     },
@@ -1554,7 +1632,7 @@
       ],
       "baseScore": 74,
       "firstSeenAt": "2026-11-04T21:20:28.318Z",
-      "lastSeenAt": "2026-12-01T10:53:32.795Z",
+      "lastSeenAt": "2026-12-02T08:59:22.043Z",
       "imageUrl": "https://liliputing.com/wp-content/uploads/2026/11/featured-another-mini-laptop-for-distraction-free.webp",
       "imageCheckedAt": "2026-11-04T21:20:28.318Z"
     },
@@ -1675,7 +1753,7 @@
       ],
       "baseScore": 73,
       "firstSeenAt": "2026-11-03T02:54:59.857Z",
-      "lastSeenAt": "2026-12-01T10:53:32.795Z",
+      "lastSeenAt": "2026-12-02T08:59:22.043Z",
       "imageUrl": "https://liliputing.com/wp-content/uploads/2026/11/featured-zotacs-new-fanless-wildcat-lake-mini-pc-a.webp",
       "imageCheckedAt": "2026-11-03T02:54:59.857Z"
     },
@@ -2165,7 +2243,7 @@
       ],
       "baseScore": 89,
       "firstSeenAt": "2026-10-28T21:02:49.460Z",
-      "lastSeenAt": "2026-12-01T10:53:32.795Z",
+      "lastSeenAt": "2026-12-02T08:59:22.043Z",
       "imageUrl": "https://liliputing.com/wp-content/uploads/2026/10/featured-gpd-win-mini-ultra-mini-laptop-with-intel.webp",
       "imageCheckedAt": "2026-10-28T21:02:49.460Z"
     },
@@ -4952,7 +5030,7 @@
       ],
       "baseScore": 66,
       "firstSeenAt": "2026-10-27T16:37:49.137Z",
-      "lastSeenAt": "2026-12-01T10:53:32.795Z",
+      "lastSeenAt": "2026-12-02T08:59:22.043Z",
       "imageUrl": "",
       "imageCheckedAt": "2026-10-27T16:37:49.137Z"
     },
