@@ -1,18 +1,18 @@
 {
-  "generatedAt": "2026-12-02T08:59:22.043Z",
-  "sourceGeneratedAt": "2026-12-02T08:59:15.490Z",
+  "generatedAt": "2026-12-04T07:54:23.718Z",
+  "sourceGeneratedAt": "2026-12-04T07:54:17.293Z",
   "criteriaVersion": 2,
   "stats": {
-    "scannedThisRun": 169,
-    "acceptedThisRun": 11,
-    "newThisRun": 2,
-    "projectCount": 128,
+    "scannedThisRun": 156,
+    "acceptedThisRun": 9,
+    "newThisRun": 1,
+    "projectCount": 129,
     "categoryCount": 7,
     "sourceCount": 22,
-    "withImageCount": 113
+    "withImageCount": 114
   },
   "categoryCounts": {
-    "专业影像新技术": 42,
+    "专业影像新技术": 43,
     "空间影像与显示": 27,
     "创新光学与传感": 26,
     "智能相机与机器人": 13,
@@ -55,7 +55,7 @@
       ],
       "baseScore": 66,
       "firstSeenAt": "2026-11-27T18:57:07.238Z",
-      "lastSeenAt": "2026-12-02T08:59:22.043Z",
+      "lastSeenAt": "2026-12-04T07:54:23.718Z",
       "imageUrl": "https://static.makuake.com/upload/project/54742/main_54742.png?version=1795779421&amp;width=690&amp;height=388",
       "imageCheckedAt": "2026-11-27T18:57:07.238Z"
     },
@@ -137,6 +137,89 @@
       "imageCheckedAt": "2026-11-26T23:50:50.135Z"
     },
     {
+      "id": "6b7f3d84e833ddbe2911934d6c8ac4c3dd151b77",
+      "title": "Nikon ZR Joins KOMODO and V-RAPTOR in the RED Control App",
+      "titleZh": "Nikon ZR Joins KOMODO and V-RAPTOR in the RED Control App",
+      "summary": "Nikon and RED Digital Cinema have officially announced that the RED Control app now supports the Nikon ZR ($2,196.95 on Amazon) in beta. The compact full-frame cinema camera joins the KOMODO and V-RAPTOR families within RED’s remote camera control ecosystem. Although this may appear to be a relatively straightforward software update, it represents another significant step toward the technological and operational integration of Nikon and RED. What is RED Control? RED Control is a remote camera management application developed by RED Digital Cinema for professional cinema cameras. It allows filmmakers, camera operators, and assistants to access camera settings and monitor The post Nikon ZR Joins KOMODO and V-RAPTOR in the RED Control App appeared first on Y.M.Cinema Magazine .",
+      "summaryZh": "Nikon and RED Digital Cinema have officially announced that the RED Control app now supports the Nikon ZR ($2,196.95 on Amazon) in beta. The compact full-frame cinema camera joins the KOMODO and V-RAPTOR families within RED’s remote camera control ecosystem. Although this may appear to be a relatively straightforward software update, it represents another significant step toward the technological and operational integration of Nikon and RED. What is RED Control? RED Control is a remote camera management application",
+      "url": "https://ymcinema.com/2026/12/04/nikon-zr-red-control-app/",
+      "normalizedUrl": "https://ymcinema.com/2026/12/04/nikon-zr-red-control-app",
+      "publishedAt": "2026-12-04T07:38:28.000Z",
+      "source": {
+        "id": "ymcinema",
+        "name": "Y.M.Cinema",
+        "category": "电影机/视频器材",
+        "priority": "P1",
+        "language": "en",
+        "region": "Global"
+      },
+      "projectCategory": "专业影像新技术",
+      "projectStage": "已公布",
+      "projectFormat": "软件/应用",
+      "innovationScore": 77,
+      "innovationReasons": [
+        "便携形态",
+        "模块化工作流"
+      ],
+      "references": [
+        {
+          "title": "Nikon ZR Joins KOMODO and V-RAPTOR in the RED Control App",
+          "url": "https://ymcinema.com/2026/12/04/nikon-zr-red-control-app/",
+          "source": "Y.M.Cinema",
+          "publishedAt": "2026-12-04T07:38:28.000Z"
+        }
+      ],
+      "baseScore": 77,
+      "firstSeenAt": "2026-12-04T07:54:23.718Z",
+      "lastSeenAt": "2026-12-04T07:54:23.718Z",
+      "imageUrl": "https://ymcinema.com/wp-content/uploads/2026/12/Nikon-ZR-Joins-KOMODO-and-V-RAPTOR-in-the-RED-Control-App.001.webp",
+      "imageCheckedAt": "2026-12-04T07:54:23.718Z"
+    },
+    {
+      "id": "98d8fe82848edf653791c716d1c5c11319e3f90a",
+      "title": "Ruko brings a 1,200-nit touchscreen controller to its latest camera drone",
+      "titleZh": "Ruko brings a 1,200-nit touchscreen controller to its latest camera drone",
+      "summary": "Ruko is giving its F11PRO 2 Plus camera drone a significant controller upgrade, making it easier for pilots to get airborne without relying on a smartphone. The newly launched F11PRO 2 Plus (RC4) combines an integrated 5.5-inch touchscreen remote with 8K still photography, 4K video recording, a three-axis gimbal, and several intelligent flight features. more…",
+      "summaryZh": "Ruko is giving its F11PRO 2 Plus camera drone a significant controller upgrade, making it easier for pilots to get airborne without relying on a smartphone. The newly launched F11PRO 2 Plus (RC4) combines an integrated 5.5-inch touchscreen remote with 8K still photography, 4K video recording, a three-axis gimbal, and several intelligent flight features. more…",
+      "url": "https://dronedj.com/2026/12/01/new-ruko-drone-screen-controller/",
+      "normalizedUrl": "https://dronedj.com/2026/12/01/new-ruko-drone-screen-controller",
+      "publishedAt": "2026-12-02T07:58:18.000Z",
+      "source": {
+        "id": "dronedj",
+        "name": "DroneDJ",
+        "category": "无人机/运动影像",
+        "priority": "P1",
+        "language": "en",
+        "region": "US"
+      },
+      "projectCategory": "运动影像与航拍",
+      "projectStage": "已公布",
+      "projectFormat": "硬件产品",
+      "innovationScore": 81,
+      "innovationReasons": [
+        "模块化工作流"
+      ],
+      "references": [
+        {
+          "title": "Ruko brings a 1,200-nit touchscreen controller to its latest camera drone",
+          "url": "https://dronedj.com/2026/12/01/new-ruko-drone-screen-controller/",
+          "source": "DroneDJ",
+          "publishedAt": "2026-12-01T08:58:18.000Z"
+        },
+        {
+          "title": "Ruko F11PRO 2 Plus (RC4) Drone Introduced – 5.5-Inch 1,200-Nit Controller, and More",
+          "url": "https://www.cined.com/ruko-f11pro-2-plus-rc4-drone-introduced-5-5-inch-1200-nit-controller-and-more/",
+          "source": "CineD",
+          "publishedAt": "2026-11-30T15:00:13.000Z"
+        }
+      ],
+      "baseScore": 81,
+      "firstSeenAt": "2026-12-01T10:53:32.795Z",
+      "lastSeenAt": "2026-12-04T07:54:23.718Z",
+      "imageUrl": "https://dronedj.com/wp-content/uploads/sites/2/2026/12/new-ruko-drone-f11-pro-plus-2-rc4-touchscreen-controller.jpg?quality=82&strip=all&resize=1200,628",
+      "imageCheckedAt": "2026-12-01T10:53:32.795Z"
+    },
+    {
       "id": "dca48690e612e7854566610d22f1115665061de2",
       "title": "OpenMV Announces Pre-Orders for a New Lidar and Camera Combo — And Quadruples Its Resolution",
       "titleZh": "OpenMV Announces Pre-Orders for a New Lidar and Camera Combo — And Quadruples Its Resolution",
@@ -171,53 +254,9 @@
       ],
       "baseScore": 86,
       "firstSeenAt": "2026-12-02T08:59:22.043Z",
-      "lastSeenAt": "2026-12-02T08:59:22.043Z",
+      "lastSeenAt": "2026-12-04T07:54:23.718Z",
       "imageUrl": "https://hackster.imgix.net/uploads/attachments/2032552/_vmPdGL4Ogv.blob?auto=compress%2Cformat&amp;w=600&amp;h=450&amp;fit=min",
       "imageCheckedAt": "2026-12-02T08:59:22.043Z"
-    },
-    {
-      "id": "98d8fe82848edf653791c716d1c5c11319e3f90a",
-      "title": "Ruko brings a 1,200-nit touchscreen controller to its latest camera drone",
-      "titleZh": "Ruko brings a 1,200-nit touchscreen controller to its latest camera drone",
-      "summary": "Ruko is giving its F11PRO 2 Plus camera drone a significant controller upgrade, making it easier for pilots to get airborne without relying on a smartphone. The newly launched F11PRO 2 Plus (RC4) combines an integrated 5.5-inch touchscreen remote with 8K still photography, 4K video recording, a three-axis gimbal, and several intelligent flight features. more…",
-      "summaryZh": "Ruko is giving its F11PRO 2 Plus camera drone a significant controller upgrade, making it easier for pilots to get airborne without relying on a smartphone. The newly launched F11PRO 2 Plus (RC4) combines an integrated 5.5-inch touchscreen remote with 8K still photography, 4K video recording, a three-axis gimbal, and several intelligent flight features. more…",
-      "url": "https://dronedj.com/2026/12/01/new-ruko-drone-screen-controller/",
-      "normalizedUrl": "https://dronedj.com/2026/12/01/new-ruko-drone-screen-controller",
-      "publishedAt": "2026-12-01T08:58:18.000Z",
-      "source": {
-        "id": "dronedj",
-        "name": "DroneDJ",
-        "category": "无人机/运动影像",
-        "priority": "P1",
-        "language": "en",
-        "region": "US"
-      },
-      "projectCategory": "运动影像与航拍",
-      "projectStage": "已公布",
-      "projectFormat": "硬件产品",
-      "innovationScore": 81,
-      "innovationReasons": [
-        "模块化工作流"
-      ],
-      "references": [
-        {
-          "title": "Ruko brings a 1,200-nit touchscreen controller to its latest camera drone",
-          "url": "https://dronedj.com/2026/12/01/new-ruko-drone-screen-controller/",
-          "source": "DroneDJ",
-          "publishedAt": "2026-12-01T08:58:18.000Z"
-        },
-        {
-          "title": "Ruko F11PRO 2 Plus (RC4) Drone Introduced – 5.5-Inch 1,200-Nit Controller, and More",
-          "url": "https://www.cined.com/ruko-f11pro-2-plus-rc4-drone-introduced-5-5-inch-1200-nit-controller-and-more/",
-          "source": "CineD",
-          "publishedAt": "2026-11-30T15:00:13.000Z"
-        }
-      ],
-      "baseScore": 81,
-      "firstSeenAt": "2026-12-01T10:53:32.795Z",
-      "lastSeenAt": "2026-12-02T08:59:22.043Z",
-      "imageUrl": "https://dronedj.com/wp-content/uploads/sites/2/2026/12/new-ruko-drone-f11-pro-plus-2-rc4-touchscreen-controller.jpg?quality=82&strip=all&resize=1200,628",
-      "imageCheckedAt": "2026-12-01T10:53:32.795Z"
     },
     {
       "id": "41d5425edb91b16aaf77d8aa408e607a85d616ec",
@@ -719,6 +758,12 @@
       ],
       "references": [
         {
+          "title": "Shure MV360 Spatial Audio Microphone Kit",
+          "url": "https://www.newsshooter.com/2026/12/03/shure-mv360-spatial-audio-microphone-kit/",
+          "source": "Newsshooter",
+          "publishedAt": "2026-12-04T07:33:12.000Z"
+        },
+        {
           "title": "Shure MV360 spatial microphone & MV360+ with built-in 32-bit float recorder w/wireless control",
           "url": "https://www.provideocoalition.com/shure-mv360-spatial-microphone-mv360-with-built-in-32-bit-float-recorder-w-wireless-control/",
           "source": "ProVideo Coalition",
@@ -843,7 +888,7 @@
       ],
       "baseScore": 81,
       "firstSeenAt": "2026-11-15T01:53:53.293Z",
-      "lastSeenAt": "2026-12-02T08:59:22.043Z",
+      "lastSeenAt": "2026-12-04T07:54:23.718Z",
       "imageUrl": "https://liliputing.com/wp-content/uploads/2026/11/librem-5v2-e1794696405875.jpg",
       "imageCheckedAt": "2026-11-15T01:53:53.293Z"
     },
@@ -1632,7 +1677,7 @@
       ],
       "baseScore": 74,
       "firstSeenAt": "2026-11-04T21:20:28.318Z",
-      "lastSeenAt": "2026-12-02T08:59:22.043Z",
+      "lastSeenAt": "2026-12-04T07:54:23.718Z",
       "imageUrl": "https://liliputing.com/wp-content/uploads/2026/11/featured-another-mini-laptop-for-distraction-free.webp",
       "imageCheckedAt": "2026-11-04T21:20:28.318Z"
     },
@@ -1753,7 +1798,7 @@
       ],
       "baseScore": 73,
       "firstSeenAt": "2026-11-03T02:54:59.857Z",
-      "lastSeenAt": "2026-12-02T08:59:22.043Z",
+      "lastSeenAt": "2026-12-04T07:54:23.718Z",
       "imageUrl": "https://liliputing.com/wp-content/uploads/2026/11/featured-zotacs-new-fanless-wildcat-lake-mini-pc-a.webp",
       "imageCheckedAt": "2026-11-03T02:54:59.857Z"
     },
@@ -2243,7 +2288,7 @@
       ],
       "baseScore": 89,
       "firstSeenAt": "2026-10-28T21:02:49.460Z",
-      "lastSeenAt": "2026-12-02T08:59:22.043Z",
+      "lastSeenAt": "2026-12-04T07:54:23.718Z",
       "imageUrl": "https://liliputing.com/wp-content/uploads/2026/10/featured-gpd-win-mini-ultra-mini-laptop-with-intel.webp",
       "imageCheckedAt": "2026-10-28T21:02:49.460Z"
     },
@@ -3143,6 +3188,12 @@
         "新产品形态"
       ],
       "references": [
+        {
+          "title": "Save $800 USD on the ANTIGRAVITY A1 8K 360 Drone Infinity Bundle",
+          "url": "https://www.newsshooter.com/2026/12/02/save-800-usd-on-the-antigravity-a1-8k-360-drone-infinity-bundle/",
+          "source": "Newsshooter",
+          "publishedAt": "2026-12-03T07:11:57.000Z"
+        },
         {
           "title": "Antigravity A1 drone gets wearable controls for hands-free 360 filming",
           "url": "https://dronedj.com/2026/11/01/antigravity-follow-me-a1-drone/",
