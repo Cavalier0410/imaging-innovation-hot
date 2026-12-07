@@ -1,18 +1,18 @@
 {
-  "generatedAt": "2026-12-07T03:28:54.111Z",
-  "sourceGeneratedAt": "2026-12-07T03:28:47.768Z",
+  "generatedAt": "2026-12-07T15:15:38.104Z",
+  "sourceGeneratedAt": "2026-12-07T15:15:31.962Z",
   "criteriaVersion": 2,
   "stats": {
-    "scannedThisRun": 171,
-    "acceptedThisRun": 8,
-    "newThisRun": 0,
-    "projectCount": 130,
+    "scannedThisRun": 176,
+    "acceptedThisRun": 9,
+    "newThisRun": 1,
+    "projectCount": 131,
     "categoryCount": 7,
     "sourceCount": 22,
     "withImageCount": 115
   },
   "categoryCounts": {
-    "专业影像新技术": 44,
+    "专业影像新技术": 45,
     "空间影像与显示": 27,
     "创新光学与传感": 26,
     "智能相机与机器人": 13,
@@ -55,7 +55,7 @@
       ],
       "baseScore": 66,
       "firstSeenAt": "2026-11-27T18:57:07.238Z",
-      "lastSeenAt": "2026-12-07T03:28:54.111Z",
+      "lastSeenAt": "2026-12-07T15:15:38.104Z",
       "imageUrl": "https://static.makuake.com/upload/project/54742/main_54742.png?version=1795779421&amp;width=690&amp;height=388",
       "imageCheckedAt": "2026-11-27T18:57:07.238Z"
     },
@@ -222,7 +222,7 @@
       ],
       "baseScore": 77,
       "firstSeenAt": "2026-12-04T07:54:23.718Z",
-      "lastSeenAt": "2026-12-07T03:28:54.111Z",
+      "lastSeenAt": "2026-12-07T15:15:38.104Z",
       "imageUrl": "https://ymcinema.com/wp-content/uploads/2026/12/Nikon-ZR-Joins-KOMODO-and-V-RAPTOR-in-the-RED-Control-App.001.webp",
       "imageCheckedAt": "2026-12-04T07:54:23.718Z"
     },
@@ -266,7 +266,7 @@
       ],
       "baseScore": 81,
       "firstSeenAt": "2026-12-01T10:53:32.795Z",
-      "lastSeenAt": "2026-12-07T03:28:54.111Z",
+      "lastSeenAt": "2026-12-07T15:15:38.104Z",
       "imageUrl": "https://dronedj.com/wp-content/uploads/sites/2/2026/12/new-ruko-drone-f11-pro-plus-2-rc4-touchscreen-controller.jpg?quality=82&strip=all&resize=1200,628",
       "imageCheckedAt": "2026-12-01T10:53:32.795Z"
     },
@@ -939,7 +939,7 @@
       ],
       "baseScore": 81,
       "firstSeenAt": "2026-11-15T01:53:53.293Z",
-      "lastSeenAt": "2026-12-07T03:28:54.111Z",
+      "lastSeenAt": "2026-12-07T15:15:38.104Z",
       "imageUrl": "https://liliputing.com/wp-content/uploads/2026/11/librem-5v2-e1794696405875.jpg",
       "imageCheckedAt": "2026-11-15T01:53:53.293Z"
     },
@@ -1728,7 +1728,7 @@
       ],
       "baseScore": 74,
       "firstSeenAt": "2026-11-04T21:20:28.318Z",
-      "lastSeenAt": "2026-12-07T03:28:54.111Z",
+      "lastSeenAt": "2026-12-07T15:15:38.104Z",
       "imageUrl": "https://liliputing.com/wp-content/uploads/2026/11/featured-another-mini-laptop-for-distraction-free.webp",
       "imageCheckedAt": "2026-11-04T21:20:28.318Z"
     },
@@ -1849,7 +1849,7 @@
       ],
       "baseScore": 73,
       "firstSeenAt": "2026-11-03T02:54:59.857Z",
-      "lastSeenAt": "2026-12-07T03:28:54.111Z",
+      "lastSeenAt": "2026-12-07T15:15:38.104Z",
       "imageUrl": "https://liliputing.com/wp-content/uploads/2026/11/featured-zotacs-new-fanless-wildcat-lake-mini-pc-a.webp",
       "imageCheckedAt": "2026-11-03T02:54:59.857Z"
     },
@@ -2339,7 +2339,7 @@
       ],
       "baseScore": 89,
       "firstSeenAt": "2026-10-28T21:02:49.460Z",
-      "lastSeenAt": "2026-12-07T03:28:54.111Z",
+      "lastSeenAt": "2026-12-07T15:15:38.104Z",
       "imageUrl": "https://liliputing.com/wp-content/uploads/2026/10/featured-gpd-win-mini-ultra-mini-laptop-with-intel.webp",
       "imageCheckedAt": "2026-10-28T21:02:49.460Z"
     },
@@ -2548,6 +2548,44 @@
       "lastSeenAt": "2026-11-04T06:16:39.973Z",
       "imageUrl": "https://www.cined.com/content/uploads/2026/10/M3-kits-feature.jpg",
       "imageCheckedAt": "2026-10-27T16:37:49.137Z"
+    },
+    {
+      "id": "69ada7844dad8b981f2a786437006ef992a874d0",
+      "title": "ProRig+ & ProControl: Redefine iPhone Rigging/Camera Control - Kickstarter",
+      "titleZh": "ProRig+ & ProControl: Redefine iPhone Rigging/Camera Control - Kickstarter",
+      "summary": "ProRig+ & ProControl: Redefine iPhone Rigging/Camera Control &nbsp;&nbsp; Kickstarter",
+      "summaryZh": "ProRig+ & ProControl: Redefine iPhone Rigging/Camera Control &nbsp;&nbsp; Kickstarter",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPMmhNU0w4NGVuMDdCOU9lcl9ySlk4c1N2b3FCaWdnMWg2bF8xTUFiclM0cXVnekVkYzJxb2RoUnFXZ0NjTllEM0xObDRHN2lKS0lhQUtBWkRBbWE5OW5MM3JrZVlpVHR6Tk9reWtlYWduNzJQMzAzSzRhWEVBbXAxcmVLQ1VPcVlLOFh4UGQxYVFFTV9Ddk41YXF1WFQwbnRLT184MG9RZ2hUMExmSHFJ?oc=5",
+      "normalizedUrl": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPMmhNU0w4NGVuMDdCOU9lcl9ySlk4c1N2b3FCaWdnMWg2bF8xTUFiclM0cXVnekVkYzJxb2RoUnFXZ0NjTllEM0xObDRHN2lKS0lhQUtBWkRBbWE5OW5MM3JrZVlpVHR6Tk9reWtlYWduNzJQMzAzSzRhWEVBbXAxcmVLQ1VPcVlLOFh4UGQxYVFFTV9Ddk41YXF1WFQwbnRLT184MG9RZ2hUMExmSHFJ?oc=5",
+      "publishedAt": "2026-10-27T15:36:10.000Z",
+      "source": {
+        "id": "kickstarter-news",
+        "name": "Kickstarter",
+        "category": "众筹/全球",
+        "priority": "P1",
+        "language": "en",
+        "region": "Global"
+      },
+      "projectCategory": "专业影像新技术",
+      "projectStage": "众筹中",
+      "projectFormat": "硬件产品",
+      "innovationScore": 81,
+      "innovationReasons": [
+        "众筹验证"
+      ],
+      "references": [
+        {
+          "title": "ProRig+ & ProControl: Redefine iPhone Rigging/Camera Control - Kickstarter",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPMmhNU0w4NGVuMDdCOU9lcl9ySlk4c1N2b3FCaWdnMWg2bF8xTUFiclM0cXVnekVkYzJxb2RoUnFXZ0NjTllEM0xObDRHN2lKS0lhQUtBWkRBbWE5OW5MM3JrZVlpVHR6Tk9reWtlYWduNzJQMzAzSzRhWEVBbXAxcmVLQ1VPcVlLOFh4UGQxYVFFTV9Ddk41YXF1WFQwbnRLT184MG9RZ2hUMExmSHFJ?oc=5",
+          "source": "Kickstarter",
+          "publishedAt": "2026-10-27T15:36:10.000Z"
+        }
+      ],
+      "baseScore": 81,
+      "firstSeenAt": "2026-12-07T15:15:38.104Z",
+      "lastSeenAt": "2026-12-07T15:15:38.104Z",
+      "imageUrl": "",
+      "imageCheckedAt": "2026-12-07T15:15:38.104Z"
     },
     {
       "id": "58817d2a3f03d4c6ee86c327883f6d6d046ee926",
@@ -5171,7 +5209,7 @@
       ],
       "baseScore": 77,
       "firstSeenAt": "2026-10-19T09:56:42.316Z",
-      "lastSeenAt": "2026-12-07T03:28:54.111Z",
+      "lastSeenAt": "2026-12-07T15:15:38.104Z",
       "imageUrl": "",
       "imageCheckedAt": "2026-10-19T09:56:42.316Z"
     },
