@@ -1,18 +1,18 @@
 {
-  "generatedAt": "2026-12-08T04:25:00.554Z",
-  "sourceGeneratedAt": "2026-12-08T04:24:54.346Z",
+  "generatedAt": "2026-12-08T16:41:26.638Z",
+  "sourceGeneratedAt": "2026-12-08T16:41:20.338Z",
   "criteriaVersion": 2,
   "stats": {
-    "scannedThisRun": 176,
-    "acceptedThisRun": 9,
-    "newThisRun": 1,
-    "projectCount": 132,
+    "scannedThisRun": 183,
+    "acceptedThisRun": 11,
+    "newThisRun": 2,
+    "projectCount": 134,
     "categoryCount": 7,
     "sourceCount": 22,
-    "withImageCount": 116
+    "withImageCount": 118
   },
   "categoryCounts": {
-    "专业影像新技术": 45,
+    "专业影像新技术": 47,
     "创新光学与传感": 27,
     "空间影像与显示": 27,
     "智能相机与机器人": 13,
@@ -21,6 +21,44 @@
     "便携与移动创作": 4
   },
   "projects": [
+    {
+      "id": "862f55c8313741737b5bf717ecd5026199a418dd",
+      "title": "【カチン！と閉じて撮影】日常を映画のワンシーンに変える超小型カチンコ型ミニカメラ",
+      "titleZh": "【カチン！と閉じて撮影】日常を映画のワンシーンに変える超小型カチンコ型ミニカメラ",
+      "summary": "MKストアはK44の日本における独占販売権を有する正規代理店です。詳細に関しては、ページ下部のリスク＆チャレンジをご確認ください。 いつも同じような撮影方法ばかりで、写真を撮ることに新鮮さを感じられない。そんな経験はありませんか？ 本製品は、映画撮影で使われるカチンコの動きをシャッター操作に採用しており、パタンと閉じるだけで撮影できるので、 マンネリ化した撮影に遊び心をプラスし、 撮る瞬間そのものを楽しめます。 カチンコの開閉部分にはマグネット式シャッターを採用。磁石が吸着する動きでシャッターが作動し、 ボタンを押すことなく直感的な操作で撮影を楽しめます。 カチンコ式シャッターに加え、ボタンを押して撮影する通常のシャッターも搭載。 手のひらに収まるコンパクトなサイズで、 バッグや鍵に取り付けてアクセサリー感覚で持ち歩けます。ファッションのワンポイントとして楽しみながら、日常の何気ない瞬間を気軽に撮影できます。 付属のチェーンを取り付けることで、 ネックレスとして首から下げることも可能。 ポケットに入れてもかさばりにくく、 荷物を増やさず気軽に撮影へ出かけられます。 オリジナルやレトロ、モノクロなど、12種類の撮影スタイルを搭載。 気分やシーンに合わせて色合いを変え、 同じ風景でも異なる雰囲気の写真や動画を楽しめます。 さまざまなフィルターに切り替えられます。 最大1200万画素の写真撮影に対応し、風景や人物、 日常の何気ない一コマまで鮮明に記録。 お気に入りの瞬間を細部まで残せます。 1080PフルHDの動画撮影に対応し、 動きのあるシーンもなめらかに記録。 映像とともにその場の音声も残せるので、写真だけでは伝わらない思い出をよりリアルに振り返れます。 背面には0.96インチのディスプレイを搭載。撮影前に構図を確認できるだけでなく、 撮影した写真や動画もその場でチェックできる、 使い勝手の良い設計です。 2秒・3秒・10秒から選べるセルフタイマー機能を搭載。 シャッターを切るまでにポーズや構図を整えられ、集合写真や自撮りも自分のペースで楽しめます。 一度のシャッター操作で2枚・3枚・5枚の連続撮影が可能。 移り変わる表情や動きのあるシーンを複数枚の写真に残し、その中からお気に入りの一枚を選べます。 撮影時の明るさを補うフラッシュライトを搭載。薄暗い室内や光量が不足するシーンでも、 周囲の明るさに合わせた撮影が楽しめます。 長時間の動画撮影に対応しており、旅行先の風景や友人とのひとときもじっくり記録。 バッテリー残量を頻繁に気にすることなく、 撮影を楽しめます。 充電端子には汎用性の高いUSB-Cを採用。 USB-Cケーブルでパソコンに接続するだけで、撮影した写真や動画をかんたんに転送。思い出の整理や保存はもちろん、 撮影データの編集やSNSへの投稿にも便利で",
+      "summaryZh": "MKストアはK44の日本における独占販売権を有する正規代理店です。詳細に関しては、ページ下部のリスク＆チャレンジをご確認ください。 いつも同じような撮影方法ばかりで、写真を撮ることに新鮮さを感じられない。そんな経験はありませんか？ 本製品は、映画撮影で使われるカチンコの動きをシャッター操作に採用しており、パタンと閉じるだけで撮影できるので、 マンネリ化した撮影に遊び心をプラスし、 撮る瞬間そのものを楽しめます。 カチンコの開閉部分にはマグネット式シャッターを採用。磁石が吸着する動きでシャッターが作動し、 ボタンを押すことなく直感的な操作で撮影を楽しめます。 カチンコ式シャッターに加え、ボタンを押して撮影する通常のシャッターも搭載。 手のひらに収まるコンパクトなサイズで、 バッグや鍵に取り付けてアクセサリー感覚で持ち歩けます。ファッションのワンポイントとして楽しみながら、日常の何気ない瞬間を気軽に撮影できます。 付属のチェーンを取り付けることで、 ネックレスとして首から下げることも可能。 ポケットに入れてもかさばりにくく、 荷物を増やさず気軽に撮影へ出かけられます。 オリジナルやレトロ、モノクロなど、12種類の撮影スタイルを搭",
+      "url": "https://www.makuake.com/project/k44/",
+      "normalizedUrl": "https://makuake.com/project/k44",
+      "publishedAt": "2026-12-19T01:00:00.000Z",
+      "source": {
+        "id": "makuake",
+        "name": "Makuake",
+        "category": "众筹/日本",
+        "priority": "P1",
+        "language": "ja",
+        "region": "JP"
+      },
+      "projectCategory": "专业影像新技术",
+      "projectStage": "持续观察",
+      "projectFormat": "硬件产品",
+      "innovationScore": 65,
+      "innovationReasons": [
+        "新产品形态"
+      ],
+      "references": [
+        {
+          "title": "【カチン！と閉じて撮影】日常を映画のワンシーンに変える超小型カチンコ型ミニカメラ",
+          "url": "https://www.makuake.com/project/k44/",
+          "source": "Makuake",
+          "publishedAt": "2026-12-19T01:00:00.000Z"
+        }
+      ],
+      "baseScore": 65,
+      "firstSeenAt": "2026-12-08T16:41:26.638Z",
+      "lastSeenAt": "2026-12-08T16:41:26.638Z",
+      "imageUrl": "https://static.makuake.com/upload/project/54891/main_54891.png?version=1796721305&amp;width=690&amp;height=388",
+      "imageCheckedAt": "2026-12-08T16:41:26.638Z"
+    },
     {
       "id": "021843870d8ecade545b73c8bac1f15fd0c74cc8",
       "title": "【自分だけの1台】8インチIPS×2枚に好きな映像を映すエルゴノミクスキーボード",
@@ -55,7 +93,7 @@
       ],
       "baseScore": 66,
       "firstSeenAt": "2026-11-27T18:57:07.238Z",
-      "lastSeenAt": "2026-12-08T04:25:00.554Z",
+      "lastSeenAt": "2026-12-08T16:41:26.638Z",
       "imageUrl": "https://static.makuake.com/upload/project/54742/main_54742.png?version=1795779421&amp;width=690&amp;height=388",
       "imageCheckedAt": "2026-11-27T18:57:07.238Z"
     },
@@ -137,6 +175,44 @@
       "imageCheckedAt": "2026-11-26T23:50:50.135Z"
     },
     {
+      "id": "e30e16f638a6ced987c97aa2c0590ada5e382601",
+      "title": "Insta360 has a new gadget that could make holiday photos so much better",
+      "titleZh": "Insta360 has a new gadget that could make holiday photos so much better",
+      "summary": "Your camera roll is probably full of pictures you love, pictures you hate, and approximately 200 selfies you took before finding one that was actually Instagram-worthy. But what if you could stop compromising on selfie quality altogether? Insta360, the imaging company also behind the Antigravity drone brand, has a new $119.99 gadget that can make your smartphone’s best camera your go-to selfie camera. more…",
+      "summaryZh": "Your camera roll is probably full of pictures you love, pictures you hate, and approximately 200 selfies you took before finding one that was actually Instagram-worthy. But what if you could stop compromising on selfie quality altogether? Insta360, the imaging company also behind the Antigravity drone brand, has a new $119.99 gadget that can make your smartphone’s best camera your go-to selfie camera. more…",
+      "url": "https://dronedj.com/2026/12/08/insta360-snap-remote-selfie-screen/",
+      "normalizedUrl": "https://dronedj.com/2026/12/08/insta360-snap-remote-selfie-screen",
+      "publishedAt": "2026-12-08T15:12:00.000Z",
+      "source": {
+        "id": "dronedj",
+        "name": "DroneDJ",
+        "category": "无人机/运动影像",
+        "priority": "P1",
+        "language": "en",
+        "region": "US"
+      },
+      "projectCategory": "专业影像新技术",
+      "projectStage": "持续观察",
+      "projectFormat": "硬件产品",
+      "innovationScore": 77,
+      "innovationReasons": [
+        "新视角采集"
+      ],
+      "references": [
+        {
+          "title": "Insta360 has a new gadget that could make holiday photos so much better",
+          "url": "https://dronedj.com/2026/12/08/insta360-snap-remote-selfie-screen/",
+          "source": "DroneDJ",
+          "publishedAt": "2026-12-08T15:12:00.000Z"
+        }
+      ],
+      "baseScore": 77,
+      "firstSeenAt": "2026-12-08T16:41:26.638Z",
+      "lastSeenAt": "2026-12-08T16:41:26.638Z",
+      "imageUrl": "https://dronedj.com/wp-content/uploads/sites/2/2026/12/insta360-Snap-Remote-selfie-screen.jpg?quality=82&strip=all&resize=1200,628",
+      "imageCheckedAt": "2026-12-08T16:41:26.638Z"
+    },
+    {
       "id": "0beea9abea7096e89e9d38296834d78b1e95c936",
       "title": "Hasselblad Phocus 4.3 reveals traces of an unreleased 50MP small-sensor camera",
       "titleZh": "Hasselblad Phocus 4.3 reveals traces of an unreleased 50MP small-sensor camera",
@@ -170,7 +246,7 @@
       ],
       "baseScore": 72,
       "firstSeenAt": "2026-12-08T04:25:00.554Z",
-      "lastSeenAt": "2026-12-08T04:25:00.554Z",
+      "lastSeenAt": "2026-12-08T16:41:26.638Z",
       "imageUrl": "http://photorumors.com/wp-content/uploads/2026/12/Hasselblad-compact-camera-rumors.png",
       "imageCheckedAt": "2026-12-08T04:25:00.554Z"
     },
@@ -260,7 +336,7 @@
       ],
       "baseScore": 77,
       "firstSeenAt": "2026-12-04T07:54:23.718Z",
-      "lastSeenAt": "2026-12-08T04:25:00.554Z",
+      "lastSeenAt": "2026-12-08T16:41:26.638Z",
       "imageUrl": "https://ymcinema.com/wp-content/uploads/2026/12/Nikon-ZR-Joins-KOMODO-and-V-RAPTOR-in-the-RED-Control-App.001.webp",
       "imageCheckedAt": "2026-12-04T07:54:23.718Z"
     },
@@ -304,7 +380,7 @@
       ],
       "baseScore": 81,
       "firstSeenAt": "2026-12-01T10:53:32.795Z",
-      "lastSeenAt": "2026-12-08T04:25:00.554Z",
+      "lastSeenAt": "2026-12-08T16:41:26.638Z",
       "imageUrl": "https://dronedj.com/wp-content/uploads/sites/2/2026/12/new-ruko-drone-f11-pro-plus-2-rc4-touchscreen-controller.jpg?quality=82&strip=all&resize=1200,628",
       "imageCheckedAt": "2026-12-01T10:53:32.795Z"
     },
@@ -977,7 +1053,7 @@
       ],
       "baseScore": 81,
       "firstSeenAt": "2026-11-15T01:53:53.293Z",
-      "lastSeenAt": "2026-12-08T04:25:00.554Z",
+      "lastSeenAt": "2026-12-08T16:41:26.638Z",
       "imageUrl": "https://liliputing.com/wp-content/uploads/2026/11/librem-5v2-e1794696405875.jpg",
       "imageCheckedAt": "2026-11-15T01:53:53.293Z"
     },
@@ -1766,7 +1842,7 @@
       ],
       "baseScore": 74,
       "firstSeenAt": "2026-11-04T21:20:28.318Z",
-      "lastSeenAt": "2026-12-08T04:25:00.554Z",
+      "lastSeenAt": "2026-12-08T16:41:26.638Z",
       "imageUrl": "https://liliputing.com/wp-content/uploads/2026/11/featured-another-mini-laptop-for-distraction-free.webp",
       "imageCheckedAt": "2026-11-04T21:20:28.318Z"
     },
@@ -1887,7 +1963,7 @@
       ],
       "baseScore": 73,
       "firstSeenAt": "2026-11-03T02:54:59.857Z",
-      "lastSeenAt": "2026-12-08T04:25:00.554Z",
+      "lastSeenAt": "2026-12-08T16:41:26.638Z",
       "imageUrl": "https://liliputing.com/wp-content/uploads/2026/11/featured-zotacs-new-fanless-wildcat-lake-mini-pc-a.webp",
       "imageCheckedAt": "2026-11-03T02:54:59.857Z"
     },
@@ -2377,7 +2453,7 @@
       ],
       "baseScore": 89,
       "firstSeenAt": "2026-10-28T21:02:49.460Z",
-      "lastSeenAt": "2026-12-08T04:25:00.554Z",
+      "lastSeenAt": "2026-12-08T16:41:26.638Z",
       "imageUrl": "https://liliputing.com/wp-content/uploads/2026/10/featured-gpd-win-mini-ultra-mini-laptop-with-intel.webp",
       "imageCheckedAt": "2026-10-28T21:02:49.460Z"
     },
@@ -5247,7 +5323,7 @@
       ],
       "baseScore": 77,
       "firstSeenAt": "2026-10-19T09:56:42.316Z",
-      "lastSeenAt": "2026-12-08T04:25:00.554Z",
+      "lastSeenAt": "2026-12-08T16:41:26.638Z",
       "imageUrl": "",
       "imageCheckedAt": "2026-10-19T09:56:42.316Z"
     },
