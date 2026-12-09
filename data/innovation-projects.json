@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-08T16:41:26.638Z",
-  "sourceGeneratedAt": "2026-12-08T16:41:20.338Z",
+  "generatedAt": "2026-12-09T02:36:28.528Z",
+  "sourceGeneratedAt": "2026-12-09T02:36:21.886Z",
   "criteriaVersion": 2,
   "stats": {
-    "scannedThisRun": 183,
+    "scannedThisRun": 198,
     "acceptedThisRun": 11,
-    "newThisRun": 2,
+    "newThisRun": 0,
     "projectCount": 134,
     "categoryCount": 7,
     "sourceCount": 22,
@@ -55,7 +55,7 @@
       ],
       "baseScore": 65,
       "firstSeenAt": "2026-12-08T16:41:26.638Z",
-      "lastSeenAt": "2026-12-08T16:41:26.638Z",
+      "lastSeenAt": "2026-12-09T02:36:28.528Z",
       "imageUrl": "https://static.makuake.com/upload/project/54891/main_54891.png?version=1796721305&amp;width=690&amp;height=388",
       "imageCheckedAt": "2026-12-08T16:41:26.638Z"
     },
@@ -93,7 +93,7 @@
       ],
       "baseScore": 66,
       "firstSeenAt": "2026-11-27T18:57:07.238Z",
-      "lastSeenAt": "2026-12-08T16:41:26.638Z",
+      "lastSeenAt": "2026-12-09T02:36:28.528Z",
       "imageUrl": "https://static.makuake.com/upload/project/54742/main_54742.png?version=1795779421&amp;width=690&amp;height=388",
       "imageCheckedAt": "2026-11-27T18:57:07.238Z"
     },
@@ -208,7 +208,7 @@
       ],
       "baseScore": 77,
       "firstSeenAt": "2026-12-08T16:41:26.638Z",
-      "lastSeenAt": "2026-12-08T16:41:26.638Z",
+      "lastSeenAt": "2026-12-09T02:36:28.528Z",
       "imageUrl": "https://dronedj.com/wp-content/uploads/sites/2/2026/12/insta360-Snap-Remote-selfie-screen.jpg?quality=82&strip=all&resize=1200,628",
       "imageCheckedAt": "2026-12-08T16:41:26.638Z"
     },
@@ -246,7 +246,7 @@
       ],
       "baseScore": 72,
       "firstSeenAt": "2026-12-08T04:25:00.554Z",
-      "lastSeenAt": "2026-12-08T16:41:26.638Z",
+      "lastSeenAt": "2026-12-09T02:36:28.528Z",
       "imageUrl": "http://photorumors.com/wp-content/uploads/2026/12/Hasselblad-compact-camera-rumors.png",
       "imageCheckedAt": "2026-12-08T04:25:00.554Z"
     },
@@ -336,7 +336,7 @@
       ],
       "baseScore": 77,
       "firstSeenAt": "2026-12-04T07:54:23.718Z",
-      "lastSeenAt": "2026-12-08T16:41:26.638Z",
+      "lastSeenAt": "2026-12-09T02:36:28.528Z",
       "imageUrl": "https://ymcinema.com/wp-content/uploads/2026/12/Nikon-ZR-Joins-KOMODO-and-V-RAPTOR-in-the-RED-Control-App.001.webp",
       "imageCheckedAt": "2026-12-04T07:54:23.718Z"
     },
@@ -380,7 +380,7 @@
       ],
       "baseScore": 81,
       "firstSeenAt": "2026-12-01T10:53:32.795Z",
-      "lastSeenAt": "2026-12-08T16:41:26.638Z",
+      "lastSeenAt": "2026-12-09T02:36:28.528Z",
       "imageUrl": "https://dronedj.com/wp-content/uploads/sites/2/2026/12/new-ruko-drone-f11-pro-plus-2-rc4-touchscreen-controller.jpg?quality=82&strip=all&resize=1200,628",
       "imageCheckedAt": "2026-12-01T10:53:32.795Z"
     },
@@ -1053,7 +1053,7 @@
       ],
       "baseScore": 81,
       "firstSeenAt": "2026-11-15T01:53:53.293Z",
-      "lastSeenAt": "2026-12-08T16:41:26.638Z",
+      "lastSeenAt": "2026-12-09T02:36:28.528Z",
       "imageUrl": "https://liliputing.com/wp-content/uploads/2026/11/librem-5v2-e1794696405875.jpg",
       "imageCheckedAt": "2026-11-15T01:53:53.293Z"
     },
@@ -1842,7 +1842,7 @@
       ],
       "baseScore": 74,
       "firstSeenAt": "2026-11-04T21:20:28.318Z",
-      "lastSeenAt": "2026-12-08T16:41:26.638Z",
+      "lastSeenAt": "2026-12-09T02:36:28.528Z",
       "imageUrl": "https://liliputing.com/wp-content/uploads/2026/11/featured-another-mini-laptop-for-distraction-free.webp",
       "imageCheckedAt": "2026-11-04T21:20:28.318Z"
     },
@@ -1963,7 +1963,7 @@
       ],
       "baseScore": 73,
       "firstSeenAt": "2026-11-03T02:54:59.857Z",
-      "lastSeenAt": "2026-12-08T16:41:26.638Z",
+      "lastSeenAt": "2026-12-09T02:36:28.528Z",
       "imageUrl": "https://liliputing.com/wp-content/uploads/2026/11/featured-zotacs-new-fanless-wildcat-lake-mini-pc-a.webp",
       "imageCheckedAt": "2026-11-03T02:54:59.857Z"
     },
@@ -2453,7 +2453,7 @@
       ],
       "baseScore": 89,
       "firstSeenAt": "2026-10-28T21:02:49.460Z",
-      "lastSeenAt": "2026-12-08T16:41:26.638Z",
+      "lastSeenAt": "2026-12-09T02:36:28.528Z",
       "imageUrl": "https://liliputing.com/wp-content/uploads/2026/10/featured-gpd-win-mini-ultra-mini-laptop-with-intel.webp",
       "imageCheckedAt": "2026-10-28T21:02:49.460Z"
     },
@@ -5323,7 +5323,7 @@
       ],
       "baseScore": 77,
       "firstSeenAt": "2026-10-19T09:56:42.316Z",
-      "lastSeenAt": "2026-12-08T16:41:26.638Z",
+      "lastSeenAt": "2026-12-09T02:36:28.528Z",
       "imageUrl": "",
       "imageCheckedAt": "2026-10-19T09:56:42.316Z"
     },
