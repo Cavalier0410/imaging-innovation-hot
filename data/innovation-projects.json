@@ -1,23 +1,23 @@
 {
-  "generatedAt": "2026-12-09T02:36:28.528Z",
-  "sourceGeneratedAt": "2026-12-09T02:36:21.886Z",
+  "generatedAt": "2026-12-09T16:37:27.554Z",
+  "sourceGeneratedAt": "2026-12-09T16:37:21.142Z",
   "criteriaVersion": 2,
   "stats": {
-    "scannedThisRun": 198,
-    "acceptedThisRun": 11,
-    "newThisRun": 0,
-    "projectCount": 134,
+    "scannedThisRun": 203,
+    "acceptedThisRun": 12,
+    "newThisRun": 2,
+    "projectCount": 136,
     "categoryCount": 7,
     "sourceCount": 22,
-    "withImageCount": 118
+    "withImageCount": 120
   },
   "categoryCounts": {
-    "专业影像新技术": 47,
+    "专业影像新技术": 48,
     "创新光学与传感": 27,
     "空间影像与显示": 27,
     "智能相机与机器人": 13,
     "运动影像与航拍": 9,
-    "AI 与计算影像": 7,
+    "AI 与计算影像": 8,
     "便携与移动创作": 4
   },
   "projects": [
@@ -55,9 +55,47 @@
       ],
       "baseScore": 65,
       "firstSeenAt": "2026-12-08T16:41:26.638Z",
-      "lastSeenAt": "2026-12-09T02:36:28.528Z",
+      "lastSeenAt": "2026-12-09T16:37:27.554Z",
       "imageUrl": "https://static.makuake.com/upload/project/54891/main_54891.png?version=1796721305&amp;width=690&amp;height=388",
       "imageCheckedAt": "2026-12-08T16:41:26.638Z"
+    },
+    {
+      "id": "3638ddf61fc175c1e1b9a64a121065758de4ab0a",
+      "title": "夜の運転、ライトのまぶしさが気になる方へ。防眩ハニカムレンズ搭載のXAZTLAN",
+      "titleZh": "夜の運転、ライトのまぶしさが気になる方へ。防眩ハニカムレンズ搭載のXAZTLAN",
+      "summary": "XAZTLANのナイトドライブサングラスとは 夜の運転で、対向車のヘッドライトがまぶしいと感じたことはありませんか？ 私達はまず、ナイトドライブレンズのサンプルを４色作りアンケートを実施しました。 夜の道を見て頂き、率直に感じたままを答えて頂く簡単なアンケートでしたが、結果は意外なものとなりました。 そんなお客様の声から生まれた新しいナイトドライブサングラス 私たちXAZTLAN（ザストラン）について XAZTLAN（ザストラン）は、2022年4月に立ち上げたスポーツサングラスブランドです。 立ち上げたのは、90年代からスポーツサングラスを販売してきたメガネナカジマ代表の中島正貴です。自身のブランドをアメリカで飛び込み営業していたなかで、アメリカのスポーツサングラスブランドの元スタッフたちと出会いました。彼らとともにブランドを立ち上げ、数々のヒットモデルを生み出してきたデザイナーを迎えています。 日本人の顔に合うフレームと、ひと目で印象に残るデザインを追求し、多くのアスリートに支持されています。 CHEROKEE NIGHT DRIVE GREYの特徴 このまぶしさをどう解決するか 夜の運転に使うサングラスは、まぶしさを抑えるために、ただ暗くすればいいわけではありません。 夜の道で必要な明るさを残しながら、気になる光とどう付き合うか。 CHEROKEE NIGHT DRIVEは、その一点から考えたナイトドライブアイウェアです。 ①防眩効果が期待できるハニカムコート レンズ表面には、六角形の構造を持つ特殊なハニカムコートを施しました。 対向車のヘッドライトや街灯の光によるギラつきを抑え、まぶしさの軽減が期待できます。 普段は透明に見えるレンズですが、光が当たると、表面に六角形の模様が浮かび上がります。 ②420nm付近までの光をカットするUV420 紫外線に加えて、420nm付近までの可視光の一部をカットします。 可視光の中でも波長が短い、青紫に近い光です。 LEDのヘッドライトや街灯、看板の光が多い夜の道を想定し、この機能を備えました。 ③夜の運転に合わせたレンズカラー 夜の運転に使うレンズには、JIS規格で明るさの基準が定められています。 視感透過率が75％未満のレンズは、薄暮や夜間の運転に使えません。 CHEROKEE NIGHT DRIVEのレンズは、この基準を満たす明るさに設計しました。 ④水滴をはじく撥水コート レンズ表面に撥水コートを施しました。 水滴がつきにくく、ついても広がりにくいため、拭き取りやすい仕様です。 雨の日に駐車場から車まで歩くときや、車の乗り降りで雨に当たったときも、手入れの手間を減らせます。 ⑤長時間掛けても軽い掛け心地のアンチテンション構造 フレームには、アンチテンション構造を採用しました。長距離の運転でも、掛けていることを",
+      "summaryZh": "XAZTLANのナイトドライブサングラスとは 夜の運転で、対向車のヘッドライトがまぶしいと感じたことはありませんか？ 私達はまず、ナイトドライブレンズのサンプルを４色作りアンケートを実施しました。 夜の道を見て頂き、率直に感じたままを答えて頂く簡単なアンケートでしたが、結果は意外なものとなりました。 そんなお客様の声から生まれた新しいナイトドライブサングラス 私たちXAZTLAN（ザストラン）について XAZTLAN（ザストラン）は、2022年4月に立ち上げたスポーツサングラスブランドです。 立ち上げたのは、90年代からスポーツサングラスを販売してきたメガネナカジマ代表の中島正貴です。自身のブランドをアメリカで飛び込み営業していたなかで、アメリカのスポーツサングラスブランドの元スタッフたちと出会いました。彼らとともにブランドを立ち上げ、数々のヒットモデルを生み出してきたデザイナーを迎えています。 日本人の顔に合うフレームと、ひと目で印象に残るデザインを追求し、多くのアスリートに支持されています。 CHEROKEE NIGHT DRIVE GREYの特徴 このまぶしさをどう解決するか 夜の運転に使うサングラスは、まぶしさを抑え",
+      "url": "https://www.makuake.com/project/xaztlan_nightdrive/",
+      "normalizedUrl": "https://makuake.com/project/xaztlan_nightdrive",
+      "publishedAt": "2026-12-17T03:00:00.000Z",
+      "source": {
+        "id": "makuake",
+        "name": "Makuake",
+        "category": "众筹/日本",
+        "priority": "P1",
+        "language": "ja",
+        "region": "JP"
+      },
+      "projectCategory": "专业影像新技术",
+      "projectStage": "持续观察",
+      "projectFormat": "硬件产品",
+      "innovationScore": 65,
+      "innovationReasons": [
+        "众筹验证"
+      ],
+      "references": [
+        {
+          "title": "夜の運転、ライトのまぶしさが気になる方へ。防眩ハニカムレンズ搭載のXAZTLAN",
+          "url": "https://www.makuake.com/project/xaztlan_nightdrive/",
+          "source": "Makuake",
+          "publishedAt": "2026-12-17T03:00:00.000Z"
+        }
+      ],
+      "baseScore": 65,
+      "firstSeenAt": "2026-12-09T16:37:27.554Z",
+      "lastSeenAt": "2026-12-09T16:37:27.554Z",
+      "imageUrl": "https://static.makuake.com/upload/project/54909/main_54909.jpg?version=1796795253&amp;width=690&amp;height=388",
+      "imageCheckedAt": "2026-12-09T16:37:27.554Z"
     },
     {
       "id": "021843870d8ecade545b73c8bac1f15fd0c74cc8",
@@ -175,6 +213,51 @@
       "imageCheckedAt": "2026-11-26T23:50:50.135Z"
     },
     {
+      "id": "d8a4a446887c3554c137bbc4c747c3cdf65ca1f2",
+      "title": "Google’s Nano Banana 3 Can Edit Layers Like a Professional Image Editor",
+      "titleZh": "Google’s Nano Banana 3 Can Edit Layers Like a Professional Image Editor",
+      "summary": "Google has released the latest version of Nano Banana, its AI image model, that takes aim at professional image editing apps by introducing layers and transparent backgrounds. [ Read More ]",
+      "summaryZh": "Google has released the latest version of Nano Banana, its AI image model, that takes aim at professional image editing apps by introducing layers and transparent backgrounds. [ Read More ]",
+      "url": "https://petapixel.com/2026/12/09/googles-nano-banana-3-can-edit-layers-like-a-professional-image-editor/",
+      "normalizedUrl": "https://petapixel.com/2026/12/09/googles-nano-banana-3-can-edit-layers-like-a-professional-image-editor",
+      "publishedAt": "2026-12-09T16:02:06.000Z",
+      "source": {
+        "id": "petapixel",
+        "name": "PetaPixel",
+        "category": "影像综合",
+        "priority": "P0",
+        "language": "en",
+        "region": "US"
+      },
+      "projectCategory": "AI 与计算影像",
+      "projectStage": "已发布",
+      "projectFormat": "AI 模型",
+      "innovationScore": 73,
+      "innovationReasons": [
+        "AI 影像",
+        "计算影像"
+      ],
+      "references": [
+        {
+          "title": "Google’s Nano Banana 3 Can Edit Layers Like a Professional Image Editor",
+          "url": "https://petapixel.com/2026/12/09/googles-nano-banana-3-can-edit-layers-like-a-professional-image-editor/",
+          "source": "PetaPixel",
+          "publishedAt": "2026-12-09T16:02:06.000Z"
+        },
+        {
+          "title": "Nano Banana 3: Google’s Most Precise Image Model Moves Into Professional Territory",
+          "url": "https://www.cined.com/google-nano-banana-3-released-object-isolation-editable-layers-hex-color-8k-upscaling/",
+          "source": "CineD",
+          "publishedAt": "2026-12-09T08:20:02.000Z"
+        }
+      ],
+      "baseScore": 73,
+      "firstSeenAt": "2026-12-09T16:37:27.554Z",
+      "lastSeenAt": "2026-12-09T16:37:27.554Z",
+      "imageUrl": "https://petapixel.com/assets/uploads/2026/12/Nano-Banana-3.jpg",
+      "imageCheckedAt": "2026-12-09T16:37:27.554Z"
+    },
+    {
       "id": "e30e16f638a6ced987c97aa2c0590ada5e382601",
       "title": "Insta360 has a new gadget that could make holiday photos so much better",
       "titleZh": "Insta360 has a new gadget that could make holiday photos so much better",
@@ -182,7 +265,7 @@
       "summaryZh": "Your camera roll is probably full of pictures you love, pictures you hate, and approximately 200 selfies you took before finding one that was actually Instagram-worthy. But what if you could stop compromising on selfie quality altogether? Insta360, the imaging company also behind the Antigravity drone brand, has a new $119.99 gadget that can make your smartphone’s best camera your go-to selfie camera. more…",
       "url": "https://dronedj.com/2026/12/08/insta360-snap-remote-selfie-screen/",
       "normalizedUrl": "https://dronedj.com/2026/12/08/insta360-snap-remote-selfie-screen",
-      "publishedAt": "2026-12-08T15:12:00.000Z",
+      "publishedAt": "2026-12-09T07:42:00.000Z",
       "source": {
         "id": "dronedj",
         "name": "DroneDJ",
@@ -208,7 +291,7 @@
       ],
       "baseScore": 77,
       "firstSeenAt": "2026-12-08T16:41:26.638Z",
-      "lastSeenAt": "2026-12-09T02:36:28.528Z",
+      "lastSeenAt": "2026-12-09T16:37:27.554Z",
       "imageUrl": "https://dronedj.com/wp-content/uploads/sites/2/2026/12/insta360-Snap-Remote-selfie-screen.jpg?quality=82&strip=all&resize=1200,628",
       "imageCheckedAt": "2026-12-08T16:41:26.638Z"
     },
@@ -246,7 +329,7 @@
       ],
       "baseScore": 72,
       "firstSeenAt": "2026-12-08T04:25:00.554Z",
-      "lastSeenAt": "2026-12-09T02:36:28.528Z",
+      "lastSeenAt": "2026-12-09T16:37:27.554Z",
       "imageUrl": "http://photorumors.com/wp-content/uploads/2026/12/Hasselblad-compact-camera-rumors.png",
       "imageCheckedAt": "2026-12-08T04:25:00.554Z"
     },
@@ -336,7 +419,7 @@
       ],
       "baseScore": 77,
       "firstSeenAt": "2026-12-04T07:54:23.718Z",
-      "lastSeenAt": "2026-12-09T02:36:28.528Z",
+      "lastSeenAt": "2026-12-09T16:37:27.554Z",
       "imageUrl": "https://ymcinema.com/wp-content/uploads/2026/12/Nikon-ZR-Joins-KOMODO-and-V-RAPTOR-in-the-RED-Control-App.001.webp",
       "imageCheckedAt": "2026-12-04T07:54:23.718Z"
     },
@@ -380,7 +463,7 @@
       ],
       "baseScore": 81,
       "firstSeenAt": "2026-12-01T10:53:32.795Z",
-      "lastSeenAt": "2026-12-09T02:36:28.528Z",
+      "lastSeenAt": "2026-12-09T16:37:27.554Z",
       "imageUrl": "https://dronedj.com/wp-content/uploads/sites/2/2026/12/new-ruko-drone-f11-pro-plus-2-rc4-touchscreen-controller.jpg?quality=82&strip=all&resize=1200,628",
       "imageCheckedAt": "2026-12-01T10:53:32.795Z"
     },
@@ -1053,7 +1136,7 @@
       ],
       "baseScore": 81,
       "firstSeenAt": "2026-11-15T01:53:53.293Z",
-      "lastSeenAt": "2026-12-09T02:36:28.528Z",
+      "lastSeenAt": "2026-12-09T16:37:27.554Z",
       "imageUrl": "https://liliputing.com/wp-content/uploads/2026/11/librem-5v2-e1794696405875.jpg",
       "imageCheckedAt": "2026-11-15T01:53:53.293Z"
     },
@@ -1842,7 +1925,7 @@
       ],
       "baseScore": 74,
       "firstSeenAt": "2026-11-04T21:20:28.318Z",
-      "lastSeenAt": "2026-12-09T02:36:28.528Z",
+      "lastSeenAt": "2026-12-09T16:37:27.554Z",
       "imageUrl": "https://liliputing.com/wp-content/uploads/2026/11/featured-another-mini-laptop-for-distraction-free.webp",
       "imageCheckedAt": "2026-11-04T21:20:28.318Z"
     },
@@ -1963,7 +2046,7 @@
       ],
       "baseScore": 73,
       "firstSeenAt": "2026-11-03T02:54:59.857Z",
-      "lastSeenAt": "2026-12-09T02:36:28.528Z",
+      "lastSeenAt": "2026-12-09T16:37:27.554Z",
       "imageUrl": "https://liliputing.com/wp-content/uploads/2026/11/featured-zotacs-new-fanless-wildcat-lake-mini-pc-a.webp",
       "imageCheckedAt": "2026-11-03T02:54:59.857Z"
     },
@@ -2453,7 +2536,7 @@
       ],
       "baseScore": 89,
       "firstSeenAt": "2026-10-28T21:02:49.460Z",
-      "lastSeenAt": "2026-12-09T02:36:28.528Z",
+      "lastSeenAt": "2026-12-09T16:37:27.554Z",
       "imageUrl": "https://liliputing.com/wp-content/uploads/2026/10/featured-gpd-win-mini-ultra-mini-laptop-with-intel.webp",
       "imageCheckedAt": "2026-10-28T21:02:49.460Z"
     },
@@ -5323,7 +5406,7 @@
       ],
       "baseScore": 77,
       "firstSeenAt": "2026-10-19T09:56:42.316Z",
-      "lastSeenAt": "2026-12-09T02:36:28.528Z",
+      "lastSeenAt": "2026-12-09T16:37:27.554Z",
       "imageUrl": "",
       "imageCheckedAt": "2026-10-19T09:56:42.316Z"
     },
