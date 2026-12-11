@@ -1,20 +1,20 @@
 {
-  "generatedAt": "2026-12-10T06:53:58.693Z",
-  "sourceGeneratedAt": "2026-12-10T06:51:43.208Z",
+  "generatedAt": "2026-12-11T00:07:52.453Z",
+  "sourceGeneratedAt": "2026-12-11T00:07:46.239Z",
   "criteriaVersion": 2,
   "stats": {
-    "scannedThisRun": 205,
-    "acceptedThisRun": 16,
-    "newThisRun": 5,
-    "projectCount": 141,
+    "scannedThisRun": 203,
+    "acceptedThisRun": 15,
+    "newThisRun": 2,
+    "projectCount": 143,
     "categoryCount": 7,
     "sourceCount": 23,
-    "withImageCount": 125
+    "withImageCount": 127
   },
   "categoryCounts": {
-    "专业影像新技术": 50,
+    "专业影像新技术": 51,
+    "空间影像与显示": 29,
     "创新光学与传感": 29,
-    "空间影像与显示": 28,
     "智能相机与机器人": 13,
     "运动影像与航拍": 9,
     "AI 与计算影像": 8,
@@ -55,7 +55,7 @@
       ],
       "baseScore": 65,
       "firstSeenAt": "2026-12-08T16:41:26.638Z",
-      "lastSeenAt": "2026-12-10T06:53:58.693Z",
+      "lastSeenAt": "2026-12-11T00:07:52.453Z",
       "imageUrl": "https://static.makuake.com/upload/project/54891/main_54891.png?version=1796721305&amp;width=690&amp;height=388",
       "imageCheckedAt": "2026-12-08T16:41:26.638Z"
     },
@@ -213,6 +213,82 @@
       "imageCheckedAt": "2026-11-26T23:50:50.135Z"
     },
     {
+      "id": "0df4c36a87144ba7333d7a8d01c7da55e05293ed",
+      "title": "One Key Press Per Frame: Valoi Motorized Advancer Scans a 35mm Roll in 45 Seconds",
+      "titleZh": "One Key Press Per Frame: Valoi Motorized Advancer Scans a 35mm Roll in 45 Seconds",
+      "summary": "Valoi's Motorized Advancer pulls film through the easy35 V2, easy120 and studio360 holders and fires your camera with one key press, cutting a 36-exposure 35mm roll scan to as little as 45 seconds. Prices run $253 to $275, shipping December 14.",
+      "summaryZh": "Valoi's Motorized Advancer pulls film through the easy35 V2, easy120 and studio360 holders and fires your camera with one key press, cutting a 36-exposure 35mm roll scan to as little as 45 seconds. Prices run $253 to $275, shipping December 14.",
+      "url": "https://the-gadgeteer.com/2026/12/10/valoi-motorized-advancer-easy35-v2/",
+      "normalizedUrl": "https://the-gadgeteer.com/2026/12/10/valoi-motorized-advancer-easy35-v2",
+      "publishedAt": "2026-12-10T21:00:00.000Z",
+      "source": {
+        "id": "the-gadgeteer",
+        "name": "The Gadgeteer",
+        "category": "新兴产品/硬件",
+        "priority": "P1",
+        "language": "en",
+        "region": "US"
+      },
+      "projectCategory": "专业影像新技术",
+      "projectStage": "已发布",
+      "projectFormat": "硬件产品",
+      "innovationScore": 79,
+      "innovationReasons": [
+        "新视角采集"
+      ],
+      "references": [
+        {
+          "title": "One Key Press Per Frame: Valoi Motorized Advancer Scans a 35mm Roll in 45 Seconds",
+          "url": "https://the-gadgeteer.com/2026/12/10/valoi-motorized-advancer-easy35-v2/",
+          "source": "The Gadgeteer",
+          "publishedAt": "2026-12-10T21:00:00.000Z"
+        }
+      ],
+      "baseScore": 79,
+      "firstSeenAt": "2026-12-11T00:07:52.453Z",
+      "lastSeenAt": "2026-12-11T00:07:52.453Z",
+      "imageUrl": "https://the-gadgeteer.com/wp-content/uploads/2026/12/hero-valoi-controller-macro.jpg",
+      "imageCheckedAt": "2026-12-11T00:07:52.453Z"
+    },
+    {
+      "id": "790933f2c92ce8f8b1ce444414436f56187afcbd",
+      "title": "Google Hopes to Avoid Stepping on Glass Again, As It Launches Designer \"Intelligent Eyewear\"",
+      "titleZh": "Google Hopes to Avoid Stepping on Glass Again, As It Launches Designer \"Intelligent Eyewear\"",
+      "summary": "Screen-free smart glasses powered by Samsung and built by Warby Parker and Gentle Monster are available to buy now.",
+      "summaryZh": "Screen-free smart glasses powered by Samsung and built by Warby Parker and Gentle Monster are available to buy now.",
+      "url": "https://www.hackster.io/news/google-hopes-to-avoid-stepping-on-glass-again-as-it-launches-designer-intelligent-eyewear-7b2cc3cdd569",
+      "normalizedUrl": "https://hackster.io/news/google-hopes-to-avoid-stepping-on-glass-again-as-it-launches-designer-intelligent-eyewear-7b2cc3cdd569",
+      "publishedAt": "2026-12-10T17:02:45.000Z",
+      "source": {
+        "id": "hackster",
+        "name": "Hackster News",
+        "category": "新兴产品/创客",
+        "priority": "P1",
+        "language": "en",
+        "region": "Global"
+      },
+      "projectCategory": "空间影像与显示",
+      "projectStage": "已公布",
+      "projectFormat": "硬件产品",
+      "innovationScore": 79,
+      "innovationReasons": [
+        "空间影像"
+      ],
+      "references": [
+        {
+          "title": "Google Hopes to Avoid Stepping on Glass Again, As It Launches Designer \"Intelligent Eyewear\"",
+          "url": "https://www.hackster.io/news/google-hopes-to-avoid-stepping-on-glass-again-as-it-launches-designer-intelligent-eyewear-7b2cc3cdd569",
+          "source": "Hackster News",
+          "publishedAt": "2026-12-10T17:02:45.000Z"
+        }
+      ],
+      "baseScore": 79,
+      "firstSeenAt": "2026-12-11T00:07:52.453Z",
+      "lastSeenAt": "2026-12-11T00:07:52.453Z",
+      "imageUrl": "https://hackster.imgix.net/uploads/attachments/2036763/_4ozCKsUDb5.blob?auto=compress%2Cformat&amp;w=600&amp;h=450&amp;fit=min",
+      "imageCheckedAt": "2026-12-11T00:07:52.453Z"
+    },
+    {
       "id": "5e4821fa3c631268f76cc9223aaf7fff84ed7f6e",
       "title": "Xiaomi’s Smart Glasses Have a 4K Camera, Eye Tracking, and Take Aim at Meta’s Ray-Bans",
       "titleZh": "小米智能眼镜配备 4K 摄像头、眼动追踪，瞄准 Meta 雷朋眼镜",
@@ -294,7 +370,7 @@
       ],
       "baseScore": 73,
       "firstSeenAt": "2026-12-09T16:37:27.554Z",
-      "lastSeenAt": "2026-12-10T06:53:58.693Z",
+      "lastSeenAt": "2026-12-11T00:07:52.453Z",
       "imageUrl": "https://petapixel.com/assets/uploads/2026/12/Nano-Banana-3.jpg",
       "imageCheckedAt": "2026-12-09T16:37:27.554Z"
     },
@@ -333,7 +409,7 @@
       ],
       "baseScore": 84,
       "firstSeenAt": "2026-12-08T16:41:26.638Z",
-      "lastSeenAt": "2026-12-10T06:53:58.693Z",
+      "lastSeenAt": "2026-12-11T00:07:52.453Z",
       "imageUrl": "https://dronedj.com/wp-content/uploads/sites/2/2026/12/insta360-Snap-Remote-selfie-screen.jpg?quality=82&strip=all&resize=1200,628",
       "imageCheckedAt": "2026-12-08T16:41:26.638Z"
     },
@@ -410,7 +486,7 @@
       ],
       "baseScore": 78,
       "firstSeenAt": "2026-12-10T06:53:58.693Z",
-      "lastSeenAt": "2026-12-10T06:53:58.693Z",
+      "lastSeenAt": "2026-12-11T00:07:52.453Z",
       "imageUrl": "https://cdn.mos.cms.futurecdn.net/mSUi7b3oPH4HaHYs9deCZS-1108-80.jpg",
       "imageCheckedAt": "2026-12-10T06:53:58.693Z"
     },
@@ -450,7 +526,7 @@
       ],
       "baseScore": 82,
       "firstSeenAt": "2026-12-10T06:53:58.693Z",
-      "lastSeenAt": "2026-12-10T06:53:58.693Z",
+      "lastSeenAt": "2026-12-11T00:07:52.453Z",
       "imageUrl": "https://dronedj.com/wp-content/uploads/sites/2/2026/12/XTND-xos-command-ai-remote.jpg?quality=82&strip=all&resize=1200,628",
       "imageCheckedAt": "2026-12-10T06:53:58.693Z"
     },
@@ -489,7 +565,7 @@
       ],
       "baseScore": 79,
       "firstSeenAt": "2026-12-08T04:25:00.554Z",
-      "lastSeenAt": "2026-12-10T06:53:58.693Z",
+      "lastSeenAt": "2026-12-11T00:07:52.453Z",
       "imageUrl": "http://photorumors.com/wp-content/uploads/2026/12/Hasselblad-compact-camera-rumors.png",
       "imageCheckedAt": "2026-12-08T04:25:00.554Z"
     },
@@ -618,7 +694,7 @@
       ],
       "baseScore": 77,
       "firstSeenAt": "2026-12-04T07:54:23.718Z",
-      "lastSeenAt": "2026-12-10T06:53:58.693Z",
+      "lastSeenAt": "2026-12-11T00:07:52.453Z",
       "imageUrl": "https://ymcinema.com/wp-content/uploads/2026/12/Nikon-ZR-Joins-KOMODO-and-V-RAPTOR-in-the-RED-Control-App.001.webp",
       "imageCheckedAt": "2026-12-04T07:54:23.718Z"
     },
@@ -663,7 +739,7 @@
       ],
       "baseScore": 81,
       "firstSeenAt": "2026-12-01T10:53:32.795Z",
-      "lastSeenAt": "2026-12-10T06:53:58.693Z",
+      "lastSeenAt": "2026-12-11T00:07:52.453Z",
       "imageUrl": "https://dronedj.com/wp-content/uploads/sites/2/2026/12/new-ruko-drone-f11-pro-plus-2-rc4-touchscreen-controller.jpg?quality=82&strip=all&resize=1200,628",
       "imageCheckedAt": "2026-12-01T10:53:32.795Z"
     },
@@ -1337,7 +1413,7 @@
       ],
       "baseScore": 88,
       "firstSeenAt": "2026-11-15T01:53:53.293Z",
-      "lastSeenAt": "2026-12-10T06:53:58.693Z",
+      "lastSeenAt": "2026-12-11T00:07:52.453Z",
       "imageUrl": "https://liliputing.com/wp-content/uploads/2026/11/librem-5v2-e1794696405875.jpg",
       "imageCheckedAt": "2026-11-15T01:53:53.293Z"
     },
@@ -2127,7 +2203,7 @@
       ],
       "baseScore": 88,
       "firstSeenAt": "2026-11-04T21:20:28.318Z",
-      "lastSeenAt": "2026-12-10T06:53:58.693Z",
+      "lastSeenAt": "2026-12-11T00:07:52.453Z",
       "imageUrl": "https://liliputing.com/wp-content/uploads/2026/11/featured-another-mini-laptop-for-distraction-free.webp",
       "imageCheckedAt": "2026-11-04T21:20:28.318Z"
     },
@@ -2248,7 +2324,7 @@
       ],
       "baseScore": 73,
       "firstSeenAt": "2026-11-03T02:54:59.857Z",
-      "lastSeenAt": "2026-12-10T06:53:58.693Z",
+      "lastSeenAt": "2026-12-11T00:07:52.453Z",
       "imageUrl": "https://liliputing.com/wp-content/uploads/2026/11/featured-zotacs-new-fanless-wildcat-lake-mini-pc-a.webp",
       "imageCheckedAt": "2026-11-03T02:54:59.857Z"
     },
@@ -2738,7 +2814,7 @@
       ],
       "baseScore": 89,
       "firstSeenAt": "2026-10-28T21:02:49.460Z",
-      "lastSeenAt": "2026-12-10T06:53:58.693Z",
+      "lastSeenAt": "2026-12-11T00:07:52.453Z",
       "imageUrl": "https://liliputing.com/wp-content/uploads/2026/10/featured-gpd-win-mini-ultra-mini-laptop-with-intel.webp",
       "imageCheckedAt": "2026-10-28T21:02:49.460Z"
     },
@@ -5608,7 +5684,7 @@
       ],
       "baseScore": 77,
       "firstSeenAt": "2026-10-19T09:56:42.316Z",
-      "lastSeenAt": "2026-12-10T06:53:58.693Z",
+      "lastSeenAt": "2026-12-11T00:07:52.453Z",
       "imageUrl": "",
       "imageCheckedAt": "2026-10-19T09:56:42.316Z"
     },
