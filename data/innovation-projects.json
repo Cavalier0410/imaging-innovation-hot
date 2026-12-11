@@ -1,18 +1,18 @@
 {
-  "generatedAt": "2026-12-11T00:07:52.453Z",
-  "sourceGeneratedAt": "2026-12-11T00:07:46.239Z",
+  "generatedAt": "2026-12-11T15:00:42.610Z",
+  "sourceGeneratedAt": "2026-12-11T15:00:32.506Z",
   "criteriaVersion": 2,
   "stats": {
-    "scannedThisRun": 203,
-    "acceptedThisRun": 15,
-    "newThisRun": 2,
-    "projectCount": 143,
+    "scannedThisRun": 202,
+    "acceptedThisRun": 13,
+    "newThisRun": 1,
+    "projectCount": 144,
     "categoryCount": 7,
     "sourceCount": 23,
-    "withImageCount": 127
+    "withImageCount": 128
   },
   "categoryCounts": {
-    "专业影像新技术": 51,
+    "专业影像新技术": 52,
     "空间影像与显示": 29,
     "创新光学与传感": 29,
     "智能相机与机器人": 13,
@@ -21,6 +21,44 @@
     "便携与移动创作": 4
   },
   "projects": [
+    {
+      "id": "9e37cf426f0cdb3462fb4e414d49ec884d00b576",
+      "title": "光るQRコード！写真やメッセージ書き換えOK アウトドア・迷子札・防災に！",
+      "titleZh": "光るQRコード！写真やメッセージ書き換えOK アウトドア・迷子札・防災に！",
+      "summary": "「再帰性反射可変QRコード」 「再帰性反射可変QRコード」は、再帰性反射材と可変QRコードを組み合わせた先進的な防災ツールです。特殊な再帰性反射素材がレーザー光を高感度に反射するため、山岳や海上といった無線通信が困難な環境でも、ドローンによるレーザー捜索で迅速かつ広範囲な捜索が可能となります。尚、再帰性反射材をQRコードにしているのは個別識別を可能とし、他の反射材からのゴミ信号と区別して、捜索時間の短縮を図るためです。 可変QRコード にしていることによって、写真やメッセージを自由に登録・書き換えが可能になります。普段はこの機能を活用して、コミュニケーションツールとして楽しめます。例えば、今日食べたランチの写真やコメントをアップして、友達にQRコードをスマホで撮影してもらえば、写真とコメントが表示されて楽しめます。普段の日常では画期的なコミュニケーションツールとして楽しめます。Webサービスの利用期間には制限はありません。 あなたのお気に入りの服にアイロンプリントor 面ファスナーで装着 あなたのお気に入りの服に上記の「再帰性反射可変QRコード」（緑・赤・黒・紺／５角・８角・10角）を熱圧着アイロンプリントすることができます。 アイロンプリントを予め黒色の不織布（フェルト）にプリントしたものをリターンとしてご提供します。面ファスナーでお気に入りの服に装着ください。面ファスナーで装着すると取り外しが容易にできる利点があります。 「再帰性反射可変QRコード」は迷子札に 普段は写真とメッセージをアップして、友達にQRコードをスマホで撮影してもらえば、名刺代わりに利用できます。お子様の服や鞄に付けておけば「迷子札」の役目をします。 ペット服に「再帰性反射可変QRコード」 アイロンプリントのアイテムを家族同然の可愛いペット服に装着すれば、「迷子札」の役目をします。愛犬や愛猫の服に装着しておけば、ペットが迷子になった時にQRコードをスマホで撮影してもらって、メッセージや連絡先を表示することができます。可変QRコードですから、迷子になってからメッセージの内容を書き換えすることもできる優れものです。 「レーザー捜索」を実現するためには、「再帰性反射QRコード」を事前に装着しておくことが必要不可欠です。平時から「レーザー捜索」というオプションを考えていただき、何らかの形でアイテムを装着することを推奨いたします。災害時の緊急避難用バッグに「再帰性反射可変QRコード」を入れておくのも効果的だと思います。 「レーザー捜索」は、近い将来社会に必ず必要な技術です。皆様に本アイテムをご使用いただいて、普及に応援をいただけますようにお願い申し上げます。 FAQ Q.初期不良時を確認した時にはどうしたらいいですか？ A.プロジェクトページの「実行者にメッセージ」よりご連絡ください。至急対応さ",
+      "summaryZh": "「再帰性反射可変QRコード」 「再帰性反射可変QRコード」は、再帰性反射材と可変QRコードを組み合わせた先進的な防災ツールです。特殊な再帰性反射素材がレーザー光を高感度に反射するため、山岳や海上といった無線通信が困難な環境でも、ドローンによるレーザー捜索で迅速かつ広範囲な捜索が可能となります。尚、再帰性反射材をQRコードにしているのは個別識別を可能とし、他の反射材からのゴミ信号と区別して、捜索時間の短縮を図るためです。 可変QRコード にしていることによって、写真やメッセージを自由に登録・書き換えが可能になります。普段はこの機能を活用して、コミュニケーションツールとして楽しめます。例えば、今日食べたランチの写真やコメントをアップして、友達にQRコードをスマホで撮影してもらえば、写真とコメントが表示されて楽しめます。普段の日常では画期的なコミュニケーションツールとして楽しめます。Webサービスの利用期間には制限はありません。 あなたのお気に入りの服にアイロンプリントor 面ファスナーで装着 あなたのお気に入りの服に上記の「再帰性反射可変QRコード」（緑・赤・黒・紺／５角・８角・10角）を熱圧着アイロンプリントすることができます",
+      "url": "https://www.makuake.com/project/hikarisearch2/",
+      "normalizedUrl": "https://makuake.com/project/hikarisearch2",
+      "publishedAt": "2026-12-20T22:00:00.000Z",
+      "source": {
+        "id": "makuake",
+        "name": "Makuake",
+        "category": "众筹/日本",
+        "priority": "P1",
+        "language": "ja",
+        "region": "JP"
+      },
+      "projectCategory": "专业影像新技术",
+      "projectStage": "持续观察",
+      "projectFormat": "硬件产品",
+      "innovationScore": 73,
+      "innovationReasons": [
+        "众筹验证"
+      ],
+      "references": [
+        {
+          "title": "光るQRコード！写真やメッセージ書き換えOK アウトドア・迷子札・防災に！",
+          "url": "https://www.makuake.com/project/hikarisearch2/",
+          "source": "Makuake",
+          "publishedAt": "2026-12-20T22:00:00.000Z"
+        }
+      ],
+      "baseScore": 73,
+      "firstSeenAt": "2026-12-11T15:00:42.610Z",
+      "lastSeenAt": "2026-12-11T15:00:42.610Z",
+      "imageUrl": "https://static.makuake.com/upload/project/54949/main_54949.png?version=1796959948&amp;width=690&amp;height=388",
+      "imageCheckedAt": "2026-12-11T15:00:42.610Z"
+    },
     {
       "id": "862f55c8313741737b5bf717ecd5026199a418dd",
       "title": "【カチン！と閉じて撮影】日常を映画のワンシーンに変える超小型カチンコ型ミニカメラ",
@@ -254,8 +292,8 @@
       "id": "790933f2c92ce8f8b1ce444414436f56187afcbd",
       "title": "Google Hopes to Avoid Stepping on Glass Again, As It Launches Designer \"Intelligent Eyewear\"",
       "titleZh": "Google Hopes to Avoid Stepping on Glass Again, As It Launches Designer \"Intelligent Eyewear\"",
-      "summary": "Screen-free smart glasses powered by Samsung and built by Warby Parker and Gentle Monster are available to buy now.",
-      "summaryZh": "Screen-free smart glasses powered by Samsung and built by Warby Parker and Gentle Monster are available to buy now.",
+      "summary": "Screen-free smart glasses powered by Samsung and built by Warby Parker and Gentle Monster are now available to buy.",
+      "summaryZh": "Screen-free smart glasses powered by Samsung and built by Warby Parker and Gentle Monster are now available to buy.",
       "url": "https://www.hackster.io/news/google-hopes-to-avoid-stepping-on-glass-again-as-it-launches-designer-intelligent-eyewear-7b2cc3cdd569",
       "normalizedUrl": "https://hackster.io/news/google-hopes-to-avoid-stepping-on-glass-again-as-it-launches-designer-intelligent-eyewear-7b2cc3cdd569",
       "publishedAt": "2026-12-10T17:02:45.000Z",
@@ -268,7 +306,7 @@
         "region": "Global"
       },
       "projectCategory": "空间影像与显示",
-      "projectStage": "已公布",
+      "projectStage": "已发布",
       "projectFormat": "硬件产品",
       "innovationScore": 79,
       "innovationReasons": [
@@ -284,7 +322,7 @@
       ],
       "baseScore": 79,
       "firstSeenAt": "2026-12-11T00:07:52.453Z",
-      "lastSeenAt": "2026-12-11T00:07:52.453Z",
+      "lastSeenAt": "2026-12-11T15:00:42.610Z",
       "imageUrl": "https://hackster.imgix.net/uploads/attachments/2036763/_4ozCKsUDb5.blob?auto=compress%2Cformat&amp;w=600&amp;h=450&amp;fit=min",
       "imageCheckedAt": "2026-12-11T00:07:52.453Z"
     },
@@ -409,7 +447,7 @@
       ],
       "baseScore": 84,
       "firstSeenAt": "2026-12-08T16:41:26.638Z",
-      "lastSeenAt": "2026-12-11T00:07:52.453Z",
+      "lastSeenAt": "2026-12-11T15:00:42.610Z",
       "imageUrl": "https://dronedj.com/wp-content/uploads/sites/2/2026/12/insta360-Snap-Remote-selfie-screen.jpg?quality=82&strip=all&resize=1200,628",
       "imageCheckedAt": "2026-12-08T16:41:26.638Z"
     },
@@ -486,7 +524,7 @@
       ],
       "baseScore": 78,
       "firstSeenAt": "2026-12-10T06:53:58.693Z",
-      "lastSeenAt": "2026-12-11T00:07:52.453Z",
+      "lastSeenAt": "2026-12-11T15:00:42.610Z",
       "imageUrl": "https://cdn.mos.cms.futurecdn.net/mSUi7b3oPH4HaHYs9deCZS-1108-80.jpg",
       "imageCheckedAt": "2026-12-10T06:53:58.693Z"
     },
@@ -526,7 +564,7 @@
       ],
       "baseScore": 82,
       "firstSeenAt": "2026-12-10T06:53:58.693Z",
-      "lastSeenAt": "2026-12-11T00:07:52.453Z",
+      "lastSeenAt": "2026-12-11T15:00:42.610Z",
       "imageUrl": "https://dronedj.com/wp-content/uploads/sites/2/2026/12/XTND-xos-command-ai-remote.jpg?quality=82&strip=all&resize=1200,628",
       "imageCheckedAt": "2026-12-10T06:53:58.693Z"
     },
@@ -565,7 +603,7 @@
       ],
       "baseScore": 79,
       "firstSeenAt": "2026-12-08T04:25:00.554Z",
-      "lastSeenAt": "2026-12-11T00:07:52.453Z",
+      "lastSeenAt": "2026-12-11T15:00:42.610Z",
       "imageUrl": "http://photorumors.com/wp-content/uploads/2026/12/Hasselblad-compact-camera-rumors.png",
       "imageCheckedAt": "2026-12-08T04:25:00.554Z"
     },
@@ -694,7 +732,7 @@
       ],
       "baseScore": 77,
       "firstSeenAt": "2026-12-04T07:54:23.718Z",
-      "lastSeenAt": "2026-12-11T00:07:52.453Z",
+      "lastSeenAt": "2026-12-11T15:00:42.610Z",
       "imageUrl": "https://ymcinema.com/wp-content/uploads/2026/12/Nikon-ZR-Joins-KOMODO-and-V-RAPTOR-in-the-RED-Control-App.001.webp",
       "imageCheckedAt": "2026-12-04T07:54:23.718Z"
     },
@@ -739,7 +777,7 @@
       ],
       "baseScore": 81,
       "firstSeenAt": "2026-12-01T10:53:32.795Z",
-      "lastSeenAt": "2026-12-11T00:07:52.453Z",
+      "lastSeenAt": "2026-12-11T15:00:42.610Z",
       "imageUrl": "https://dronedj.com/wp-content/uploads/sites/2/2026/12/new-ruko-drone-f11-pro-plus-2-rc4-touchscreen-controller.jpg?quality=82&strip=all&resize=1200,628",
       "imageCheckedAt": "2026-12-01T10:53:32.795Z"
     },
@@ -1413,7 +1451,7 @@
       ],
       "baseScore": 88,
       "firstSeenAt": "2026-11-15T01:53:53.293Z",
-      "lastSeenAt": "2026-12-11T00:07:52.453Z",
+      "lastSeenAt": "2026-12-11T15:00:42.610Z",
       "imageUrl": "https://liliputing.com/wp-content/uploads/2026/11/librem-5v2-e1794696405875.jpg",
       "imageCheckedAt": "2026-11-15T01:53:53.293Z"
     },
@@ -2203,7 +2241,7 @@
       ],
       "baseScore": 88,
       "firstSeenAt": "2026-11-04T21:20:28.318Z",
-      "lastSeenAt": "2026-12-11T00:07:52.453Z",
+      "lastSeenAt": "2026-12-11T15:00:42.610Z",
       "imageUrl": "https://liliputing.com/wp-content/uploads/2026/11/featured-another-mini-laptop-for-distraction-free.webp",
       "imageCheckedAt": "2026-11-04T21:20:28.318Z"
     },
@@ -2324,7 +2362,7 @@
       ],
       "baseScore": 73,
       "firstSeenAt": "2026-11-03T02:54:59.857Z",
-      "lastSeenAt": "2026-12-11T00:07:52.453Z",
+      "lastSeenAt": "2026-12-11T15:00:42.610Z",
       "imageUrl": "https://liliputing.com/wp-content/uploads/2026/11/featured-zotacs-new-fanless-wildcat-lake-mini-pc-a.webp",
       "imageCheckedAt": "2026-11-03T02:54:59.857Z"
     },
@@ -2641,6 +2679,12 @@
       ],
       "references": [
         {
+          "title": "OPPO Teases a Possible DJI Osmo Pocket Rival – Dual Lenses, 1-Inch Sensor, 17 Stops of Dynamic Range",
+          "url": "https://www.cined.com/oppo-teases-a-possible-dji-osmo-pocket-rival-dual-lenses-1-inch-sensor-17-stops-of-dynamic-range/",
+          "source": "CineD",
+          "publishedAt": "2026-12-11T09:02:07.000Z"
+        },
+        {
           "title": "Sony Announces a 50MP Sensor With Up to 17 Stops of Dynamic Range and 4K 120 FPS",
           "url": "https://ymcinema.com/2026/10/30/sony-50mp-sensor-17-stops-4k-120fps/",
           "source": "Y.M.Cinema",
@@ -2814,7 +2858,7 @@
       ],
       "baseScore": 89,
       "firstSeenAt": "2026-10-28T21:02:49.460Z",
-      "lastSeenAt": "2026-12-11T00:07:52.453Z",
+      "lastSeenAt": "2026-12-11T15:00:42.610Z",
       "imageUrl": "https://liliputing.com/wp-content/uploads/2026/10/featured-gpd-win-mini-ultra-mini-laptop-with-intel.webp",
       "imageCheckedAt": "2026-10-28T21:02:49.460Z"
     },
@@ -5684,7 +5728,7 @@
       ],
       "baseScore": 77,
       "firstSeenAt": "2026-10-19T09:56:42.316Z",
-      "lastSeenAt": "2026-12-11T00:07:52.453Z",
+      "lastSeenAt": "2026-12-11T15:00:42.610Z",
       "imageUrl": "",
       "imageCheckedAt": "2026-10-19T09:56:42.316Z"
     },
