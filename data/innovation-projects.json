@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-11T15:00:42.610Z",
-  "sourceGeneratedAt": "2026-12-11T15:00:32.506Z",
+  "generatedAt": "2026-12-12T07:43:08.858Z",
+  "sourceGeneratedAt": "2026-12-12T07:43:02.832Z",
   "criteriaVersion": 2,
   "stats": {
-    "scannedThisRun": 202,
-    "acceptedThisRun": 13,
-    "newThisRun": 1,
+    "scannedThisRun": 213,
+    "acceptedThisRun": 12,
+    "newThisRun": 0,
     "projectCount": 144,
     "categoryCount": 7,
     "sourceCount": 23,
@@ -322,7 +322,7 @@
       ],
       "baseScore": 79,
       "firstSeenAt": "2026-12-11T00:07:52.453Z",
-      "lastSeenAt": "2026-12-11T15:00:42.610Z",
+      "lastSeenAt": "2026-12-12T07:43:08.858Z",
       "imageUrl": "https://hackster.imgix.net/uploads/attachments/2036763/_4ozCKsUDb5.blob?auto=compress%2Cformat&amp;w=600&amp;h=450&amp;fit=min",
       "imageCheckedAt": "2026-12-11T00:07:52.453Z"
     },
@@ -447,7 +447,7 @@
       ],
       "baseScore": 84,
       "firstSeenAt": "2026-12-08T16:41:26.638Z",
-      "lastSeenAt": "2026-12-11T15:00:42.610Z",
+      "lastSeenAt": "2026-12-12T07:43:08.858Z",
       "imageUrl": "https://dronedj.com/wp-content/uploads/sites/2/2026/12/insta360-Snap-Remote-selfie-screen.jpg?quality=82&strip=all&resize=1200,628",
       "imageCheckedAt": "2026-12-08T16:41:26.638Z"
     },
@@ -524,7 +524,7 @@
       ],
       "baseScore": 78,
       "firstSeenAt": "2026-12-10T06:53:58.693Z",
-      "lastSeenAt": "2026-12-11T15:00:42.610Z",
+      "lastSeenAt": "2026-12-12T07:43:08.858Z",
       "imageUrl": "https://cdn.mos.cms.futurecdn.net/mSUi7b3oPH4HaHYs9deCZS-1108-80.jpg",
       "imageCheckedAt": "2026-12-10T06:53:58.693Z"
     },
@@ -564,7 +564,7 @@
       ],
       "baseScore": 82,
       "firstSeenAt": "2026-12-10T06:53:58.693Z",
-      "lastSeenAt": "2026-12-11T15:00:42.610Z",
+      "lastSeenAt": "2026-12-12T07:43:08.858Z",
       "imageUrl": "https://dronedj.com/wp-content/uploads/sites/2/2026/12/XTND-xos-command-ai-remote.jpg?quality=82&strip=all&resize=1200,628",
       "imageCheckedAt": "2026-12-10T06:53:58.693Z"
     },
@@ -603,7 +603,7 @@
       ],
       "baseScore": 79,
       "firstSeenAt": "2026-12-08T04:25:00.554Z",
-      "lastSeenAt": "2026-12-11T15:00:42.610Z",
+      "lastSeenAt": "2026-12-12T07:43:08.858Z",
       "imageUrl": "http://photorumors.com/wp-content/uploads/2026/12/Hasselblad-compact-camera-rumors.png",
       "imageCheckedAt": "2026-12-08T04:25:00.554Z"
     },
@@ -732,7 +732,7 @@
       ],
       "baseScore": 77,
       "firstSeenAt": "2026-12-04T07:54:23.718Z",
-      "lastSeenAt": "2026-12-11T15:00:42.610Z",
+      "lastSeenAt": "2026-12-12T07:43:08.858Z",
       "imageUrl": "https://ymcinema.com/wp-content/uploads/2026/12/Nikon-ZR-Joins-KOMODO-and-V-RAPTOR-in-the-RED-Control-App.001.webp",
       "imageCheckedAt": "2026-12-04T07:54:23.718Z"
     },
@@ -777,7 +777,7 @@
       ],
       "baseScore": 81,
       "firstSeenAt": "2026-12-01T10:53:32.795Z",
-      "lastSeenAt": "2026-12-11T15:00:42.610Z",
+      "lastSeenAt": "2026-12-12T07:43:08.858Z",
       "imageUrl": "https://dronedj.com/wp-content/uploads/sites/2/2026/12/new-ruko-drone-f11-pro-plus-2-rc4-touchscreen-controller.jpg?quality=82&strip=all&resize=1200,628",
       "imageCheckedAt": "2026-12-01T10:53:32.795Z"
     },
@@ -1451,7 +1451,7 @@
       ],
       "baseScore": 88,
       "firstSeenAt": "2026-11-15T01:53:53.293Z",
-      "lastSeenAt": "2026-12-11T15:00:42.610Z",
+      "lastSeenAt": "2026-12-12T07:43:08.858Z",
       "imageUrl": "https://liliputing.com/wp-content/uploads/2026/11/librem-5v2-e1794696405875.jpg",
       "imageCheckedAt": "2026-11-15T01:53:53.293Z"
     },
@@ -2241,7 +2241,7 @@
       ],
       "baseScore": 88,
       "firstSeenAt": "2026-11-04T21:20:28.318Z",
-      "lastSeenAt": "2026-12-11T15:00:42.610Z",
+      "lastSeenAt": "2026-12-12T07:43:08.858Z",
       "imageUrl": "https://liliputing.com/wp-content/uploads/2026/11/featured-another-mini-laptop-for-distraction-free.webp",
       "imageCheckedAt": "2026-11-04T21:20:28.318Z"
     },
@@ -2362,7 +2362,7 @@
       ],
       "baseScore": 73,
       "firstSeenAt": "2026-11-03T02:54:59.857Z",
-      "lastSeenAt": "2026-12-11T15:00:42.610Z",
+      "lastSeenAt": "2026-12-12T07:43:08.858Z",
       "imageUrl": "https://liliputing.com/wp-content/uploads/2026/11/featured-zotacs-new-fanless-wildcat-lake-mini-pc-a.webp",
       "imageCheckedAt": "2026-11-03T02:54:59.857Z"
     },
@@ -2858,7 +2858,7 @@
       ],
       "baseScore": 89,
       "firstSeenAt": "2026-10-28T21:02:49.460Z",
-      "lastSeenAt": "2026-12-11T15:00:42.610Z",
+      "lastSeenAt": "2026-12-12T07:43:08.858Z",
       "imageUrl": "https://liliputing.com/wp-content/uploads/2026/10/featured-gpd-win-mini-ultra-mini-laptop-with-intel.webp",
       "imageCheckedAt": "2026-10-28T21:02:49.460Z"
     },
@@ -5728,7 +5728,7 @@
       ],
       "baseScore": 77,
       "firstSeenAt": "2026-10-19T09:56:42.316Z",
-      "lastSeenAt": "2026-12-11T15:00:42.610Z",
+      "lastSeenAt": "2026-12-12T07:43:08.858Z",
       "imageUrl": "",
       "imageCheckedAt": "2026-10-19T09:56:42.316Z"
     },
