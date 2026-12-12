@@ -1,7 +1,7 @@
 {
-  "lastDigestAt": "2026-12-11T03:00:32.750Z",
-  "lastDigestDate": "2026-12-11",
-  "lastCount": 2,
+  "lastDigestAt": "2026-12-12T03:00:28.045Z",
+  "lastDigestDate": "2026-12-12",
+  "lastCount": 1,
   "sentProjectIds": [
     "7bd8f0f44bcacee2d5a2c10fa16030696eef4a37",
     "bc11dd1230fa2b534cadcb6a958010056961851b",
@@ -116,6 +116,7 @@
     "5ab90992b5e6512b9fa8b244db1ff9ef4ddd06bc",
     "7ead80ebad288e5081492674fcc9e4eaa74fc081",
     "0df4c36a87144ba7333d7a8d01c7da55e05293ed",
-    "790933f2c92ce8f8b1ce444414436f56187afcbd"
+    "790933f2c92ce8f8b1ce444414436f56187afcbd",
+    "9e37cf426f0cdb3462fb4e414d49ec884d00b576"
   ]
 }
