@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-13T00:05:11.141Z",
-  "sourceGeneratedAt": "2026-12-13T00:05:04.686Z",
+  "generatedAt": "2026-12-13T13:25:17.611Z",
+  "sourceGeneratedAt": "2026-12-13T13:25:07.282Z",
   "criteriaVersion": 2,
   "stats": {
-    "scannedThisRun": 210,
-    "acceptedThisRun": 11,
+    "scannedThisRun": 207,
+    "acceptedThisRun": 10,
     "newThisRun": 0,
     "projectCount": 144,
     "categoryCount": 7,
@@ -293,7 +293,7 @@
       "title": "Google Hopes to Avoid Stepping on Glass Again, As It Launches Designer \"Intelligent Eyewear\"",
       "titleZh": "Google Hopes to Avoid Stepping on Glass Again, As It Launches Designer \"Intelligent Eyewear\"",
       "summary": "Screen-free smart glasses powered by Samsung and built by Warby Parker and Gentle Monster are now available to buy.",
-      "summaryZh": "Screen-free smart glasses powered by Samsung and built by Warby Parker and Gentle Monster are now available to buy.",
+      "summaryZh": "由三星提供支持、Warby Parker 和 Gentle Monster 打造的无屏智能眼镜现已上市。",
       "url": "https://www.hackster.io/news/google-hopes-to-avoid-stepping-on-glass-again-as-it-launches-designer-intelligent-eyewear-7b2cc3cdd569",
       "normalizedUrl": "https://hackster.io/news/google-hopes-to-avoid-stepping-on-glass-again-as-it-launches-designer-intelligent-eyewear-7b2cc3cdd569",
       "publishedAt": "2026-12-10T17:02:45.000Z",
@@ -308,9 +308,10 @@
       "projectCategory": "空间影像与显示",
       "projectStage": "已发布",
       "projectFormat": "硬件产品",
-      "innovationScore": 79,
+      "innovationScore": 86,
       "innovationReasons": [
-        "空间影像"
+        "空间影像",
+        "新产品形态"
       ],
       "references": [
         {
@@ -320,9 +321,9 @@
           "publishedAt": "2026-12-10T17:02:45.000Z"
         }
       ],
-      "baseScore": 79,
+      "baseScore": 86,
       "firstSeenAt": "2026-12-11T00:07:52.453Z",
-      "lastSeenAt": "2026-12-13T00:05:11.141Z",
+      "lastSeenAt": "2026-12-13T13:25:17.611Z",
       "imageUrl": "https://hackster.imgix.net/uploads/attachments/2036763/_4ozCKsUDb5.blob?auto=compress%2Cformat&amp;w=600&amp;h=450&amp;fit=min",
       "imageCheckedAt": "2026-12-11T00:07:52.453Z"
     },
@@ -447,7 +448,7 @@
       ],
       "baseScore": 84,
       "firstSeenAt": "2026-12-08T16:41:26.638Z",
-      "lastSeenAt": "2026-12-13T00:05:11.141Z",
+      "lastSeenAt": "2026-12-13T13:25:17.611Z",
       "imageUrl": "https://dronedj.com/wp-content/uploads/sites/2/2026/12/insta360-Snap-Remote-selfie-screen.jpg?quality=82&strip=all&resize=1200,628",
       "imageCheckedAt": "2026-12-08T16:41:26.638Z"
     },
@@ -564,7 +565,7 @@
       ],
       "baseScore": 82,
       "firstSeenAt": "2026-12-10T06:53:58.693Z",
-      "lastSeenAt": "2026-12-13T00:05:11.141Z",
+      "lastSeenAt": "2026-12-13T13:25:17.611Z",
       "imageUrl": "https://dronedj.com/wp-content/uploads/sites/2/2026/12/XTND-xos-command-ai-remote.jpg?quality=82&strip=all&resize=1200,628",
       "imageCheckedAt": "2026-12-10T06:53:58.693Z"
     },
@@ -603,7 +604,7 @@
       ],
       "baseScore": 79,
       "firstSeenAt": "2026-12-08T04:25:00.554Z",
-      "lastSeenAt": "2026-12-13T00:05:11.141Z",
+      "lastSeenAt": "2026-12-13T13:25:17.611Z",
       "imageUrl": "http://photorumors.com/wp-content/uploads/2026/12/Hasselblad-compact-camera-rumors.png",
       "imageCheckedAt": "2026-12-08T04:25:00.554Z"
     },
@@ -777,7 +778,7 @@
       ],
       "baseScore": 81,
       "firstSeenAt": "2026-12-01T10:53:32.795Z",
-      "lastSeenAt": "2026-12-13T00:05:11.141Z",
+      "lastSeenAt": "2026-12-13T13:25:17.611Z",
       "imageUrl": "https://dronedj.com/wp-content/uploads/sites/2/2026/12/new-ruko-drone-f11-pro-plus-2-rc4-touchscreen-controller.jpg?quality=82&strip=all&resize=1200,628",
       "imageCheckedAt": "2026-12-01T10:53:32.795Z"
     },
@@ -1451,7 +1452,7 @@
       ],
       "baseScore": 88,
       "firstSeenAt": "2026-11-15T01:53:53.293Z",
-      "lastSeenAt": "2026-12-13T00:05:11.141Z",
+      "lastSeenAt": "2026-12-13T13:25:17.611Z",
       "imageUrl": "https://liliputing.com/wp-content/uploads/2026/11/librem-5v2-e1794696405875.jpg",
       "imageCheckedAt": "2026-11-15T01:53:53.293Z"
     },
@@ -2241,7 +2242,7 @@
       ],
       "baseScore": 88,
       "firstSeenAt": "2026-11-04T21:20:28.318Z",
-      "lastSeenAt": "2026-12-13T00:05:11.141Z",
+      "lastSeenAt": "2026-12-13T13:25:17.611Z",
       "imageUrl": "https://liliputing.com/wp-content/uploads/2026/11/featured-another-mini-laptop-for-distraction-free.webp",
       "imageCheckedAt": "2026-11-04T21:20:28.318Z"
     },
@@ -2362,7 +2363,7 @@
       ],
       "baseScore": 73,
       "firstSeenAt": "2026-11-03T02:54:59.857Z",
-      "lastSeenAt": "2026-12-13T00:05:11.141Z",
+      "lastSeenAt": "2026-12-13T13:25:17.611Z",
       "imageUrl": "https://liliputing.com/wp-content/uploads/2026/11/featured-zotacs-new-fanless-wildcat-lake-mini-pc-a.webp",
       "imageCheckedAt": "2026-11-03T02:54:59.857Z"
     },
@@ -2858,7 +2859,7 @@
       ],
       "baseScore": 89,
       "firstSeenAt": "2026-10-28T21:02:49.460Z",
-      "lastSeenAt": "2026-12-13T00:05:11.141Z",
+      "lastSeenAt": "2026-12-13T13:25:17.611Z",
       "imageUrl": "https://liliputing.com/wp-content/uploads/2026/10/featured-gpd-win-mini-ultra-mini-laptop-with-intel.webp",
       "imageCheckedAt": "2026-10-28T21:02:49.460Z"
     },
@@ -5728,7 +5729,7 @@
       ],
       "baseScore": 77,
       "firstSeenAt": "2026-10-19T09:56:42.316Z",
-      "lastSeenAt": "2026-12-13T00:05:11.141Z",
+      "lastSeenAt": "2026-12-13T13:25:17.611Z",
       "imageUrl": "",
       "imageCheckedAt": "2026-10-19T09:56:42.316Z"
     },
