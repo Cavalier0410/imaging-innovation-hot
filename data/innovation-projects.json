@@ -1,19 +1,19 @@
 {
-  "generatedAt": "2026-12-13T13:25:17.611Z",
-  "sourceGeneratedAt": "2026-12-13T13:25:07.282Z",
+  "generatedAt": "2026-12-14T05:03:14.512Z",
+  "sourceGeneratedAt": "2026-12-14T05:03:08.120Z",
   "criteriaVersion": 2,
   "stats": {
-    "scannedThisRun": 207,
-    "acceptedThisRun": 10,
-    "newThisRun": 0,
-    "projectCount": 144,
+    "scannedThisRun": 206,
+    "acceptedThisRun": 11,
+    "newThisRun": 1,
+    "projectCount": 145,
     "categoryCount": 7,
     "sourceCount": 23,
-    "withImageCount": 128
+    "withImageCount": 129
   },
   "categoryCounts": {
     "专业影像新技术": 52,
-    "空间影像与显示": 29,
+    "空间影像与显示": 30,
     "创新光学与传感": 29,
     "智能相机与机器人": 13,
     "运动影像与航拍": 9,
@@ -174,6 +174,44 @@
       "imageCheckedAt": "2026-11-27T18:57:07.238Z"
     },
     {
+      "id": "1865f18887200813e6aafd1a31a75f8e07bc45f8",
+      "title": "In 2027, Apple could launch smart glasses and so many iPhones",
+      "titleZh": "In 2027, Apple could launch smart glasses and so many iPhones",
+      "summary": "Apple will mark the 20-year anniversary of the iPhone with a barrage of new products.",
+      "summaryZh": "Apple will mark the 20-year anniversary of the iPhone with a barrage of new products.",
+      "url": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
+      "normalizedUrl": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones",
+      "publishedAt": "2026-12-13T21:51:05.000Z",
+      "source": {
+        "id": "techcrunch-hardware",
+        "name": "TechCrunch Hardware",
+        "category": "新兴产品/硬件",
+        "priority": "P1",
+        "language": "en",
+        "region": "US"
+      },
+      "projectCategory": "空间影像与显示",
+      "projectStage": "已公布",
+      "projectFormat": "硬件产品",
+      "innovationScore": 79,
+      "innovationReasons": [
+        "空间影像"
+      ],
+      "references": [
+        {
+          "title": "In 2027, Apple could launch smart glasses and so many iPhones",
+          "url": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
+          "source": "TechCrunch Hardware",
+          "publishedAt": "2026-12-13T21:51:05.000Z"
+        }
+      ],
+      "baseScore": 79,
+      "firstSeenAt": "2026-12-14T05:03:14.512Z",
+      "lastSeenAt": "2026-12-14T05:03:14.512Z",
+      "imageUrl": "https://techcrunch.com/wp-content/uploads/2026/11/iphone-duo-GettyImages-2301595744.jpg?w=1024",
+      "imageCheckedAt": "2026-12-14T05:03:14.512Z"
+    },
+    {
       "id": "acf466a0399e5686f6842d98a21b961cefe319db",
       "title": "滑るも、撮るも。これ1本。スマホ・カメラを装着できる撮影ロッド内蔵スキーポール",
       "titleZh": "滑るも、撮るも。これ1本。スマホ・カメラを装着できる撮影ロッド内蔵スキーポール",
@@ -323,7 +361,7 @@
       ],
       "baseScore": 86,
       "firstSeenAt": "2026-12-11T00:07:52.453Z",
-      "lastSeenAt": "2026-12-13T13:25:17.611Z",
+      "lastSeenAt": "2026-12-14T05:03:14.512Z",
       "imageUrl": "https://hackster.imgix.net/uploads/attachments/2036763/_4ozCKsUDb5.blob?auto=compress%2Cformat&amp;w=600&amp;h=450&amp;fit=min",
       "imageCheckedAt": "2026-12-11T00:07:52.453Z"
     },
@@ -448,7 +486,7 @@
       ],
       "baseScore": 84,
       "firstSeenAt": "2026-12-08T16:41:26.638Z",
-      "lastSeenAt": "2026-12-13T13:25:17.611Z",
+      "lastSeenAt": "2026-12-14T05:03:14.512Z",
       "imageUrl": "https://dronedj.com/wp-content/uploads/sites/2/2026/12/insta360-Snap-Remote-selfie-screen.jpg?quality=82&strip=all&resize=1200,628",
       "imageCheckedAt": "2026-12-08T16:41:26.638Z"
     },
@@ -565,7 +603,7 @@
       ],
       "baseScore": 82,
       "firstSeenAt": "2026-12-10T06:53:58.693Z",
-      "lastSeenAt": "2026-12-13T13:25:17.611Z",
+      "lastSeenAt": "2026-12-14T05:03:14.512Z",
       "imageUrl": "https://dronedj.com/wp-content/uploads/sites/2/2026/12/XTND-xos-command-ai-remote.jpg?quality=82&strip=all&resize=1200,628",
       "imageCheckedAt": "2026-12-10T06:53:58.693Z"
     },
@@ -604,7 +642,7 @@
       ],
       "baseScore": 79,
       "firstSeenAt": "2026-12-08T04:25:00.554Z",
-      "lastSeenAt": "2026-12-13T13:25:17.611Z",
+      "lastSeenAt": "2026-12-14T05:03:14.512Z",
       "imageUrl": "http://photorumors.com/wp-content/uploads/2026/12/Hasselblad-compact-camera-rumors.png",
       "imageCheckedAt": "2026-12-08T04:25:00.554Z"
     },
@@ -778,7 +816,7 @@
       ],
       "baseScore": 81,
       "firstSeenAt": "2026-12-01T10:53:32.795Z",
-      "lastSeenAt": "2026-12-13T13:25:17.611Z",
+      "lastSeenAt": "2026-12-14T05:03:14.512Z",
       "imageUrl": "https://dronedj.com/wp-content/uploads/sites/2/2026/12/new-ruko-drone-f11-pro-plus-2-rc4-touchscreen-controller.jpg?quality=82&strip=all&resize=1200,628",
       "imageCheckedAt": "2026-12-01T10:53:32.795Z"
     },
@@ -1452,7 +1490,7 @@
       ],
       "baseScore": 88,
       "firstSeenAt": "2026-11-15T01:53:53.293Z",
-      "lastSeenAt": "2026-12-13T13:25:17.611Z",
+      "lastSeenAt": "2026-12-14T05:03:14.512Z",
       "imageUrl": "https://liliputing.com/wp-content/uploads/2026/11/librem-5v2-e1794696405875.jpg",
       "imageCheckedAt": "2026-11-15T01:53:53.293Z"
     },
@@ -2242,7 +2280,7 @@
       ],
       "baseScore": 88,
       "firstSeenAt": "2026-11-04T21:20:28.318Z",
-      "lastSeenAt": "2026-12-13T13:25:17.611Z",
+      "lastSeenAt": "2026-12-14T05:03:14.512Z",
       "imageUrl": "https://liliputing.com/wp-content/uploads/2026/11/featured-another-mini-laptop-for-distraction-free.webp",
       "imageCheckedAt": "2026-11-04T21:20:28.318Z"
     },
@@ -2363,7 +2401,7 @@
       ],
       "baseScore": 73,
       "firstSeenAt": "2026-11-03T02:54:59.857Z",
-      "lastSeenAt": "2026-12-13T13:25:17.611Z",
+      "lastSeenAt": "2026-12-14T05:03:14.512Z",
       "imageUrl": "https://liliputing.com/wp-content/uploads/2026/11/featured-zotacs-new-fanless-wildcat-lake-mini-pc-a.webp",
       "imageCheckedAt": "2026-11-03T02:54:59.857Z"
     },
@@ -2859,7 +2897,7 @@
       ],
       "baseScore": 89,
       "firstSeenAt": "2026-10-28T21:02:49.460Z",
-      "lastSeenAt": "2026-12-13T13:25:17.611Z",
+      "lastSeenAt": "2026-12-14T05:03:14.512Z",
       "imageUrl": "https://liliputing.com/wp-content/uploads/2026/10/featured-gpd-win-mini-ultra-mini-laptop-with-intel.webp",
       "imageCheckedAt": "2026-10-28T21:02:49.460Z"
     },
@@ -5729,7 +5767,7 @@
       ],
       "baseScore": 77,
       "firstSeenAt": "2026-10-19T09:56:42.316Z",
-      "lastSeenAt": "2026-12-13T13:25:17.611Z",
+      "lastSeenAt": "2026-12-14T05:03:14.512Z",
       "imageUrl": "",
       "imageCheckedAt": "2026-10-19T09:56:42.316Z"
     },
