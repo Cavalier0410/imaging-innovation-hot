@@ -1,18 +1,18 @@
 {
-  "generatedAt": "2026-12-15T16:47:43.556Z",
-  "sourceGeneratedAt": "2026-12-15T16:47:37.002Z",
+  "generatedAt": "2026-12-16T08:03:52.919Z",
+  "sourceGeneratedAt": "2026-12-16T08:03:22.974Z",
   "criteriaVersion": 2,
   "stats": {
-    "scannedThisRun": 191,
+    "scannedThisRun": 189,
     "acceptedThisRun": 13,
-    "newThisRun": 1,
-    "projectCount": 148,
+    "newThisRun": 2,
+    "projectCount": 150,
     "categoryCount": 7,
     "sourceCount": 23,
-    "withImageCount": 131
+    "withImageCount": 133
   },
   "categoryCounts": {
-    "专业影像新技术": 53,
+    "专业影像新技术": 55,
     "空间影像与显示": 30,
     "创新光学与传感": 29,
     "智能相机与机器人": 13,
@@ -174,6 +174,44 @@
       "imageCheckedAt": "2026-11-27T18:57:07.238Z"
     },
     {
+      "id": "5e7d8a14e09cccc54abf2ef8def0ba0839e45399",
+      "title": "Gadgeteer Daily Wrap: Steam Deck Slings and a Webcam That Follows You",
+      "titleZh": "Gadgeteer 每日总结：Steam Deck Slings 和跟随您的网络摄像头",
+      "summary": "Tuesday opened with pocket gadgets under forty dollars, then ran through sling bags built for a Steam Deck, mirrorless cameras below list price and a webcam that follows its owner around the room.",
+      "summaryZh": "周二开场时，我们展示了低于 40 美元的袖珍小玩意儿，然后是为 Steam Deck 打造的吊带包、低于标价的无反光镜相机，以及可以跟随主人在房间里走动的网络摄像头。",
+      "url": "https://the-gadgeteer.com/2026/12/15/gadgeteer-daily-wrap-sling-bags-steam-deck-stacked-sensor-mirrorless-camera-webcam-that-follows-you/",
+      "normalizedUrl": "https://the-gadgeteer.com/2026/12/15/gadgeteer-daily-wrap-sling-bags-steam-deck-stacked-sensor-mirrorless-camera-webcam-that-follows-you",
+      "publishedAt": "2026-12-16T05:00:00.000Z",
+      "source": {
+        "id": "the-gadgeteer",
+        "name": "The Gadgeteer",
+        "category": "新兴产品/硬件",
+        "priority": "P1",
+        "language": "en",
+        "region": "US"
+      },
+      "projectCategory": "专业影像新技术",
+      "projectStage": "持续观察",
+      "projectFormat": "硬件产品",
+      "innovationScore": 77,
+      "innovationReasons": [
+        "便携形态"
+      ],
+      "references": [
+        {
+          "title": "Gadgeteer Daily Wrap: Steam Deck Slings and a Webcam That Follows You",
+          "url": "https://the-gadgeteer.com/2026/12/15/gadgeteer-daily-wrap-sling-bags-steam-deck-stacked-sensor-mirrorless-camera-webcam-that-follows-you/",
+          "source": "The Gadgeteer",
+          "publishedAt": "2026-12-16T05:00:00.000Z"
+        }
+      ],
+      "baseScore": 77,
+      "firstSeenAt": "2026-12-16T08:03:52.919Z",
+      "lastSeenAt": "2026-12-16T08:03:52.919Z",
+      "imageUrl": "https://the-gadgeteer.com/wp-content/uploads/2026/12/Gadgeteer-Daily-Wrap-Dec-15.jpg",
+      "imageCheckedAt": "2026-12-16T08:03:52.919Z"
+    },
+    {
       "id": "3c85fb4941f22bc9601177e4c19708bffe687784",
       "title": "Panasonic Lumix S9 Hack Unlocks Internal ProRes, 6K CinemaScope, and 100p Open Gate",
       "titleZh": "Panasonic Lumix S9 Hack Unlocks Internal ProRes, 6K CinemaScope, and 100p Open Gate",
@@ -200,6 +238,12 @@
       ],
       "references": [
         {
+          "title": "Lumix S9 Unleashed: New Hack Unlocks ProRes and 100p Open Gate!",
+          "url": "https://www.l-rumors.com/lumix-s9-unleashed-new-hack-unlocks-prores-and-100p-open-gate/",
+          "source": "L Rumors",
+          "publishedAt": "2026-12-16T08:02:35.000Z"
+        },
+        {
           "title": "Panasonic Lumix S9 Hack Unlocks Internal ProRes, 6K CinemaScope, and 100p Open Gate",
           "url": "https://ymcinema.com/2026/12/15/panasonic-lumix-s9-firmware-hack-prores/",
           "source": "Y.M.Cinema",
@@ -215,9 +259,9 @@
     {
       "id": "4b62a62b6d6661abd932232f61a8e4fcb45ba14e",
       "title": "The Pocket Vlogging Camera Race – OPPO and vivo Join Insta360 in the Fight Against DJI’s Osmo Pocket",
-      "titleZh": "The Pocket Vlogging Camera Race – OPPO and vivo Join Insta360 in the Fight Against DJI’s Osmo Pocket",
+      "titleZh": "袖珍视频博客相机竞赛——OPPO和vivo加入Insta360对抗大疆Osmo Pocket",
       "summary": "For years, DJI had the pocket gimbal camera segment almost to itself. That is over. Insta360 attacked the Osmo Pocket line with the Luna Ultra this summer, and now two of the biggest smartphone makers in the world, OPPO and vivo, have officially confirmed their own dedicated cameras. Here is what each company has actually said, what DJI has in the field, and why I think this race is about much more than a spec sheet. Let’s start with what triggered this article. A few days ago, OPPO’s Chief Product Officer Pete Lau teased “a new camera” on X: dual lenses, a 1-inch sensor, an “ultra-large” aperture, and 17 stops […]",
-      "summaryZh": "For years, DJI had the pocket gimbal camera segment almost to itself. That is over. Insta360 attacked the Osmo Pocket line with the Luna Ultra this summer, and now two of the biggest smartphone makers in the world, OPPO and vivo, have officially confirmed their own dedicated cameras. Here is what each company has actually said, what DJI has in the field, and why I think this race is about much more than a spec sheet. Let’s start with what triggered this article. A few days ago, OPPO’s Chief Product Officer Pete Lau",
+      "summaryZh": "多年来，大疆创新几乎独占袖珍云台相机领域。就这样结束了。今年夏天，Insta360 凭借 Luna Ultra 进攻 Osmo Pocket 系列，现在全球最大的两家智能手机制造商 OPPO 和 vivo 也正式确认了自己的专用相机。以下是每家公司的实际说法、大疆在该领域的技术，以及为什么我认为这场比赛不仅仅是一张规格表。让我们从触发这篇文章的原因开始。日前，OPPO首席产品官刘作虎",
       "url": "https://www.cined.com/the-pocket-vlogging-camera-race-oppo-and-vivo-join-insta360-in-the-fight-against-djis-osmo-pocket/",
       "normalizedUrl": "https://cined.com/the-pocket-vlogging-camera-race-oppo-and-vivo-join-insta360-in-the-fight-against-djis-osmo-pocket",
       "publishedAt": "2026-12-14T14:36:02.000Z",
@@ -232,10 +276,11 @@
       "projectCategory": "便携与移动创作",
       "projectStage": "持续观察",
       "projectFormat": "硬件产品",
-      "innovationScore": 80,
+      "innovationScore": 87,
       "innovationReasons": [
         "便携形态",
-        "新视角采集"
+        "新视角采集",
+        "新产品形态"
       ],
       "references": [
         {
@@ -245,18 +290,57 @@
           "publishedAt": "2026-12-14T14:36:02.000Z"
         }
       ],
-      "baseScore": 80,
+      "baseScore": 87,
       "firstSeenAt": "2026-12-14T22:33:51.716Z",
-      "lastSeenAt": "2026-12-15T16:47:43.556Z",
+      "lastSeenAt": "2026-12-16T08:03:52.919Z",
       "imageUrl": "https://www.cined.com/content/uploads/2026/12/pocket-vlogging-camera-race-dji-vs-insta360-oppo-vivo-featured.jpg",
       "imageCheckedAt": "2026-12-14T22:33:51.716Z"
     },
     {
+      "id": "33fd9413d8a0095d9a17551b4d414470421ceb88",
+      "title": "Motorized Precision MP Studio 4.6",
+      "titleZh": "电动 Precision MP Studio 4.6",
+      "summary": "Motorized Precision has put out a large collection of instructional videos for its MP Studio 4.6 software that is used to control the company’s cinema robot arms, including Kira, Colossus, Mia, and Kino. MP Studio 4.6 brings non-destructive speed ramping, smoother motion curves, direct Sony and Blackmagic camera control, and streamlined VFX pipeline tools. New ... Read more The post Motorized Precision MP Studio 4.6 appeared first on Newsshooter .",
+      "summaryZh": "Motorized Precision 为其 MP Studio 4.6 软件发布了大量教学视频，该软件用于控制该公司的影院机器人手臂，包括 Kira、Colossus、Mia 和 Kino。 MP Studio 4.6 带来了非破坏性的速度提升、更平滑的运动曲线、直接的索尼和 Blackmagic 摄像机控制以及简化的 VFX 管道工具。新...阅读更多 帖子 Motorized Precision MP Studio 4.6 首先出现在 Newsshooter 上。",
+      "url": "https://www.newsshooter.com/2026/12/13/motorized-precision-mp-studio-4-6/",
+      "normalizedUrl": "https://newsshooter.com/2026/12/13/motorized-precision-mp-studio-4-6",
+      "publishedAt": "2026-12-14T00:15:24.000Z",
+      "source": {
+        "id": "newsshooter",
+        "name": "Newsshooter",
+        "category": "电影机/视频器材",
+        "priority": "P1",
+        "language": "en",
+        "region": "Global"
+      },
+      "projectCategory": "专业影像新技术",
+      "projectStage": "已公布",
+      "projectFormat": "软件/应用",
+      "innovationScore": 76,
+      "innovationReasons": [
+        "自动化拍摄",
+        "新产品形态"
+      ],
+      "references": [
+        {
+          "title": "Motorized Precision MP Studio 4.6",
+          "url": "https://www.newsshooter.com/2026/12/13/motorized-precision-mp-studio-4-6/",
+          "source": "Newsshooter",
+          "publishedAt": "2026-12-14T00:15:24.000Z"
+        }
+      ],
+      "baseScore": 76,
+      "firstSeenAt": "2026-12-16T08:03:52.919Z",
+      "lastSeenAt": "2026-12-16T08:03:52.919Z",
+      "imageUrl": "https://media.newsshooter.com/wp-content/uploads/2026/12/image_aa6f1939.jpg",
+      "imageCheckedAt": "2026-12-16T08:03:52.919Z"
+    },
+    {
       "id": "1865f18887200813e6aafd1a31a75f8e07bc45f8",
       "title": "In 2027, Apple could launch smart glasses and so many iPhones",
-      "titleZh": "In 2027, Apple could launch smart glasses and so many iPhones",
+      "titleZh": "2027 年，苹果可能会推出智能眼镜和多款 iPhone",
       "summary": "Apple will mark the 20-year anniversary of the iPhone with a barrage of new products.",
-      "summaryZh": "Apple will mark the 20-year anniversary of the iPhone with a barrage of new products.",
+      "summaryZh": "苹果将​​推出一系列新产品来庆祝 iPhone 诞生 20 周年。",
       "url": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
       "normalizedUrl": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones",
       "publishedAt": "2026-12-13T21:51:05.000Z",
@@ -271,9 +355,10 @@
       "projectCategory": "空间影像与显示",
       "projectStage": "已公布",
       "projectFormat": "硬件产品",
-      "innovationScore": 79,
+      "innovationScore": 86,
       "innovationReasons": [
-        "空间影像"
+        "空间影像",
+        "新产品形态"
       ],
       "references": [
         {
@@ -283,9 +368,9 @@
           "publishedAt": "2026-12-13T21:51:05.000Z"
         }
       ],
-      "baseScore": 79,
+      "baseScore": 86,
       "firstSeenAt": "2026-12-14T05:03:14.512Z",
-      "lastSeenAt": "2026-12-15T16:47:43.556Z",
+      "lastSeenAt": "2026-12-16T08:03:52.919Z",
       "imageUrl": "https://techcrunch.com/wp-content/uploads/2026/11/iphone-duo-GettyImages-2301595744.jpg?w=1024",
       "imageCheckedAt": "2026-12-14T05:03:14.512Z"
     },
@@ -603,7 +688,7 @@
       ],
       "baseScore": 84,
       "firstSeenAt": "2026-12-08T16:41:26.638Z",
-      "lastSeenAt": "2026-12-15T16:47:43.556Z",
+      "lastSeenAt": "2026-12-16T08:03:52.919Z",
       "imageUrl": "https://dronedj.com/wp-content/uploads/sites/2/2026/12/insta360-Snap-Remote-selfie-screen.jpg?quality=82&strip=all&resize=1200,628",
       "imageCheckedAt": "2026-12-08T16:41:26.638Z"
     },
@@ -720,7 +805,7 @@
       ],
       "baseScore": 82,
       "firstSeenAt": "2026-12-10T06:53:58.693Z",
-      "lastSeenAt": "2026-12-15T16:47:43.556Z",
+      "lastSeenAt": "2026-12-16T08:03:52.919Z",
       "imageUrl": "https://dronedj.com/wp-content/uploads/sites/2/2026/12/XTND-xos-command-ai-remote.jpg?quality=82&strip=all&resize=1200,628",
       "imageCheckedAt": "2026-12-10T06:53:58.693Z"
     },
@@ -933,7 +1018,7 @@
       ],
       "baseScore": 81,
       "firstSeenAt": "2026-12-01T10:53:32.795Z",
-      "lastSeenAt": "2026-12-15T16:47:43.556Z",
+      "lastSeenAt": "2026-12-16T08:03:52.919Z",
       "imageUrl": "https://dronedj.com/wp-content/uploads/sites/2/2026/12/new-ruko-drone-f11-pro-plus-2-rc4-touchscreen-controller.jpg?quality=82&strip=all&resize=1200,628",
       "imageCheckedAt": "2026-12-01T10:53:32.795Z"
     },
@@ -1607,7 +1692,7 @@
       ],
       "baseScore": 88,
       "firstSeenAt": "2026-11-15T01:53:53.293Z",
-      "lastSeenAt": "2026-12-15T16:47:43.556Z",
+      "lastSeenAt": "2026-12-16T08:03:52.919Z",
       "imageUrl": "https://liliputing.com/wp-content/uploads/2026/11/librem-5v2-e1794696405875.jpg",
       "imageCheckedAt": "2026-11-15T01:53:53.293Z"
     },
@@ -2397,7 +2482,7 @@
       ],
       "baseScore": 88,
       "firstSeenAt": "2026-11-04T21:20:28.318Z",
-      "lastSeenAt": "2026-12-15T16:47:43.556Z",
+      "lastSeenAt": "2026-12-16T08:03:52.919Z",
       "imageUrl": "https://liliputing.com/wp-content/uploads/2026/11/featured-another-mini-laptop-for-distraction-free.webp",
       "imageCheckedAt": "2026-11-04T21:20:28.318Z"
     },
@@ -2518,7 +2603,7 @@
       ],
       "baseScore": 73,
       "firstSeenAt": "2026-11-03T02:54:59.857Z",
-      "lastSeenAt": "2026-12-15T16:47:43.556Z",
+      "lastSeenAt": "2026-12-16T08:03:52.919Z",
       "imageUrl": "https://liliputing.com/wp-content/uploads/2026/11/featured-zotacs-new-fanless-wildcat-lake-mini-pc-a.webp",
       "imageCheckedAt": "2026-11-03T02:54:59.857Z"
     },
@@ -3014,7 +3099,7 @@
       ],
       "baseScore": 89,
       "firstSeenAt": "2026-10-28T21:02:49.460Z",
-      "lastSeenAt": "2026-12-15T16:47:43.556Z",
+      "lastSeenAt": "2026-12-16T08:03:52.919Z",
       "imageUrl": "https://liliputing.com/wp-content/uploads/2026/10/featured-gpd-win-mini-ultra-mini-laptop-with-intel.webp",
       "imageCheckedAt": "2026-10-28T21:02:49.460Z"
     },
@@ -5884,7 +5969,7 @@
       ],
       "baseScore": 77,
       "firstSeenAt": "2026-10-19T09:56:42.316Z",
-      "lastSeenAt": "2026-12-15T16:47:43.556Z",
+      "lastSeenAt": "2026-12-16T08:03:52.919Z",
       "imageUrl": "",
       "imageCheckedAt": "2026-10-19T09:56:42.316Z"
     },
@@ -5929,9 +6014,9 @@
     {
       "id": "07bfaf332542bf91769189273a3ad7125bb72797",
       "title": "AirDog: World's First Auto-follow Drone for GoPro Camera - Kickstarter",
-      "titleZh": "AirDog: World's First Auto-follow Drone for GoPro Camera - Kickstarter",
+      "titleZh": "AirDog：世界上第一台用于 GoPro 相机的自动跟随无人机 - Kickstarter",
       "summary": "AirDog: World's First Auto-follow Drone for GoPro Camera &nbsp;&nbsp; Kickstarter",
-      "summaryZh": "AirDog: World's First Auto-follow Drone for GoPro Camera &nbsp;&nbsp; Kickstarter",
+      "summaryZh": "AirDog：世界上第一架适用于 GoPro 相机的自动跟随无人机 Kickstarter",
       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNNzJLY19xbHlIX3Y1dWNGUmhlU2RiRFBqREloNklEMmFYSUxHV3VZVUVfOHNZWmZqZ2h0YkJueWtJcmo1eHhKYnFOLVE1NVU4TEkyQ3ZHM1p5VDdaV1NKcGRkWmYxS2tuMkdBd3JVRUhyMVo2SmJpSWZKV1pyM3poZndnUldZZFkxVDZkc2NHU2pBVlpfcG84LWt3?oc=5",
       "normalizedUrl": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNNzJLY19xbHlIX3Y1dWNGUmhlU2RiRFBqREloNklEMmFYSUxHV3VZVUVfOHNZWmZqZ2h0YkJueWtJcmo1eHhKYnFOLVE1NVU4TEkyQ3ZHM1p5VDdaV1NKcGRkWmYxS2tuMkdBd3JVRUhyMVo2SmJpSWZKV1pyM3poZndnUldZZFkxVDZkc2NHU2pBVlpfcG84LWt3?oc=5",
       "publishedAt": "2017-02-01T08:00:00.000Z",
@@ -5960,7 +6045,7 @@
       ],
       "baseScore": 85,
       "firstSeenAt": "2026-11-26T23:50:50.135Z",
-      "lastSeenAt": "2026-12-15T16:47:43.556Z",
+      "lastSeenAt": "2026-12-16T08:03:52.919Z",
       "imageUrl": "",
       "imageCheckedAt": "2026-11-26T23:50:50.135Z"
     }
