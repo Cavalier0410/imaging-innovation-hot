@@ -1,22 +1,22 @@
 {
-  "generatedAt": "2026-12-17T07:16:39.966Z",
-  "sourceGeneratedAt": "2026-12-17T07:16:29.628Z",
+  "generatedAt": "2026-12-17T14:25:10.488Z",
+  "sourceGeneratedAt": "2026-12-17T14:25:01.693Z",
   "criteriaVersion": 2,
   "stats": {
-    "scannedThisRun": 191,
-    "acceptedThisRun": 11,
-    "newThisRun": 0,
-    "projectCount": 151,
+    "scannedThisRun": 196,
+    "acceptedThisRun": 12,
+    "newThisRun": 1,
+    "projectCount": 152,
     "categoryCount": 7,
     "sourceCount": 23,
-    "withImageCount": 134
+    "withImageCount": 135
   },
   "categoryCounts": {
     "专业影像新技术": 55,
     "创新光学与传感": 30,
     "空间影像与显示": 30,
     "智能相机与机器人": 13,
-    "AI 与计算影像": 9,
+    "AI 与计算影像": 10,
     "运动影像与航拍": 9,
     "便携与移动创作": 5
   },
@@ -96,6 +96,45 @@
       "lastSeenAt": "2026-12-11T00:07:52.453Z",
       "imageUrl": "https://static.makuake.com/upload/project/54891/main_54891.png?version=1796721305&amp;width=690&amp;height=388",
       "imageCheckedAt": "2026-12-08T16:41:26.638Z"
+    },
+    {
+      "id": "8721be20b8b6696210ea0399a1358e9d2fda43ce",
+      "title": "Meta Muse Video 2: Multi-Shot AI Video With Sound Tops Text-to-Video Rankings",
+      "titleZh": "Meta Muse Video 2: Multi-Shot AI Video With Sound Tops Text-to-Video Rankings",
+      "summary": "Meta has just released Muse Video 2, its new AI video model that plans several shots from one prompt, generates clips of up to 30 seconds with synced audio, and edits or extends existing footage with plain-language instructions. Two independent-looking leaderboards already put it at the top for text-to-video. But some of the numbers going around on social media do not match what Meta and its partners actually say, so I went through the sources. If your Instagram feed looks like mine this week, you have probably seen posts claiming Muse Video 2 makes 30-second videos with “100+ cuts” for four cents a second, with 15 free minutes per day. […]",
+      "summaryZh": "Meta has just released Muse Video 2, its new AI video model that plans several shots from one prompt, generates clips of up to 30 seconds with synced audio, and edits or extends existing footage with plain-language instructions. Two independent-looking leaderboards already put it at the top for text-to-video. But some of the numbers going around on social media do not match what Meta and its partners actually say, so I went through the sources. If your Instagram feed looks like mine this week, you have probably see",
+      "url": "https://www.cined.com/meta-muse-video-2-multi-shot-ai-video-with-sound-tops-text-to-video-rankings/",
+      "normalizedUrl": "https://cined.com/meta-muse-video-2-multi-shot-ai-video-with-sound-tops-text-to-video-rankings",
+      "publishedAt": "2026-12-17T08:27:04.000Z",
+      "source": {
+        "id": "cined",
+        "name": "CineD",
+        "category": "电影机/视频器材",
+        "priority": "P1",
+        "language": "en",
+        "region": "Global"
+      },
+      "projectCategory": "AI 与计算影像",
+      "projectStage": "已发布",
+      "projectFormat": "AI 模型",
+      "innovationScore": 77,
+      "innovationReasons": [
+        "AI 影像",
+        "计算影像"
+      ],
+      "references": [
+        {
+          "title": "Meta Muse Video 2: Multi-Shot AI Video With Sound Tops Text-to-Video Rankings",
+          "url": "https://www.cined.com/meta-muse-video-2-multi-shot-ai-video-with-sound-tops-text-to-video-rankings/",
+          "source": "CineD",
+          "publishedAt": "2026-12-17T08:27:04.000Z"
+        }
+      ],
+      "baseScore": 77,
+      "firstSeenAt": "2026-12-17T14:25:10.488Z",
+      "lastSeenAt": "2026-12-17T14:25:10.488Z",
+      "imageUrl": "https://www.cined.com/content/uploads/2026/12/meta-muse-video-2-featured-edit-timeline.jpg",
+      "imageCheckedAt": "2026-12-17T14:25:10.488Z"
     },
     {
       "id": "3638ddf61fc175c1e1b9a64a121065758de4ab0a",
@@ -208,7 +247,7 @@
       ],
       "baseScore": 72,
       "firstSeenAt": "2026-12-17T00:56:36.225Z",
-      "lastSeenAt": "2026-12-17T07:16:39.966Z",
+      "lastSeenAt": "2026-12-17T14:25:10.488Z",
       "imageUrl": "https://petapixel.com/assets/uploads/2026/12/PolarPro-LiteChaser-Edition-II-PetaPixel-Cover.jpg",
       "imageCheckedAt": "2026-12-17T00:56:36.225Z"
     },
@@ -331,7 +370,7 @@
       ],
       "baseScore": 87,
       "firstSeenAt": "2026-12-14T22:33:51.716Z",
-      "lastSeenAt": "2026-12-17T07:16:39.966Z",
+      "lastSeenAt": "2026-12-17T14:25:10.488Z",
       "imageUrl": "https://www.cined.com/content/uploads/2026/12/pocket-vlogging-camera-race-dji-vs-insta360-oppo-vivo-featured.jpg",
       "imageCheckedAt": "2026-12-14T22:33:51.716Z"
     },
@@ -409,7 +448,7 @@
       ],
       "baseScore": 86,
       "firstSeenAt": "2026-12-14T05:03:14.512Z",
-      "lastSeenAt": "2026-12-17T07:16:39.966Z",
+      "lastSeenAt": "2026-12-17T14:25:10.488Z",
       "imageUrl": "https://techcrunch.com/wp-content/uploads/2026/11/iphone-duo-GettyImages-2301595744.jpg?w=1024",
       "imageCheckedAt": "2026-12-14T05:03:14.512Z"
     },
@@ -727,7 +766,7 @@
       ],
       "baseScore": 84,
       "firstSeenAt": "2026-12-08T16:41:26.638Z",
-      "lastSeenAt": "2026-12-17T07:16:39.966Z",
+      "lastSeenAt": "2026-12-17T14:25:10.488Z",
       "imageUrl": "https://dronedj.com/wp-content/uploads/sites/2/2026/12/insta360-Snap-Remote-selfie-screen.jpg?quality=82&strip=all&resize=1200,628",
       "imageCheckedAt": "2026-12-08T16:41:26.638Z"
     },
@@ -844,7 +883,7 @@
       ],
       "baseScore": 82,
       "firstSeenAt": "2026-12-10T06:53:58.693Z",
-      "lastSeenAt": "2026-12-17T07:16:39.966Z",
+      "lastSeenAt": "2026-12-17T14:25:10.488Z",
       "imageUrl": "https://dronedj.com/wp-content/uploads/sites/2/2026/12/XTND-xos-command-ai-remote.jpg?quality=82&strip=all&resize=1200,628",
       "imageCheckedAt": "2026-12-10T06:53:58.693Z"
     },
@@ -1057,7 +1096,7 @@
       ],
       "baseScore": 81,
       "firstSeenAt": "2026-12-01T10:53:32.795Z",
-      "lastSeenAt": "2026-12-17T07:16:39.966Z",
+      "lastSeenAt": "2026-12-17T14:25:10.488Z",
       "imageUrl": "https://dronedj.com/wp-content/uploads/sites/2/2026/12/new-ruko-drone-f11-pro-plus-2-rc4-touchscreen-controller.jpg?quality=82&strip=all&resize=1200,628",
       "imageCheckedAt": "2026-12-01T10:53:32.795Z"
     },
@@ -1731,7 +1770,7 @@
       ],
       "baseScore": 88,
       "firstSeenAt": "2026-11-15T01:53:53.293Z",
-      "lastSeenAt": "2026-12-17T07:16:39.966Z",
+      "lastSeenAt": "2026-12-17T14:25:10.488Z",
       "imageUrl": "https://liliputing.com/wp-content/uploads/2026/11/librem-5v2-e1794696405875.jpg",
       "imageCheckedAt": "2026-11-15T01:53:53.293Z"
     },
@@ -2521,7 +2560,7 @@
       ],
       "baseScore": 88,
       "firstSeenAt": "2026-11-04T21:20:28.318Z",
-      "lastSeenAt": "2026-12-17T07:16:39.966Z",
+      "lastSeenAt": "2026-12-17T14:25:10.488Z",
       "imageUrl": "https://liliputing.com/wp-content/uploads/2026/11/featured-another-mini-laptop-for-distraction-free.webp",
       "imageCheckedAt": "2026-11-04T21:20:28.318Z"
     },
@@ -2642,7 +2681,7 @@
       ],
       "baseScore": 73,
       "firstSeenAt": "2026-11-03T02:54:59.857Z",
-      "lastSeenAt": "2026-12-17T07:16:39.966Z",
+      "lastSeenAt": "2026-12-17T14:25:10.488Z",
       "imageUrl": "https://liliputing.com/wp-content/uploads/2026/11/featured-zotacs-new-fanless-wildcat-lake-mini-pc-a.webp",
       "imageCheckedAt": "2026-11-03T02:54:59.857Z"
     },
@@ -3138,7 +3177,7 @@
       ],
       "baseScore": 89,
       "firstSeenAt": "2026-10-28T21:02:49.460Z",
-      "lastSeenAt": "2026-12-17T07:16:39.966Z",
+      "lastSeenAt": "2026-12-17T14:25:10.488Z",
       "imageUrl": "https://liliputing.com/wp-content/uploads/2026/10/featured-gpd-win-mini-ultra-mini-laptop-with-intel.webp",
       "imageCheckedAt": "2026-10-28T21:02:49.460Z"
     },
@@ -6008,7 +6047,7 @@
       ],
       "baseScore": 77,
       "firstSeenAt": "2026-10-19T09:56:42.316Z",
-      "lastSeenAt": "2026-12-17T07:16:39.966Z",
+      "lastSeenAt": "2026-12-17T14:25:10.488Z",
       "imageUrl": "",
       "imageCheckedAt": "2026-10-19T09:56:42.316Z"
     },
