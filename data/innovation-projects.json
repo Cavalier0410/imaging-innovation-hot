@@ -1,20 +1,20 @@
 {
-  "generatedAt": "2026-12-16T18:56:09.111Z",
-  "sourceGeneratedAt": "2026-12-16T18:55:58.668Z",
+  "generatedAt": "2026-12-17T00:56:36.225Z",
+  "sourceGeneratedAt": "2026-12-17T00:56:29.880Z",
   "criteriaVersion": 2,
   "stats": {
-    "scannedThisRun": 192,
-    "acceptedThisRun": 12,
-    "newThisRun": 0,
-    "projectCount": 150,
+    "scannedThisRun": 189,
+    "acceptedThisRun": 11,
+    "newThisRun": 1,
+    "projectCount": 151,
     "categoryCount": 7,
     "sourceCount": 23,
-    "withImageCount": 133
+    "withImageCount": 134
   },
   "categoryCounts": {
     "专业影像新技术": 55,
+    "创新光学与传感": 30,
     "空间影像与显示": 30,
-    "创新光学与传感": 29,
     "智能相机与机器人": 13,
     "AI 与计算影像": 9,
     "运动影像与航拍": 9,
@@ -174,6 +174,45 @@
       "imageCheckedAt": "2026-11-27T18:57:07.238Z"
     },
     {
+      "id": "474bf67bc6a793abfcbda906771c14366989ec59",
+      "title": "PolarPro’s New LiteChaser II iPhone Filters Have a Strength Dial",
+      "titleZh": "PolarPro’s New LiteChaser II iPhone Filters Have a Strength Dial",
+      "summary": "PolarPro is updating its LiteChaser iPhone camera filter system with Edition II, a new generation featuring a more compact square frame and an integrated side dial for adjusting effects on the fly. [ Read More ]",
+      "summaryZh": "PolarPro is updating its LiteChaser iPhone camera filter system with Edition II, a new generation featuring a more compact square frame and an integrated side dial for adjusting effects on the fly. [ Read More ]",
+      "url": "https://petapixel.com/2026/12/16/polarpros-new-litechaser-ii-iphone-filters-have-a-strength-dial/",
+      "normalizedUrl": "https://petapixel.com/2026/12/16/polarpros-new-litechaser-ii-iphone-filters-have-a-strength-dial",
+      "publishedAt": "2026-12-16T19:00:29.000Z",
+      "source": {
+        "id": "petapixel",
+        "name": "PetaPixel",
+        "category": "影像综合",
+        "priority": "P0",
+        "language": "en",
+        "region": "US"
+      },
+      "projectCategory": "创新光学与传感",
+      "projectStage": "持续观察",
+      "projectFormat": "硬件产品",
+      "innovationScore": 72,
+      "innovationReasons": [
+        "便携形态",
+        "模块化工作流"
+      ],
+      "references": [
+        {
+          "title": "PolarPro’s New LiteChaser II iPhone Filters Have a Strength Dial",
+          "url": "https://petapixel.com/2026/12/16/polarpros-new-litechaser-ii-iphone-filters-have-a-strength-dial/",
+          "source": "PetaPixel",
+          "publishedAt": "2026-12-16T19:00:29.000Z"
+        }
+      ],
+      "baseScore": 72,
+      "firstSeenAt": "2026-12-17T00:56:36.225Z",
+      "lastSeenAt": "2026-12-17T00:56:36.225Z",
+      "imageUrl": "https://petapixel.com/assets/uploads/2026/12/PolarPro-LiteChaser-Edition-II-PetaPixel-Cover.jpg",
+      "imageCheckedAt": "2026-12-17T00:56:36.225Z"
+    },
+    {
       "id": "5e7d8a14e09cccc54abf2ef8def0ba0839e45399",
       "title": "Gadgeteer Daily Wrap: Steam Deck Slings and a Webcam That Follows You",
       "titleZh": "Gadgeteer 每日总结：Steam Deck Slings 和跟随您的网络摄像头",
@@ -292,7 +331,7 @@
       ],
       "baseScore": 87,
       "firstSeenAt": "2026-12-14T22:33:51.716Z",
-      "lastSeenAt": "2026-12-16T18:56:09.111Z",
+      "lastSeenAt": "2026-12-17T00:56:36.225Z",
       "imageUrl": "https://www.cined.com/content/uploads/2026/12/pocket-vlogging-camera-race-dji-vs-insta360-oppo-vivo-featured.jpg",
       "imageCheckedAt": "2026-12-14T22:33:51.716Z"
     },
@@ -331,7 +370,7 @@
       ],
       "baseScore": 76,
       "firstSeenAt": "2026-12-16T08:03:52.919Z",
-      "lastSeenAt": "2026-12-16T18:56:09.111Z",
+      "lastSeenAt": "2026-12-17T00:56:36.225Z",
       "imageUrl": "https://media.newsshooter.com/wp-content/uploads/2026/12/image_aa6f1939.jpg",
       "imageCheckedAt": "2026-12-16T08:03:52.919Z"
     },
@@ -370,7 +409,7 @@
       ],
       "baseScore": 86,
       "firstSeenAt": "2026-12-14T05:03:14.512Z",
-      "lastSeenAt": "2026-12-16T18:56:09.111Z",
+      "lastSeenAt": "2026-12-17T00:56:36.225Z",
       "imageUrl": "https://techcrunch.com/wp-content/uploads/2026/11/iphone-duo-GettyImages-2301595744.jpg?w=1024",
       "imageCheckedAt": "2026-12-14T05:03:14.512Z"
     },
@@ -688,7 +727,7 @@
       ],
       "baseScore": 84,
       "firstSeenAt": "2026-12-08T16:41:26.638Z",
-      "lastSeenAt": "2026-12-16T18:56:09.111Z",
+      "lastSeenAt": "2026-12-17T00:56:36.225Z",
       "imageUrl": "https://dronedj.com/wp-content/uploads/sites/2/2026/12/insta360-Snap-Remote-selfie-screen.jpg?quality=82&strip=all&resize=1200,628",
       "imageCheckedAt": "2026-12-08T16:41:26.638Z"
     },
@@ -805,7 +844,7 @@
       ],
       "baseScore": 82,
       "firstSeenAt": "2026-12-10T06:53:58.693Z",
-      "lastSeenAt": "2026-12-16T18:56:09.111Z",
+      "lastSeenAt": "2026-12-17T00:56:36.225Z",
       "imageUrl": "https://dronedj.com/wp-content/uploads/sites/2/2026/12/XTND-xos-command-ai-remote.jpg?quality=82&strip=all&resize=1200,628",
       "imageCheckedAt": "2026-12-10T06:53:58.693Z"
     },
@@ -1018,7 +1057,7 @@
       ],
       "baseScore": 81,
       "firstSeenAt": "2026-12-01T10:53:32.795Z",
-      "lastSeenAt": "2026-12-16T18:56:09.111Z",
+      "lastSeenAt": "2026-12-17T00:56:36.225Z",
       "imageUrl": "https://dronedj.com/wp-content/uploads/sites/2/2026/12/new-ruko-drone-f11-pro-plus-2-rc4-touchscreen-controller.jpg?quality=82&strip=all&resize=1200,628",
       "imageCheckedAt": "2026-12-01T10:53:32.795Z"
     },
@@ -1692,7 +1731,7 @@
       ],
       "baseScore": 88,
       "firstSeenAt": "2026-11-15T01:53:53.293Z",
-      "lastSeenAt": "2026-12-16T18:56:09.111Z",
+      "lastSeenAt": "2026-12-17T00:56:36.225Z",
       "imageUrl": "https://liliputing.com/wp-content/uploads/2026/11/librem-5v2-e1794696405875.jpg",
       "imageCheckedAt": "2026-11-15T01:53:53.293Z"
     },
@@ -2482,7 +2521,7 @@
       ],
       "baseScore": 88,
       "firstSeenAt": "2026-11-04T21:20:28.318Z",
-      "lastSeenAt": "2026-12-16T18:56:09.111Z",
+      "lastSeenAt": "2026-12-17T00:56:36.225Z",
       "imageUrl": "https://liliputing.com/wp-content/uploads/2026/11/featured-another-mini-laptop-for-distraction-free.webp",
       "imageCheckedAt": "2026-11-04T21:20:28.318Z"
     },
@@ -2603,7 +2642,7 @@
       ],
       "baseScore": 73,
       "firstSeenAt": "2026-11-03T02:54:59.857Z",
-      "lastSeenAt": "2026-12-16T18:56:09.111Z",
+      "lastSeenAt": "2026-12-17T00:56:36.225Z",
       "imageUrl": "https://liliputing.com/wp-content/uploads/2026/11/featured-zotacs-new-fanless-wildcat-lake-mini-pc-a.webp",
       "imageCheckedAt": "2026-11-03T02:54:59.857Z"
     },
@@ -3099,7 +3138,7 @@
       ],
       "baseScore": 89,
       "firstSeenAt": "2026-10-28T21:02:49.460Z",
-      "lastSeenAt": "2026-12-16T18:56:09.111Z",
+      "lastSeenAt": "2026-12-17T00:56:36.225Z",
       "imageUrl": "https://liliputing.com/wp-content/uploads/2026/10/featured-gpd-win-mini-ultra-mini-laptop-with-intel.webp",
       "imageCheckedAt": "2026-10-28T21:02:49.460Z"
     },
