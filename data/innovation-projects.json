@@ -1,21 +1,21 @@
 {
-  "generatedAt": "2026-12-17T23:37:53.334Z",
-  "sourceGeneratedAt": "2026-12-17T23:37:46.832Z",
+  "generatedAt": "2026-12-18T05:17:38.543Z",
+  "sourceGeneratedAt": "2026-12-18T05:17:20.046Z",
   "criteriaVersion": 2,
   "stats": {
     "scannedThisRun": 198,
-    "acceptedThisRun": 13,
-    "newThisRun": 1,
-    "projectCount": 153,
+    "acceptedThisRun": 16,
+    "newThisRun": 3,
+    "projectCount": 156,
     "categoryCount": 7,
     "sourceCount": 23,
-    "withImageCount": 136
+    "withImageCount": 139
   },
   "categoryCounts": {
-    "专业影像新技术": 55,
+    "专业影像新技术": 57,
     "空间影像与显示": 31,
     "创新光学与传感": 30,
-    "智能相机与机器人": 13,
+    "智能相机与机器人": 14,
     "AI 与计算影像": 10,
     "运动影像与航拍": 9,
     "便携与移动创作": 5
@@ -98,11 +98,91 @@
       "imageCheckedAt": "2026-12-08T16:41:26.638Z"
     },
     {
+      "id": "2b5f8c7a1285fdeba182a3e2fa042ea62ddcde37",
+      "title": "B&H Podcast– Steve Giralt Creative Technologist, talks about the use of AI in commercial production",
+      "titleZh": "B&H 播客 – Steve Giralt 创意技术专家谈论人工智能在商业制作中的应用",
+      "summary": "I found this interesting B&H podcast that features Steve Giralt, a New York City-based commercial director, director of photography (DP), and self-described visual engineer who is best known for blending high-speed cinema cameras, precision robotics, practical effects, and virtual production. While Steve talks a lot about how he got into the industry and what he ... Read more The post B&H Podcast– Steve Giralt Creative Technologist, talks about the use of AI in commercial production appeared first on Newsshooter .",
+      "summaryZh": "我发现这个有趣的 B&H 播客的主角是 Steve Giralt，他是纽​​约市的商业总监、摄影总监 (DP)，自称是视觉工程师，以融合高速电影摄影机、精密机器人技术、实际效果和虚拟制作而闻名。虽然 Steve 谈论了很多关于他如何进入这个行业以及他... 阅读更多 B&H 播客 - Steve Giralt 创意技术专家谈论人工智能在商业制作中的使用首先出现在 Newsshooter 上。",
+      "url": "https://www.newsshooter.com/2026/12/17/bh-podcast-steve-giralt-creative-technologist-talks-about-the-use-of-ai-in-commercial-production/",
+      "normalizedUrl": "https://newsshooter.com/2026/12/17/bh-podcast-steve-giralt-creative-technologist-talks-about-the-use-of-ai-in-commercial-production",
+      "publishedAt": "2026-12-18T04:56:19.000Z",
+      "source": {
+        "id": "newsshooter",
+        "name": "Newsshooter",
+        "category": "电影机/视频器材",
+        "priority": "P1",
+        "language": "en",
+        "region": "Global"
+      },
+      "projectCategory": "智能相机与机器人",
+      "projectStage": "持续观察",
+      "projectFormat": "软件/应用",
+      "innovationScore": 82,
+      "innovationReasons": [
+        "AI 影像",
+        "自动化拍摄",
+        "新产品形态"
+      ],
+      "references": [
+        {
+          "title": "B&H Podcast– Steve Giralt Creative Technologist, talks about the use of AI in commercial production",
+          "url": "https://www.newsshooter.com/2026/12/17/bh-podcast-steve-giralt-creative-technologist-talks-about-the-use-of-ai-in-commercial-production/",
+          "source": "Newsshooter",
+          "publishedAt": "2026-12-18T04:56:19.000Z"
+        }
+      ],
+      "baseScore": 82,
+      "firstSeenAt": "2026-12-18T05:17:38.543Z",
+      "lastSeenAt": "2026-12-18T05:17:38.543Z",
+      "imageUrl": "https://media.newsshooter.com/wp-content/uploads/2026/12/image_8bffe440.jpg",
+      "imageCheckedAt": "2026-12-18T05:17:38.543Z"
+    },
+    {
+      "id": "b426012402508752d26d6fd8f5e9920bc46a1274",
+      "title": "VideoSys Broadcast CL-GO Single Camera Wireless System",
+      "titleZh": "VideoSys Broadcast CL-GO 单摄像机无线系统",
+      "summary": "The upcoming VideoSys Broadcast CL-Go was designed to be a wireless system for every type of production, from full-scale events to small-scale shoots. The CL-GO looks to be suitable for smaller productions that need a quick, reliable link with lots of features, at an affordable price. The Connected Live GO ecosystem provides an all-in-one, plug-and-play ... Read more The post VideoSys Broadcast CL-GO Single Camera Wireless System appeared first on Newsshooter .",
+      "summaryZh": "即将推出的 VideoSys Broadcast CL-Go 被设计为适合各种类型制作的无线系统，从大型活动到小型拍摄。 CL-GO 看起来适合需要快速、可靠且具有大量功能的连接且价格实惠的小型制作。 Connected Live GO 生态系统提供了一体化、即插即用的... 了解更多 VideoSys Broadcast CL-GO 单摄像机无线系统的帖子首先出现在 Newsshooter 上。",
+      "url": "https://www.newsshooter.com/2026/12/17/videosys-broadcast-cl-go-single-camera-wireless-system/",
+      "normalizedUrl": "https://newsshooter.com/2026/12/17/videosys-broadcast-cl-go-single-camera-wireless-system",
+      "publishedAt": "2026-12-17T23:23:00.000Z",
+      "source": {
+        "id": "newsshooter",
+        "name": "Newsshooter",
+        "category": "电影机/视频器材",
+        "priority": "P1",
+        "language": "en",
+        "region": "Global"
+      },
+      "projectCategory": "专业影像新技术",
+      "projectStage": "已公布",
+      "projectFormat": "硬件产品",
+      "innovationScore": 82,
+      "innovationReasons": [
+        "云端与远程协作",
+        "模块化工作流",
+        "新产品形态"
+      ],
+      "references": [
+        {
+          "title": "VideoSys Broadcast CL-GO Single Camera Wireless System",
+          "url": "https://www.newsshooter.com/2026/12/17/videosys-broadcast-cl-go-single-camera-wireless-system/",
+          "source": "Newsshooter",
+          "publishedAt": "2026-12-17T23:23:00.000Z"
+        }
+      ],
+      "baseScore": 82,
+      "firstSeenAt": "2026-12-18T05:17:38.543Z",
+      "lastSeenAt": "2026-12-18T05:17:38.543Z",
+      "imageUrl": "https://media.newsshooter.com/wp-content/uploads/2026/12/image_a4abc5ec.jpg",
+      "imageCheckedAt": "2026-12-18T05:17:38.543Z"
+    },
+    {
       "id": "71e56a20068d227c7b7058c1ede7bc9554997376",
       "title": "Even Realities’ G2 smart glasses have a new job: helping 007",
-      "titleZh": "Even Realities’ G2 smart glasses have a new job: helping 007",
+      "titleZh": "Even Realities 的 G2 智能眼镜有了新工作：帮助 007",
       "summary": "Even Realities’ G2 smart glasses have a new job: helping 007 A lot of gadgets have spent years trying to become real after a screenwriter invented them. The Even G2 had the opposite career. It started...",
-      "summaryZh": "Even Realities’ G2 smart glasses have a new job: helping 007 A lot of gadgets have spent years trying to become real after a screenwriter invented them. The Even G2 had the opposite career. It started...",
+      "summaryZh": "就连 Realities 的 G2 智能眼镜也有了新的工作：帮助 007 许多小玩意儿在编剧发明后花了数年时间试图变成现实。 Even G2则有着相反的职业生涯。它开始...",
       "url": "https://www.yankodesign.com/2026/12/17/even-realities-g2-smart-glasses-have-a-new-job-helping-007/",
       "normalizedUrl": "https://yankodesign.com/2026/12/17/even-realities-g2-smart-glasses-have-a-new-job-helping-007",
       "publishedAt": "2026-12-17T20:20:43.000Z",
@@ -117,9 +197,10 @@
       "projectCategory": "空间影像与显示",
       "projectStage": "持续观察",
       "projectFormat": "硬件产品",
-      "innovationScore": 78,
+      "innovationScore": 85,
       "innovationReasons": [
-        "空间影像"
+        "空间影像",
+        "新产品形态"
       ],
       "references": [
         {
@@ -129,18 +210,58 @@
           "publishedAt": "2026-12-17T20:20:43.000Z"
         }
       ],
-      "baseScore": 78,
+      "baseScore": 85,
       "firstSeenAt": "2026-12-17T23:37:53.334Z",
-      "lastSeenAt": "2026-12-17T23:37:53.334Z",
+      "lastSeenAt": "2026-12-18T05:17:38.543Z",
       "imageUrl": "https://www.yankodesign.com/images/design_news/2026/12/even-realities-g2-smart-glasses-have-a-new-job-helping-007/even_realities_james_bond_1.jpeg",
       "imageCheckedAt": "2026-12-17T23:37:53.334Z"
     },
     {
+      "id": "b65e83fc18981fbff054302d766f1ee3fe513a19",
+      "title": "Insta360 Gives the GO Ultra a Sun-Reactive, Color-Changing Hello Kitty Makeover",
+      "titleZh": "Insta360 为 GO Ultra 带来了防晒、变色的 Hello Kitty 改造",
+      "summary": "Insta360 is bringing Hello Kitty back to its tiny wearable camera with the GO Ultra × Hello Kitty Limited Sunshine Edition Gift Box. [ Read More ]",
+      "summaryZh": "Insta360 推出 GO Ultra × Hello Kitty 限量阳光版礼盒，将 Hello Kitty 重新带回其微型可穿戴相机中。 [ 阅读更多 ]",
+      "url": "https://petapixel.com/2026/12/17/insta360-gives-the-go-ultra-a-sun-reactive-color-changing-hello-kitty-makeover/",
+      "normalizedUrl": "https://petapixel.com/2026/12/17/insta360-gives-the-go-ultra-a-sun-reactive-color-changing-hello-kitty-makeover",
+      "publishedAt": "2026-12-17T12:00:16.000Z",
+      "source": {
+        "id": "petapixel",
+        "name": "PetaPixel",
+        "category": "影像综合",
+        "priority": "P0",
+        "language": "en",
+        "region": "US"
+      },
+      "projectCategory": "专业影像新技术",
+      "projectStage": "已公布",
+      "projectFormat": "硬件产品",
+      "innovationScore": 79,
+      "innovationReasons": [
+        "便携形态",
+        "新视角采集",
+        "新产品形态"
+      ],
+      "references": [
+        {
+          "title": "Insta360 Gives the GO Ultra a Sun-Reactive, Color-Changing Hello Kitty Makeover",
+          "url": "https://petapixel.com/2026/12/17/insta360-gives-the-go-ultra-a-sun-reactive-color-changing-hello-kitty-makeover/",
+          "source": "PetaPixel",
+          "publishedAt": "2026-12-17T12:00:16.000Z"
+        }
+      ],
+      "baseScore": 79,
+      "firstSeenAt": "2026-12-18T05:17:38.543Z",
+      "lastSeenAt": "2026-12-18T05:17:38.543Z",
+      "imageUrl": "https://petapixel.com/assets/uploads/2026/12/Insta360-GO-Ultra-%C3%97-Hello-Kitty-Limited-Sunshine-Edition-Gift-Box-PetaPixel-Cover.jpg",
+      "imageCheckedAt": "2026-12-18T05:17:38.543Z"
+    },
+    {
       "id": "8721be20b8b6696210ea0399a1358e9d2fda43ce",
       "title": "Meta Muse Video 2: Multi-Shot AI Video With Sound Tops Text-to-Video Rankings",
-      "titleZh": "Meta Muse Video 2: Multi-Shot AI Video With Sound Tops Text-to-Video Rankings",
+      "titleZh": "Meta Muse 视频 2：带声音的多镜头 AI 视频位列文本转视频排行榜",
       "summary": "Meta has just released Muse Video 2, its new AI video model that plans several shots from one prompt, generates clips of up to 30 seconds with synced audio, and edits or extends existing footage with plain-language instructions. Two independent-looking leaderboards already put it at the top for text-to-video. But some of the numbers going around on social media do not match what Meta and its partners actually say, so I went through the sources. If your Instagram feed looks like mine this week, you have probably seen posts claiming Muse Video 2 makes 30-second videos with “100+ cuts” for four cents a second, with 15 free minutes per day. […]",
-      "summaryZh": "Meta has just released Muse Video 2, its new AI video model that plans several shots from one prompt, generates clips of up to 30 seconds with synced audio, and edits or extends existing footage with plain-language instructions. Two independent-looking leaderboards already put it at the top for text-to-video. But some of the numbers going around on social media do not match what Meta and its partners actually say, so I went through the sources. If your Instagram feed looks like mine this week, you have probably see",
+      "summaryZh": "Meta 刚刚发布了 Muse Video 2，这是其新的 AI 视频模型，可以根据一个提示计划多个镜头，生成长达 30 秒的同步音频剪辑，并使用简单语言指令编辑或扩展现有镜头。两个看起来独立的排行榜已经将其置于文本转视频领域的榜首。但社交媒体上流传的一些数字与 Meta 及其合作伙伴的实际说法并不相符，所以我查阅了消息来源。如果本周你的 Instagram 动态看起来和我的一样，你可能已经看到了",
       "url": "https://www.cined.com/meta-muse-video-2-multi-shot-ai-video-with-sound-tops-text-to-video-rankings/",
       "normalizedUrl": "https://cined.com/meta-muse-video-2-multi-shot-ai-video-with-sound-tops-text-to-video-rankings",
       "publishedAt": "2026-12-17T08:27:04.000Z",
@@ -170,7 +291,7 @@
       ],
       "baseScore": 77,
       "firstSeenAt": "2026-12-17T14:25:10.488Z",
-      "lastSeenAt": "2026-12-17T23:37:53.334Z",
+      "lastSeenAt": "2026-12-18T05:17:38.543Z",
       "imageUrl": "https://www.cined.com/content/uploads/2026/12/meta-muse-video-2-featured-edit-timeline.jpg",
       "imageCheckedAt": "2026-12-17T14:25:10.488Z"
     },
@@ -253,9 +374,9 @@
     {
       "id": "474bf67bc6a793abfcbda906771c14366989ec59",
       "title": "PolarPro’s New LiteChaser II iPhone Filters Have a Strength Dial",
-      "titleZh": "PolarPro’s New LiteChaser II iPhone Filters Have a Strength Dial",
+      "titleZh": "PolarPro 的新款 LiteChaser II iPhone 滤镜具有强度转盘",
       "summary": "PolarPro is updating its LiteChaser iPhone camera filter system with Edition II, a new generation featuring a more compact square frame and an integrated side dial for adjusting effects on the fly. [ Read More ]",
-      "summaryZh": "PolarPro is updating its LiteChaser iPhone camera filter system with Edition II, a new generation featuring a more compact square frame and an integrated side dial for adjusting effects on the fly. [ Read More ]",
+      "summaryZh": "PolarPro 正在更新其 LiteChaser iPhone 相机滤镜系统，推出 Edition II，这是新一代产品，具有更紧凑的方形框架和用于即时调整效果的集成侧转盘。 [ 阅读更多 ]",
       "url": "https://petapixel.com/2026/12/16/polarpros-new-litechaser-ii-iphone-filters-have-a-strength-dial/",
       "normalizedUrl": "https://petapixel.com/2026/12/16/polarpros-new-litechaser-ii-iphone-filters-have-a-strength-dial",
       "publishedAt": "2026-12-16T19:00:29.000Z",
@@ -268,7 +389,7 @@
         "region": "US"
       },
       "projectCategory": "创新光学与传感",
-      "projectStage": "持续观察",
+      "projectStage": "已公布",
       "projectFormat": "硬件产品",
       "innovationScore": 72,
       "innovationReasons": [
@@ -285,7 +406,7 @@
       ],
       "baseScore": 72,
       "firstSeenAt": "2026-12-17T00:56:36.225Z",
-      "lastSeenAt": "2026-12-17T23:37:53.334Z",
+      "lastSeenAt": "2026-12-18T05:17:38.543Z",
       "imageUrl": "https://petapixel.com/assets/uploads/2026/12/PolarPro-LiteChaser-Edition-II-PetaPixel-Cover.jpg",
       "imageCheckedAt": "2026-12-17T00:56:36.225Z"
     },
@@ -408,7 +529,7 @@
       ],
       "baseScore": 87,
       "firstSeenAt": "2026-12-14T22:33:51.716Z",
-      "lastSeenAt": "2026-12-17T23:37:53.334Z",
+      "lastSeenAt": "2026-12-18T05:17:38.543Z",
       "imageUrl": "https://www.cined.com/content/uploads/2026/12/pocket-vlogging-camera-race-dji-vs-insta360-oppo-vivo-featured.jpg",
       "imageCheckedAt": "2026-12-14T22:33:51.716Z"
     },
@@ -486,7 +607,7 @@
       ],
       "baseScore": 86,
       "firstSeenAt": "2026-12-14T05:03:14.512Z",
-      "lastSeenAt": "2026-12-17T23:37:53.334Z",
+      "lastSeenAt": "2026-12-18T05:17:38.543Z",
       "imageUrl": "https://techcrunch.com/wp-content/uploads/2026/11/iphone-duo-GettyImages-2301595744.jpg?w=1024",
       "imageCheckedAt": "2026-12-14T05:03:14.512Z"
     },
@@ -804,7 +925,7 @@
       ],
       "baseScore": 84,
       "firstSeenAt": "2026-12-08T16:41:26.638Z",
-      "lastSeenAt": "2026-12-17T23:37:53.334Z",
+      "lastSeenAt": "2026-12-18T05:17:38.543Z",
       "imageUrl": "https://dronedj.com/wp-content/uploads/sites/2/2026/12/insta360-Snap-Remote-selfie-screen.jpg?quality=82&strip=all&resize=1200,628",
       "imageCheckedAt": "2026-12-08T16:41:26.638Z"
     },
@@ -921,7 +1042,7 @@
       ],
       "baseScore": 82,
       "firstSeenAt": "2026-12-10T06:53:58.693Z",
-      "lastSeenAt": "2026-12-17T23:37:53.334Z",
+      "lastSeenAt": "2026-12-18T05:17:38.543Z",
       "imageUrl": "https://dronedj.com/wp-content/uploads/sites/2/2026/12/XTND-xos-command-ai-remote.jpg?quality=82&strip=all&resize=1200,628",
       "imageCheckedAt": "2026-12-10T06:53:58.693Z"
     },
@@ -1134,7 +1255,7 @@
       ],
       "baseScore": 81,
       "firstSeenAt": "2026-12-01T10:53:32.795Z",
-      "lastSeenAt": "2026-12-17T23:37:53.334Z",
+      "lastSeenAt": "2026-12-18T05:17:38.543Z",
       "imageUrl": "https://dronedj.com/wp-content/uploads/sites/2/2026/12/new-ruko-drone-f11-pro-plus-2-rc4-touchscreen-controller.jpg?quality=82&strip=all&resize=1200,628",
       "imageCheckedAt": "2026-12-01T10:53:32.795Z"
     },
@@ -1808,7 +1929,7 @@
       ],
       "baseScore": 88,
       "firstSeenAt": "2026-11-15T01:53:53.293Z",
-      "lastSeenAt": "2026-12-17T23:37:53.334Z",
+      "lastSeenAt": "2026-12-18T05:17:38.543Z",
       "imageUrl": "https://liliputing.com/wp-content/uploads/2026/11/librem-5v2-e1794696405875.jpg",
       "imageCheckedAt": "2026-11-15T01:53:53.293Z"
     },
@@ -2598,7 +2719,7 @@
       ],
       "baseScore": 88,
       "firstSeenAt": "2026-11-04T21:20:28.318Z",
-      "lastSeenAt": "2026-12-17T23:37:53.334Z",
+      "lastSeenAt": "2026-12-18T05:17:38.543Z",
       "imageUrl": "https://liliputing.com/wp-content/uploads/2026/11/featured-another-mini-laptop-for-distraction-free.webp",
       "imageCheckedAt": "2026-11-04T21:20:28.318Z"
     },
@@ -2719,7 +2840,7 @@
       ],
       "baseScore": 73,
       "firstSeenAt": "2026-11-03T02:54:59.857Z",
-      "lastSeenAt": "2026-12-17T23:37:53.334Z",
+      "lastSeenAt": "2026-12-18T05:17:38.543Z",
       "imageUrl": "https://liliputing.com/wp-content/uploads/2026/11/featured-zotacs-new-fanless-wildcat-lake-mini-pc-a.webp",
       "imageCheckedAt": "2026-11-03T02:54:59.857Z"
     },
@@ -3215,7 +3336,7 @@
       ],
       "baseScore": 89,
       "firstSeenAt": "2026-10-28T21:02:49.460Z",
-      "lastSeenAt": "2026-12-17T23:37:53.334Z",
+      "lastSeenAt": "2026-12-18T05:17:38.543Z",
       "imageUrl": "https://liliputing.com/wp-content/uploads/2026/10/featured-gpd-win-mini-ultra-mini-laptop-with-intel.webp",
       "imageCheckedAt": "2026-10-28T21:02:49.460Z"
     },
@@ -6085,7 +6206,7 @@
       ],
       "baseScore": 77,
       "firstSeenAt": "2026-10-19T09:56:42.316Z",
-      "lastSeenAt": "2026-12-17T23:37:53.334Z",
+      "lastSeenAt": "2026-12-18T05:17:38.543Z",
       "imageUrl": "",
       "imageCheckedAt": "2026-10-19T09:56:42.316Z"
     },
