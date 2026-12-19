@@ -1,18 +1,18 @@
 {
-  "generatedAt": "2026-12-19T06:17:20.445Z",
-  "sourceGeneratedAt": "2026-12-19T06:17:14.118Z",
+  "generatedAt": "2026-12-19T12:21:38.464Z",
+  "sourceGeneratedAt": "2026-12-19T12:21:26.146Z",
   "criteriaVersion": 2,
   "stats": {
-    "scannedThisRun": 190,
-    "acceptedThisRun": 15,
-    "newThisRun": 0,
-    "projectCount": 159,
+    "scannedThisRun": 186,
+    "acceptedThisRun": 16,
+    "newThisRun": 1,
+    "projectCount": 160,
     "categoryCount": 7,
     "sourceCount": 23,
-    "withImageCount": 142
+    "withImageCount": 143
   },
   "categoryCounts": {
-    "专业影像新技术": 57,
+    "专业影像新技术": 58,
     "空间影像与显示": 32,
     "创新光学与传感": 30,
     "智能相机与机器人": 14,
@@ -98,11 +98,49 @@
       "imageCheckedAt": "2026-12-08T16:41:26.638Z"
     },
     {
+      "id": "55d26f269379bbac3430be6ccb15248f3860f1ec",
+      "title": "Tilta Hydra x Dan Ming Speed Pan System Cine Rigging Kit",
+      "titleZh": "Tilta Hydra x Dan Ming Speed Pan 系统电影索具套件",
+      "summary": "Tilta has introduced the new Hydra x Dan Ming Speed Pan System Cine Rigging Kit, which is an expansion kit designed to bring greater flexibility and stability to professional vehicle-mounted camera rigs, and it allows you to use small-to-medium-sized digital cinema cameras. This kit is an upgrade for the Hydra x Dan Ming Speed Pan ... Read more The post Tilta Hydra x Dan Ming Speed Pan System Cine Rigging Kit appeared first on Newsshooter .",
+      "summaryZh": "Tilta推出了全新Hydra x Dan Ming Speed Pan System Cine Rigging Kit，这是一款扩展套件，旨在为专业车载摄像机装备带来更大的灵活性和稳定性，并且允许您使用中小型数字电影摄影机。该套件是 Hydra x Dan Ming Speed Pan 的升级版... 了解更多 Tilta Hydra x Dan Ming Speed Pan 系统电影索具套件首先出现在 Newsshooter 上。",
+      "url": "https://www.newsshooter.com/2026/12/18/tilta-hydra-x-dan-ming-speed-pan-system-cine-rigging-kit/",
+      "normalizedUrl": "https://newsshooter.com/2026/12/18/tilta-hydra-x-dan-ming-speed-pan-system-cine-rigging-kit",
+      "publishedAt": "2026-12-18T23:09:02.000Z",
+      "source": {
+        "id": "newsshooter",
+        "name": "Newsshooter",
+        "category": "电影机/视频器材",
+        "priority": "P1",
+        "language": "en",
+        "region": "Global"
+      },
+      "projectCategory": "专业影像新技术",
+      "projectStage": "已公布",
+      "projectFormat": "硬件产品",
+      "innovationScore": 74,
+      "innovationReasons": [
+        "新产品形态"
+      ],
+      "references": [
+        {
+          "title": "Tilta Hydra x Dan Ming Speed Pan System Cine Rigging Kit",
+          "url": "https://www.newsshooter.com/2026/12/18/tilta-hydra-x-dan-ming-speed-pan-system-cine-rigging-kit/",
+          "source": "Newsshooter",
+          "publishedAt": "2026-12-18T23:09:02.000Z"
+        }
+      ],
+      "baseScore": 74,
+      "firstSeenAt": "2026-12-19T12:21:38.464Z",
+      "lastSeenAt": "2026-12-19T12:21:38.464Z",
+      "imageUrl": "https://media.newsshooter.com/wp-content/uploads/2026/12/image_6c3eacd.jpg",
+      "imageCheckedAt": "2026-12-19T12:21:38.464Z"
+    },
+    {
       "id": "b0c37482df3b657b339dedace2d372e7b4320fe8",
       "title": "Halide 3.5 for iPhone: new release built without any AI",
-      "titleZh": "Halide 3.5 for iPhone: new release built without any AI",
+      "titleZh": "Halide 3.5 for iPhone：没有任何人工智能的新版本",
       "summary": "The new release of Halide focuses on photo rendering, curation, and capture speed and, as always, it’s built without any AI or computational photography. Halide turns your iPhone into a traditional camera allowing you to choose between the default iPhone look or beautiful, film-like shots with minimal processing and zero AI. They started it with [...] Read More... from Halide 3.5 for iPhone: new release built without any AI",
-      "summaryZh": "The new release of Halide focuses on photo rendering, curation, and capture speed and, as always, it’s built without any AI or computational photography. Halide turns your iPhone into a traditional camera allowing you to choose between the default iPhone look or beautiful, film-like shots with minimal processing and zero AI. They started it with [...] Read More... from Halide 3.5 for iPhone: new release built without any AI",
+      "summaryZh": "新版本的 Halide 专注于照片渲染、管理和捕捉速度，并且一如既往，它的构建没有任何人工智能或计算摄影。 Halide 将您的 iPhone 变成传统相机，让您可以选择默认的 iPhone 外观或以最少的处理和零 AI 拍摄精美的、类似电影的照片。他们从 [...] 阅读更多...来自 Halide 3.5 for iPhone：没有任何 AI 的新版本",
       "url": "https://www.provideocoalition.com/halide-3-5-for-iphone-new-release-built-without-any-ai/",
       "normalizedUrl": "https://provideocoalition.com/halide-3-5-for-iphone-new-release-built-without-any-ai",
       "publishedAt": "2026-12-18T17:46:52.000Z",
@@ -117,10 +155,11 @@
       "projectCategory": "AI 与计算影像",
       "projectStage": "持续观察",
       "projectFormat": "硬件产品",
-      "innovationScore": 77,
+      "innovationScore": 84,
       "innovationReasons": [
         "AI 影像",
-        "计算影像"
+        "计算影像",
+        "新产品形态"
       ],
       "references": [
         {
@@ -130,9 +169,9 @@
           "publishedAt": "2026-12-18T17:46:52.000Z"
         }
       ],
-      "baseScore": 77,
+      "baseScore": 84,
       "firstSeenAt": "2026-12-18T21:57:21.160Z",
-      "lastSeenAt": "2026-12-19T06:17:20.445Z",
+      "lastSeenAt": "2026-12-19T12:21:38.464Z",
       "imageUrl": "https://www.provideocoalition.com/wp-content/uploads/halide002.jpg",
       "imageCheckedAt": "2026-12-18T21:57:21.160Z"
     },
@@ -170,7 +209,7 @@
       ],
       "baseScore": 72,
       "firstSeenAt": "2026-12-18T17:42:59.812Z",
-      "lastSeenAt": "2026-12-19T06:17:20.445Z",
+      "lastSeenAt": "2026-12-19T12:21:38.464Z",
       "imageUrl": "https://dronedj.com/wp-content/uploads/sites/2/2026/12/new-ruko-drone-f11pro-plus-2-rc4-touchscreen-controller.jpg?quality=82&strip=all&resize=1200,628",
       "imageCheckedAt": "2026-12-18T17:42:59.812Z"
     },
@@ -249,7 +288,7 @@
       ],
       "baseScore": 82,
       "firstSeenAt": "2026-12-18T05:17:38.543Z",
-      "lastSeenAt": "2026-12-19T06:17:20.445Z",
+      "lastSeenAt": "2026-12-19T12:21:38.464Z",
       "imageUrl": "https://media.newsshooter.com/wp-content/uploads/2026/12/image_8bffe440.jpg",
       "imageCheckedAt": "2026-12-18T05:17:38.543Z"
     },
@@ -289,7 +328,7 @@
       ],
       "baseScore": 82,
       "firstSeenAt": "2026-12-18T05:17:38.543Z",
-      "lastSeenAt": "2026-12-19T06:17:20.445Z",
+      "lastSeenAt": "2026-12-19T12:21:38.464Z",
       "imageUrl": "https://media.newsshooter.com/wp-content/uploads/2026/12/image_a4abc5ec.jpg",
       "imageCheckedAt": "2026-12-18T05:17:38.543Z"
     },
@@ -407,7 +446,7 @@
       ],
       "baseScore": 77,
       "firstSeenAt": "2026-12-17T14:25:10.488Z",
-      "lastSeenAt": "2026-12-19T06:17:20.445Z",
+      "lastSeenAt": "2026-12-19T12:21:38.464Z",
       "imageUrl": "https://www.cined.com/content/uploads/2026/12/meta-muse-video-2-featured-edit-timeline.jpg",
       "imageCheckedAt": "2026-12-17T14:25:10.488Z"
     },
@@ -606,7 +645,7 @@
       ],
       "baseScore": 89,
       "firstSeenAt": "2026-12-15T16:47:43.556Z",
-      "lastSeenAt": "2026-12-19T06:17:20.445Z",
+      "lastSeenAt": "2026-12-19T12:21:38.464Z",
       "imageUrl": "https://ymcinema.com/wp-content/uploads/2026/12/Panasonic-Lumix-S9-Hack-Unlocks-Internal-ProRes-6K-CinemaScope-and-100p-Open-Gate.001.webp",
       "imageCheckedAt": "2026-12-15T16:47:43.556Z"
     },
@@ -724,7 +763,7 @@
       ],
       "baseScore": 86,
       "firstSeenAt": "2026-12-14T05:03:14.512Z",
-      "lastSeenAt": "2026-12-19T06:17:20.445Z",
+      "lastSeenAt": "2026-12-19T12:21:38.464Z",
       "imageUrl": "https://techcrunch.com/wp-content/uploads/2026/11/iphone-duo-GettyImages-2301595744.jpg?w=1024",
       "imageCheckedAt": "2026-12-14T05:03:14.512Z"
     },
@@ -1042,7 +1081,7 @@
       ],
       "baseScore": 84,
       "firstSeenAt": "2026-12-08T16:41:26.638Z",
-      "lastSeenAt": "2026-12-19T06:17:20.445Z",
+      "lastSeenAt": "2026-12-19T12:21:38.464Z",
       "imageUrl": "https://dronedj.com/wp-content/uploads/sites/2/2026/12/insta360-Snap-Remote-selfie-screen.jpg?quality=82&strip=all&resize=1200,628",
       "imageCheckedAt": "2026-12-08T16:41:26.638Z"
     },
@@ -1159,7 +1198,7 @@
       ],
       "baseScore": 82,
       "firstSeenAt": "2026-12-10T06:53:58.693Z",
-      "lastSeenAt": "2026-12-19T06:17:20.445Z",
+      "lastSeenAt": "2026-12-19T12:21:38.464Z",
       "imageUrl": "https://dronedj.com/wp-content/uploads/sites/2/2026/12/XTND-xos-command-ai-remote.jpg?quality=82&strip=all&resize=1200,628",
       "imageCheckedAt": "2026-12-10T06:53:58.693Z"
     },
@@ -1372,7 +1411,7 @@
       ],
       "baseScore": 81,
       "firstSeenAt": "2026-12-01T10:53:32.795Z",
-      "lastSeenAt": "2026-12-19T06:17:20.445Z",
+      "lastSeenAt": "2026-12-19T12:21:38.464Z",
       "imageUrl": "https://dronedj.com/wp-content/uploads/sites/2/2026/12/new-ruko-drone-f11-pro-plus-2-rc4-touchscreen-controller.jpg?quality=82&strip=all&resize=1200,628",
       "imageCheckedAt": "2026-12-01T10:53:32.795Z"
     },
@@ -2046,7 +2085,7 @@
       ],
       "baseScore": 88,
       "firstSeenAt": "2026-11-15T01:53:53.293Z",
-      "lastSeenAt": "2026-12-19T06:17:20.445Z",
+      "lastSeenAt": "2026-12-19T12:21:38.464Z",
       "imageUrl": "https://liliputing.com/wp-content/uploads/2026/11/librem-5v2-e1794696405875.jpg",
       "imageCheckedAt": "2026-11-15T01:53:53.293Z"
     },
@@ -2836,7 +2875,7 @@
       ],
       "baseScore": 88,
       "firstSeenAt": "2026-11-04T21:20:28.318Z",
-      "lastSeenAt": "2026-12-19T06:17:20.445Z",
+      "lastSeenAt": "2026-12-19T12:21:38.464Z",
       "imageUrl": "https://liliputing.com/wp-content/uploads/2026/11/featured-another-mini-laptop-for-distraction-free.webp",
       "imageCheckedAt": "2026-11-04T21:20:28.318Z"
     },
@@ -2957,7 +2996,7 @@
       ],
       "baseScore": 73,
       "firstSeenAt": "2026-11-03T02:54:59.857Z",
-      "lastSeenAt": "2026-12-19T06:17:20.445Z",
+      "lastSeenAt": "2026-12-19T12:21:38.464Z",
       "imageUrl": "https://liliputing.com/wp-content/uploads/2026/11/featured-zotacs-new-fanless-wildcat-lake-mini-pc-a.webp",
       "imageCheckedAt": "2026-11-03T02:54:59.857Z"
     },
@@ -3453,7 +3492,7 @@
       ],
       "baseScore": 89,
       "firstSeenAt": "2026-10-28T21:02:49.460Z",
-      "lastSeenAt": "2026-12-19T06:17:20.445Z",
+      "lastSeenAt": "2026-12-19T12:21:38.464Z",
       "imageUrl": "https://liliputing.com/wp-content/uploads/2026/10/featured-gpd-win-mini-ultra-mini-laptop-with-intel.webp",
       "imageCheckedAt": "2026-10-28T21:02:49.460Z"
     },
@@ -6323,7 +6362,7 @@
       ],
       "baseScore": 77,
       "firstSeenAt": "2026-10-19T09:56:42.316Z",
-      "lastSeenAt": "2026-12-19T06:17:20.445Z",
+      "lastSeenAt": "2026-12-19T12:21:38.464Z",
       "imageUrl": "",
       "imageCheckedAt": "2026-10-19T09:56:42.316Z"
     },
