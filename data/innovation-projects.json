@@ -1,23 +1,23 @@
 {
-  "generatedAt": "2026-12-18T11:25:27.821Z",
-  "sourceGeneratedAt": "2026-12-18T11:25:21.405Z",
+  "generatedAt": "2026-12-19T01:16:40.529Z",
+  "sourceGeneratedAt": "2026-12-19T01:16:33.877Z",
   "criteriaVersion": 2,
   "stats": {
-    "scannedThisRun": 183,
-    "acceptedThisRun": 15,
+    "scannedThisRun": 190,
+    "acceptedThisRun": 16,
     "newThisRun": 0,
-    "projectCount": 156,
+    "projectCount": 159,
     "categoryCount": 7,
     "sourceCount": 23,
-    "withImageCount": 139
+    "withImageCount": 142
   },
   "categoryCounts": {
     "专业影像新技术": 57,
-    "空间影像与显示": 31,
+    "空间影像与显示": 32,
     "创新光学与传感": 30,
     "智能相机与机器人": 14,
-    "AI 与计算影像": 10,
-    "运动影像与航拍": 9,
+    "AI 与计算影像": 11,
+    "运动影像与航拍": 10,
     "便携与移动创作": 5
   },
   "projects": [
@@ -98,6 +98,122 @@
       "imageCheckedAt": "2026-12-08T16:41:26.638Z"
     },
     {
+      "id": "b0c37482df3b657b339dedace2d372e7b4320fe8",
+      "title": "Halide 3.5 for iPhone: new release built without any AI",
+      "titleZh": "Halide 3.5 for iPhone: new release built without any AI",
+      "summary": "The new release of Halide focuses on photo rendering, curation, and capture speed and, as always, it’s built without any AI or computational photography. Halide turns your iPhone into a traditional camera allowing you to choose between the default iPhone look or beautiful, film-like shots with minimal processing and zero AI. They started it with [...] Read More... from Halide 3.5 for iPhone: new release built without any AI",
+      "summaryZh": "The new release of Halide focuses on photo rendering, curation, and capture speed and, as always, it’s built without any AI or computational photography. Halide turns your iPhone into a traditional camera allowing you to choose between the default iPhone look or beautiful, film-like shots with minimal processing and zero AI. They started it with [...] Read More... from Halide 3.5 for iPhone: new release built without any AI",
+      "url": "https://www.provideocoalition.com/halide-3-5-for-iphone-new-release-built-without-any-ai/",
+      "normalizedUrl": "https://provideocoalition.com/halide-3-5-for-iphone-new-release-built-without-any-ai",
+      "publishedAt": "2026-12-18T17:46:52.000Z",
+      "source": {
+        "id": "provideocoalition",
+        "name": "ProVideo Coalition",
+        "category": "电影机/视频器材",
+        "priority": "P1",
+        "language": "en",
+        "region": "US"
+      },
+      "projectCategory": "AI 与计算影像",
+      "projectStage": "持续观察",
+      "projectFormat": "硬件产品",
+      "innovationScore": 77,
+      "innovationReasons": [
+        "AI 影像",
+        "计算影像"
+      ],
+      "references": [
+        {
+          "title": "Halide 3.5 for iPhone: new release built without any AI",
+          "url": "https://www.provideocoalition.com/halide-3-5-for-iphone-new-release-built-without-any-ai/",
+          "source": "ProVideo Coalition",
+          "publishedAt": "2026-12-18T17:46:52.000Z"
+        }
+      ],
+      "baseScore": 77,
+      "firstSeenAt": "2026-12-18T21:57:21.160Z",
+      "lastSeenAt": "2026-12-19T01:16:40.529Z",
+      "imageUrl": "https://www.provideocoalition.com/wp-content/uploads/halide002.jpg",
+      "imageCheckedAt": "2026-12-18T21:57:21.160Z"
+    },
+    {
+      "id": "d4d3d3d35381bff2a2716a603420e2bee711e647",
+      "title": "Ruko is bringing 8K drone, new pocket gimbal camera to CES 2027",
+      "titleZh": "Ruko 携 8K 无人机和新型袖珍万向相机亮相 CES 2027",
+      "summary": "Consumer drone maker Ruko is heading to CES 2027 with two products that put the spotlight on its growing imaging ambitions: the F11PRO 2 Plus (RC4) drone and an all-new pocket gimbal camera making its global debut. more…",
+      "summaryZh": "消费级无人机制造商 Ruko 即将携两款产品亮相 CES 2027，这两款产品凸显了其不断增长的成像雄心：F11PRO 2 Plus (RC4) 无人机和全球首次亮相的全新袖珍万向架相机。更多的…",
+      "url": "https://dronedj.com/2026/12/18/ruko-drone-gimbal-camera-new/",
+      "normalizedUrl": "https://dronedj.com/2026/12/18/ruko-drone-gimbal-camera-new",
+      "publishedAt": "2026-12-18T12:02:28.000Z",
+      "source": {
+        "id": "dronedj",
+        "name": "DroneDJ",
+        "category": "无人机/运动影像",
+        "priority": "P1",
+        "language": "en",
+        "region": "US"
+      },
+      "projectCategory": "运动影像与航拍",
+      "projectStage": "已公布",
+      "projectFormat": "硬件产品",
+      "innovationScore": 72,
+      "innovationReasons": [
+        "便携形态"
+      ],
+      "references": [
+        {
+          "title": "Ruko is bringing 8K drone, new pocket gimbal camera to CES 2027",
+          "url": "https://dronedj.com/2026/12/18/ruko-drone-gimbal-camera-new/",
+          "source": "DroneDJ",
+          "publishedAt": "2026-12-18T12:02:28.000Z"
+        }
+      ],
+      "baseScore": 72,
+      "firstSeenAt": "2026-12-18T17:42:59.812Z",
+      "lastSeenAt": "2026-12-19T01:16:40.529Z",
+      "imageUrl": "https://dronedj.com/wp-content/uploads/sites/2/2026/12/new-ruko-drone-f11pro-plus-2-rc4-touchscreen-controller.jpg?quality=82&strip=all&resize=1200,628",
+      "imageCheckedAt": "2026-12-18T17:42:59.812Z"
+    },
+    {
+      "id": "7f1db66761430bbcdb655fcca0f36de6535cdf7e",
+      "title": "Gadgeteer Daily Wrap: The Everyday Smart Glasses Worth Wearing, Plus Trackers That Find Your Keys",
+      "titleZh": "Gadgeteer Daily Wrap：值得佩戴的日常智能眼镜，以及可找到钥匙的追踪器",
+      "summary": "At $284, one pair of smart glasses looks like ordinary sunglasses you’ll wear every day. Cameras, audio and voice answers ride inside that familiar frame. Thursday leaned practical across the board, with a tracker at $23.00, an e-reader at $129.99…",
+      "summaryZh": "一副售价 284 美元的智能眼镜看起来就像你每天佩戴的普通太阳镜。摄像机、音频和语音应答都在那个熟悉的框架内。周四，全线偏实用，追踪器售价 23.00 美元，电子阅读器售价 129.99 美元……",
+      "url": "https://the-gadgeteer.com/2026/12/17/gadgeteer-daily-wrap-smart-glasses-trackers-soundbar-rear-speakers/",
+      "normalizedUrl": "https://the-gadgeteer.com/2026/12/17/gadgeteer-daily-wrap-smart-glasses-trackers-soundbar-rear-speakers",
+      "publishedAt": "2026-12-18T05:45:00.000Z",
+      "source": {
+        "id": "the-gadgeteer",
+        "name": "The Gadgeteer",
+        "category": "新兴产品/硬件",
+        "priority": "P1",
+        "language": "en",
+        "region": "US"
+      },
+      "projectCategory": "空间影像与显示",
+      "projectStage": "持续观察",
+      "projectFormat": "硬件产品",
+      "innovationScore": 80,
+      "innovationReasons": [
+        "空间影像",
+        "新产品形态"
+      ],
+      "references": [
+        {
+          "title": "Gadgeteer Daily Wrap: The Everyday Smart Glasses Worth Wearing, Plus Trackers That Find Your Keys",
+          "url": "https://the-gadgeteer.com/2026/12/17/gadgeteer-daily-wrap-smart-glasses-trackers-soundbar-rear-speakers/",
+          "source": "The Gadgeteer",
+          "publishedAt": "2026-12-18T05:45:00.000Z"
+        }
+      ],
+      "baseScore": 80,
+      "firstSeenAt": "2026-12-18T17:42:59.812Z",
+      "lastSeenAt": "2026-12-19T01:16:40.529Z",
+      "imageUrl": "https://the-gadgeteer.com/wp-content/uploads/2026/12/Gadgeteer-Daily-Wrap-Dec-17.jpg",
+      "imageCheckedAt": "2026-12-18T17:42:59.812Z"
+    },
+    {
       "id": "2b5f8c7a1285fdeba182a3e2fa042ea62ddcde37",
       "title": "B&H Podcast– Steve Giralt Creative Technologist, talks about the use of AI in commercial production",
       "titleZh": "B&H 播客 – Steve Giralt 创意技术专家谈论人工智能在商业制作中的应用",
@@ -133,7 +249,7 @@
       ],
       "baseScore": 82,
       "firstSeenAt": "2026-12-18T05:17:38.543Z",
-      "lastSeenAt": "2026-12-18T11:25:27.821Z",
+      "lastSeenAt": "2026-12-19T01:16:40.529Z",
       "imageUrl": "https://media.newsshooter.com/wp-content/uploads/2026/12/image_8bffe440.jpg",
       "imageCheckedAt": "2026-12-18T05:17:38.543Z"
     },
@@ -173,7 +289,7 @@
       ],
       "baseScore": 82,
       "firstSeenAt": "2026-12-18T05:17:38.543Z",
-      "lastSeenAt": "2026-12-18T11:25:27.821Z",
+      "lastSeenAt": "2026-12-19T01:16:40.529Z",
       "imageUrl": "https://media.newsshooter.com/wp-content/uploads/2026/12/image_a4abc5ec.jpg",
       "imageCheckedAt": "2026-12-18T05:17:38.543Z"
     },
@@ -212,7 +328,7 @@
       ],
       "baseScore": 85,
       "firstSeenAt": "2026-12-17T23:37:53.334Z",
-      "lastSeenAt": "2026-12-18T11:25:27.821Z",
+      "lastSeenAt": "2026-12-18T17:42:59.812Z",
       "imageUrl": "https://www.yankodesign.com/images/design_news/2026/12/even-realities-g2-smart-glasses-have-a-new-job-helping-007/even_realities_james_bond_1.jpeg",
       "imageCheckedAt": "2026-12-17T23:37:53.334Z"
     },
@@ -252,7 +368,7 @@
       ],
       "baseScore": 79,
       "firstSeenAt": "2026-12-18T05:17:38.543Z",
-      "lastSeenAt": "2026-12-18T11:25:27.821Z",
+      "lastSeenAt": "2026-12-18T17:42:59.812Z",
       "imageUrl": "https://petapixel.com/assets/uploads/2026/12/Insta360-GO-Ultra-%C3%97-Hello-Kitty-Limited-Sunshine-Edition-Gift-Box-PetaPixel-Cover.jpg",
       "imageCheckedAt": "2026-12-18T05:17:38.543Z"
     },
@@ -291,7 +407,7 @@
       ],
       "baseScore": 77,
       "firstSeenAt": "2026-12-17T14:25:10.488Z",
-      "lastSeenAt": "2026-12-18T11:25:27.821Z",
+      "lastSeenAt": "2026-12-19T01:16:40.529Z",
       "imageUrl": "https://www.cined.com/content/uploads/2026/12/meta-muse-video-2-featured-edit-timeline.jpg",
       "imageCheckedAt": "2026-12-17T14:25:10.488Z"
     },
@@ -451,9 +567,9 @@
     {
       "id": "3c85fb4941f22bc9601177e4c19708bffe687784",
       "title": "Panasonic Lumix S9 Hack Unlocks Internal ProRes, 6K CinemaScope, and 100p Open Gate",
-      "titleZh": "Panasonic Lumix S9 Hack Unlocks Internal ProRes, 6K CinemaScope, and 100p Open Gate",
+      "titleZh": "Panasonic Lumix S9 Hack 解锁内部 ProRes、6K CinemaScope 和 100p Open Gate",
       "summary": "An open-source firmware modification has unlocked professional video recording capabilities on the Panasonic Lumix S9 ($1,297.99 on Amazon), including internal Apple ProRes 422 HQ, 6K CinemaScope, high-frame-rate Open Gate recording, and advanced image-processing control. Published on GitHub, the project demonstrates how much additional functionality can be extracted from existing camera hardware through software development alone. At YMCinema, we receive at least ten emails daily from cinematographers presenting AI-assisted projects, including custom LUTs, color processing tools, and camera-related software developed independently of camera manufacturers. An open-source approach to camera firmware The project, called lumix-s9-mod, was published on GitHub under the MIT The post Panasonic Lumix S9 Hack Unlocks Internal ProRes, 6K CinemaScope, and 100p Open Gate appeared first on Y.M.Cinema Magazine .",
-      "summaryZh": "An open-source firmware modification has unlocked professional video recording capabilities on the Panasonic Lumix S9 ($1,297.99 on Amazon), including internal Apple ProRes 422 HQ, 6K CinemaScope, high-frame-rate Open Gate recording, and advanced image-processing control. Published on GitHub, the project demonstrates how much additional functionality can be extracted from existing camera hardware through software development alone. At YMCinema, we receive at least ten emails daily from cinematographers presenting A",
+      "summaryZh": "开源固件修改解锁了 Panasonic Lumix S9（亚马逊售价 1,297.99 美元）的专业视频录制功能，包括内部 Apple ProRes 422 HQ、6K CinemaScope、高帧率 Open Gate 录制和高级图像处理控制。该项目发布在 GitHub 上，展示了仅通过软件开发就可以从现有相机硬件中提取多少附加功能。在 YMCinema，我们每天至少收到十封来自电影摄影师的电子邮件，介绍 A",
       "url": "https://ymcinema.com/2026/12/15/panasonic-lumix-s9-firmware-hack-prores/",
       "normalizedUrl": "https://ymcinema.com/2026/12/15/panasonic-lumix-s9-firmware-hack-prores",
       "publishedAt": "2026-12-15T07:35:40.000Z",
@@ -468,10 +584,11 @@
       "projectCategory": "专业影像新技术",
       "projectStage": "原型/开源",
       "projectFormat": "开源项目",
-      "innovationScore": 75,
+      "innovationScore": 89,
       "innovationReasons": [
         "AI 影像",
-        "开源可自制"
+        "开源可自制",
+        "新产品形态"
       ],
       "references": [
         {
@@ -487,9 +604,9 @@
           "publishedAt": "2026-12-15T07:35:40.000Z"
         }
       ],
-      "baseScore": 75,
+      "baseScore": 89,
       "firstSeenAt": "2026-12-15T16:47:43.556Z",
-      "lastSeenAt": "2026-12-18T11:25:27.821Z",
+      "lastSeenAt": "2026-12-19T01:16:40.529Z",
       "imageUrl": "https://ymcinema.com/wp-content/uploads/2026/12/Panasonic-Lumix-S9-Hack-Unlocks-Internal-ProRes-6K-CinemaScope-and-100p-Open-Gate.001.webp",
       "imageCheckedAt": "2026-12-15T16:47:43.556Z"
     },
@@ -607,7 +724,7 @@
       ],
       "baseScore": 86,
       "firstSeenAt": "2026-12-14T05:03:14.512Z",
-      "lastSeenAt": "2026-12-18T11:25:27.821Z",
+      "lastSeenAt": "2026-12-19T01:16:40.529Z",
       "imageUrl": "https://techcrunch.com/wp-content/uploads/2026/11/iphone-duo-GettyImages-2301595744.jpg?w=1024",
       "imageCheckedAt": "2026-12-14T05:03:14.512Z"
     },
@@ -925,7 +1042,7 @@
       ],
       "baseScore": 84,
       "firstSeenAt": "2026-12-08T16:41:26.638Z",
-      "lastSeenAt": "2026-12-18T11:25:27.821Z",
+      "lastSeenAt": "2026-12-19T01:16:40.529Z",
       "imageUrl": "https://dronedj.com/wp-content/uploads/sites/2/2026/12/insta360-Snap-Remote-selfie-screen.jpg?quality=82&strip=all&resize=1200,628",
       "imageCheckedAt": "2026-12-08T16:41:26.638Z"
     },
@@ -1042,7 +1159,7 @@
       ],
       "baseScore": 82,
       "firstSeenAt": "2026-12-10T06:53:58.693Z",
-      "lastSeenAt": "2026-12-18T11:25:27.821Z",
+      "lastSeenAt": "2026-12-19T01:16:40.529Z",
       "imageUrl": "https://dronedj.com/wp-content/uploads/sites/2/2026/12/XTND-xos-command-ai-remote.jpg?quality=82&strip=all&resize=1200,628",
       "imageCheckedAt": "2026-12-10T06:53:58.693Z"
     },
@@ -1255,7 +1372,7 @@
       ],
       "baseScore": 81,
       "firstSeenAt": "2026-12-01T10:53:32.795Z",
-      "lastSeenAt": "2026-12-18T11:25:27.821Z",
+      "lastSeenAt": "2026-12-19T01:16:40.529Z",
       "imageUrl": "https://dronedj.com/wp-content/uploads/sites/2/2026/12/new-ruko-drone-f11-pro-plus-2-rc4-touchscreen-controller.jpg?quality=82&strip=all&resize=1200,628",
       "imageCheckedAt": "2026-12-01T10:53:32.795Z"
     },
@@ -1929,7 +2046,7 @@
       ],
       "baseScore": 88,
       "firstSeenAt": "2026-11-15T01:53:53.293Z",
-      "lastSeenAt": "2026-12-18T11:25:27.821Z",
+      "lastSeenAt": "2026-12-19T01:16:40.529Z",
       "imageUrl": "https://liliputing.com/wp-content/uploads/2026/11/librem-5v2-e1794696405875.jpg",
       "imageCheckedAt": "2026-11-15T01:53:53.293Z"
     },
@@ -2719,7 +2836,7 @@
       ],
       "baseScore": 88,
       "firstSeenAt": "2026-11-04T21:20:28.318Z",
-      "lastSeenAt": "2026-12-18T11:25:27.821Z",
+      "lastSeenAt": "2026-12-19T01:16:40.529Z",
       "imageUrl": "https://liliputing.com/wp-content/uploads/2026/11/featured-another-mini-laptop-for-distraction-free.webp",
       "imageCheckedAt": "2026-11-04T21:20:28.318Z"
     },
@@ -2840,7 +2957,7 @@
       ],
       "baseScore": 73,
       "firstSeenAt": "2026-11-03T02:54:59.857Z",
-      "lastSeenAt": "2026-12-18T11:25:27.821Z",
+      "lastSeenAt": "2026-12-19T01:16:40.529Z",
       "imageUrl": "https://liliputing.com/wp-content/uploads/2026/11/featured-zotacs-new-fanless-wildcat-lake-mini-pc-a.webp",
       "imageCheckedAt": "2026-11-03T02:54:59.857Z"
     },
@@ -3336,7 +3453,7 @@
       ],
       "baseScore": 89,
       "firstSeenAt": "2026-10-28T21:02:49.460Z",
-      "lastSeenAt": "2026-12-18T11:25:27.821Z",
+      "lastSeenAt": "2026-12-19T01:16:40.529Z",
       "imageUrl": "https://liliputing.com/wp-content/uploads/2026/10/featured-gpd-win-mini-ultra-mini-laptop-with-intel.webp",
       "imageCheckedAt": "2026-10-28T21:02:49.460Z"
     },
@@ -6206,7 +6323,7 @@
       ],
       "baseScore": 77,
       "firstSeenAt": "2026-10-19T09:56:42.316Z",
-      "lastSeenAt": "2026-12-18T05:17:38.543Z",
+      "lastSeenAt": "2026-12-19T01:16:40.529Z",
       "imageUrl": "",
       "imageCheckedAt": "2026-10-19T09:56:42.316Z"
     },
