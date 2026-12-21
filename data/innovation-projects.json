@@ -1,18 +1,18 @@
 {
-  "generatedAt": "2026-12-21T05:35:23.534Z",
-  "sourceGeneratedAt": "2026-12-21T05:35:17.306Z",
+  "generatedAt": "2026-12-21T15:11:19.024Z",
+  "sourceGeneratedAt": "2026-12-21T15:11:12.526Z",
   "criteriaVersion": 2,
   "stats": {
     "scannedThisRun": 198,
-    "acceptedThisRun": 16,
-    "newThisRun": 0,
-    "projectCount": 162,
+    "acceptedThisRun": 15,
+    "newThisRun": 1,
+    "projectCount": 163,
     "categoryCount": 7,
     "sourceCount": 23,
-    "withImageCount": 145
+    "withImageCount": 146
   },
   "categoryCounts": {
-    "专业影像新技术": 58,
+    "专业影像新技术": 59,
     "空间影像与显示": 32,
     "创新光学与传感": 31,
     "智能相机与机器人": 15,
@@ -21,6 +21,44 @@
     "便携与移动创作": 5
   },
   "projects": [
+    {
+      "id": "1421433a202347f31c3b38b8b2584a145ec5fb7a",
+      "title": "【薄さ約1.5cm】レンズを挟んで守る、かさばらない クリップ式の メガネケース",
+      "titleZh": "【薄さ約1.5cm】レンズを挟んで守る、かさばらない クリップ式の メガネケース",
+      "summary": "リターン品の配送が完了するまで、extract creative select shop はCLIPCASE S.R.L.の日本における独占販売権を有する正規代理店です。 ＜プロジェクトに関する情報＞ ・プロジェクトの属性：輸入商品 ・代理店によるサポート：日本語カスタマー対応 ・プロジェクト実行者 ：日本 ・製品者 ：ルーマニア・ブカレスト ・製造者 ：ルーマニア",
+      "summaryZh": "リターン品の配送が完了するまで、extract creative select shop はCLIPCASE S.R.L.の日本における独占販売権を有する正規代理店です。 ＜プロジェクトに関する情報＞ ・プロジェクトの属性：輸入商品 ・代理店によるサポート：日本語カスタマー対応 ・プロジェクト実行者 ：日本 ・製品者 ：ルーマニア・ブカレスト ・製造者 ：ルーマニア",
+      "url": "https://www.makuake.com/project/clipcase/",
+      "normalizedUrl": "https://makuake.com/project/clipcase",
+      "publishedAt": "2027-01-11T23:00:00.000Z",
+      "source": {
+        "id": "makuake",
+        "name": "Makuake",
+        "category": "众筹/日本",
+        "priority": "P1",
+        "language": "ja",
+        "region": "JP"
+      },
+      "projectCategory": "专业影像新技术",
+      "projectStage": "持续观察",
+      "projectFormat": "硬件产品",
+      "innovationScore": 73,
+      "innovationReasons": [
+        "众筹验证"
+      ],
+      "references": [
+        {
+          "title": "【薄さ約1.5cm】レンズを挟んで守る、かさばらない クリップ式の メガネケース",
+          "url": "https://www.makuake.com/project/clipcase/",
+          "source": "Makuake",
+          "publishedAt": "2027-01-11T23:00:00.000Z"
+        }
+      ],
+      "baseScore": 73,
+      "firstSeenAt": "2026-12-21T15:11:19.024Z",
+      "lastSeenAt": "2026-12-21T15:11:19.024Z",
+      "imageUrl": "https://static.makuake.com/upload/project/55125/main_55125.png?version=1797847047&amp;width=690&amp;height=388",
+      "imageCheckedAt": "2026-12-21T15:11:19.024Z"
+    },
     {
       "id": "9e37cf426f0cdb3462fb4e414d49ec884d00b576",
       "title": "光るQRコード！写真やメッセージ書き換えOK アウトドア・迷子札・防災に！",
@@ -208,7 +246,7 @@
       ],
       "baseScore": 74,
       "firstSeenAt": "2026-12-19T12:21:38.464Z",
-      "lastSeenAt": "2026-12-21T05:35:23.534Z",
+      "lastSeenAt": "2026-12-21T15:11:19.024Z",
       "imageUrl": "https://media.newsshooter.com/wp-content/uploads/2026/12/image_6c3eacd.jpg",
       "imageCheckedAt": "2026-12-19T12:21:38.464Z"
     },
@@ -248,7 +286,7 @@
       ],
       "baseScore": 84,
       "firstSeenAt": "2026-12-18T21:57:21.160Z",
-      "lastSeenAt": "2026-12-21T05:35:23.534Z",
+      "lastSeenAt": "2026-12-21T15:11:19.024Z",
       "imageUrl": "https://www.provideocoalition.com/wp-content/uploads/halide002.jpg",
       "imageCheckedAt": "2026-12-18T21:57:21.160Z"
     },
@@ -286,7 +324,7 @@
       ],
       "baseScore": 72,
       "firstSeenAt": "2026-12-18T17:42:59.812Z",
-      "lastSeenAt": "2026-12-21T05:35:23.534Z",
+      "lastSeenAt": "2026-12-21T15:11:19.024Z",
       "imageUrl": "https://dronedj.com/wp-content/uploads/sites/2/2026/12/new-ruko-drone-f11pro-plus-2-rc4-touchscreen-controller.jpg?quality=82&strip=all&resize=1200,628",
       "imageCheckedAt": "2026-12-18T17:42:59.812Z"
     },
@@ -523,7 +561,7 @@
       ],
       "baseScore": 77,
       "firstSeenAt": "2026-12-17T14:25:10.488Z",
-      "lastSeenAt": "2026-12-21T05:35:23.534Z",
+      "lastSeenAt": "2026-12-21T15:11:19.024Z",
       "imageUrl": "https://www.cined.com/content/uploads/2026/12/meta-muse-video-2-featured-edit-timeline.jpg",
       "imageCheckedAt": "2026-12-17T14:25:10.488Z"
     },
@@ -722,7 +760,7 @@
       ],
       "baseScore": 89,
       "firstSeenAt": "2026-12-15T16:47:43.556Z",
-      "lastSeenAt": "2026-12-21T05:35:23.534Z",
+      "lastSeenAt": "2026-12-21T15:11:19.024Z",
       "imageUrl": "https://ymcinema.com/wp-content/uploads/2026/12/Panasonic-Lumix-S9-Hack-Unlocks-Internal-ProRes-6K-CinemaScope-and-100p-Open-Gate.001.webp",
       "imageCheckedAt": "2026-12-15T16:47:43.556Z"
     },
@@ -840,7 +878,7 @@
       ],
       "baseScore": 86,
       "firstSeenAt": "2026-12-14T05:03:14.512Z",
-      "lastSeenAt": "2026-12-21T05:35:23.534Z",
+      "lastSeenAt": "2026-12-21T15:11:19.024Z",
       "imageUrl": "https://techcrunch.com/wp-content/uploads/2026/11/iphone-duo-GettyImages-2301595744.jpg?w=1024",
       "imageCheckedAt": "2026-12-14T05:03:14.512Z"
     },
@@ -1158,7 +1196,7 @@
       ],
       "baseScore": 84,
       "firstSeenAt": "2026-12-08T16:41:26.638Z",
-      "lastSeenAt": "2026-12-21T05:35:23.534Z",
+      "lastSeenAt": "2026-12-21T15:11:19.024Z",
       "imageUrl": "https://dronedj.com/wp-content/uploads/sites/2/2026/12/insta360-Snap-Remote-selfie-screen.jpg?quality=82&strip=all&resize=1200,628",
       "imageCheckedAt": "2026-12-08T16:41:26.638Z"
     },
@@ -1275,7 +1313,7 @@
       ],
       "baseScore": 82,
       "firstSeenAt": "2026-12-10T06:53:58.693Z",
-      "lastSeenAt": "2026-12-21T05:35:23.534Z",
+      "lastSeenAt": "2026-12-21T15:11:19.024Z",
       "imageUrl": "https://dronedj.com/wp-content/uploads/sites/2/2026/12/XTND-xos-command-ai-remote.jpg?quality=82&strip=all&resize=1200,628",
       "imageCheckedAt": "2026-12-10T06:53:58.693Z"
     },
@@ -1488,7 +1526,7 @@
       ],
       "baseScore": 81,
       "firstSeenAt": "2026-12-01T10:53:32.795Z",
-      "lastSeenAt": "2026-12-21T05:35:23.534Z",
+      "lastSeenAt": "2026-12-21T15:11:19.024Z",
       "imageUrl": "https://dronedj.com/wp-content/uploads/sites/2/2026/12/new-ruko-drone-f11-pro-plus-2-rc4-touchscreen-controller.jpg?quality=82&strip=all&resize=1200,628",
       "imageCheckedAt": "2026-12-01T10:53:32.795Z"
     },
@@ -2162,7 +2200,7 @@
       ],
       "baseScore": 88,
       "firstSeenAt": "2026-11-15T01:53:53.293Z",
-      "lastSeenAt": "2026-12-21T05:35:23.534Z",
+      "lastSeenAt": "2026-12-21T15:11:19.024Z",
       "imageUrl": "https://liliputing.com/wp-content/uploads/2026/11/librem-5v2-e1794696405875.jpg",
       "imageCheckedAt": "2026-11-15T01:53:53.293Z"
     },
@@ -2952,7 +2990,7 @@
       ],
       "baseScore": 88,
       "firstSeenAt": "2026-11-04T21:20:28.318Z",
-      "lastSeenAt": "2026-12-21T05:35:23.534Z",
+      "lastSeenAt": "2026-12-21T15:11:19.024Z",
       "imageUrl": "https://liliputing.com/wp-content/uploads/2026/11/featured-another-mini-laptop-for-distraction-free.webp",
       "imageCheckedAt": "2026-11-04T21:20:28.318Z"
     },
@@ -3073,7 +3111,7 @@
       ],
       "baseScore": 73,
       "firstSeenAt": "2026-11-03T02:54:59.857Z",
-      "lastSeenAt": "2026-12-21T05:35:23.534Z",
+      "lastSeenAt": "2026-12-21T15:11:19.024Z",
       "imageUrl": "https://liliputing.com/wp-content/uploads/2026/11/featured-zotacs-new-fanless-wildcat-lake-mini-pc-a.webp",
       "imageCheckedAt": "2026-11-03T02:54:59.857Z"
     },
@@ -3569,7 +3607,7 @@
       ],
       "baseScore": 89,
       "firstSeenAt": "2026-10-28T21:02:49.460Z",
-      "lastSeenAt": "2026-12-21T05:35:23.534Z",
+      "lastSeenAt": "2026-12-21T15:11:19.024Z",
       "imageUrl": "https://liliputing.com/wp-content/uploads/2026/10/featured-gpd-win-mini-ultra-mini-laptop-with-intel.webp",
       "imageCheckedAt": "2026-10-28T21:02:49.460Z"
     },
@@ -6439,7 +6477,7 @@
       ],
       "baseScore": 77,
       "firstSeenAt": "2026-10-19T09:56:42.316Z",
-      "lastSeenAt": "2026-12-21T05:35:23.534Z",
+      "lastSeenAt": "2026-12-21T15:11:19.024Z",
       "imageUrl": "",
       "imageCheckedAt": "2026-10-19T09:56:42.316Z"
     },
