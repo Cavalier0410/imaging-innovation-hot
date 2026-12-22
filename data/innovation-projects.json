@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-21T15:11:19.024Z",
-  "sourceGeneratedAt": "2026-12-21T15:11:12.526Z",
+  "generatedAt": "2026-12-21T22:38:09.105Z",
+  "sourceGeneratedAt": "2026-12-21T22:38:02.604Z",
   "criteriaVersion": 2,
   "stats": {
-    "scannedThisRun": 198,
+    "scannedThisRun": 194,
     "acceptedThisRun": 15,
-    "newThisRun": 1,
+    "newThisRun": 0,
     "projectCount": 163,
     "categoryCount": 7,
     "sourceCount": 23,
@@ -55,7 +55,7 @@
       ],
       "baseScore": 73,
       "firstSeenAt": "2026-12-21T15:11:19.024Z",
-      "lastSeenAt": "2026-12-21T15:11:19.024Z",
+      "lastSeenAt": "2026-12-21T22:38:09.105Z",
       "imageUrl": "https://static.makuake.com/upload/project/55125/main_55125.png?version=1797847047&amp;width=690&amp;height=388",
       "imageCheckedAt": "2026-12-21T15:11:19.024Z"
     },
@@ -175,6 +175,44 @@
       "imageCheckedAt": "2026-12-19T21:15:20.156Z"
     },
     {
+      "id": "d4d3d3d35381bff2a2716a603420e2bee711e647",
+      "title": "Ruko is bringing 8K drone, new pocket gimbal camera to CES 2027",
+      "titleZh": "Ruko 携 8K 无人机和新型袖珍万向相机亮相 CES 2027",
+      "summary": "Consumer drone maker Ruko is heading to CES 2027 with two products that put the spotlight on its growing imaging ambitions: the F11PRO 2 Plus (RC4) drone and an all-new pocket gimbal camera making its global debut. more…",
+      "summaryZh": "消费级无人机制造商 Ruko 即将携两款产品亮相 CES 2027，这两款产品凸显了其不断增长的成像雄心：F11PRO 2 Plus (RC4) 无人机和全球首次亮相的全新袖珍万向架相机。更多的…",
+      "url": "https://dronedj.com/2026/12/18/ruko-drone-gimbal-camera-new/",
+      "normalizedUrl": "https://dronedj.com/2026/12/18/ruko-drone-gimbal-camera-new",
+      "publishedAt": "2026-12-19T07:02:28.000Z",
+      "source": {
+        "id": "dronedj",
+        "name": "DroneDJ",
+        "category": "无人机/运动影像",
+        "priority": "P1",
+        "language": "en",
+        "region": "US"
+      },
+      "projectCategory": "运动影像与航拍",
+      "projectStage": "已公布",
+      "projectFormat": "硬件产品",
+      "innovationScore": 72,
+      "innovationReasons": [
+        "便携形态"
+      ],
+      "references": [
+        {
+          "title": "Ruko is bringing 8K drone, new pocket gimbal camera to CES 2027",
+          "url": "https://dronedj.com/2026/12/18/ruko-drone-gimbal-camera-new/",
+          "source": "DroneDJ",
+          "publishedAt": "2026-12-18T12:02:28.000Z"
+        }
+      ],
+      "baseScore": 72,
+      "firstSeenAt": "2026-12-18T17:42:59.812Z",
+      "lastSeenAt": "2026-12-21T22:38:09.105Z",
+      "imageUrl": "https://dronedj.com/wp-content/uploads/sites/2/2026/12/new-ruko-drone-f11pro-plus-2-rc4-touchscreen-controller.jpg?quality=82&strip=all&resize=1200,628",
+      "imageCheckedAt": "2026-12-18T17:42:59.812Z"
+    },
+    {
       "id": "862f55c8313741737b5bf717ecd5026199a418dd",
       "title": "【カチン！と閉じて撮影】日常を映画のワンシーンに変える超小型カチンコ型ミニカメラ",
       "titleZh": "[点击！ [近距离拍摄]超小型场记板式迷你相机，将日常生活变成电影场景",
@@ -246,7 +284,7 @@
       ],
       "baseScore": 74,
       "firstSeenAt": "2026-12-19T12:21:38.464Z",
-      "lastSeenAt": "2026-12-21T15:11:19.024Z",
+      "lastSeenAt": "2026-12-21T22:38:09.105Z",
       "imageUrl": "https://media.newsshooter.com/wp-content/uploads/2026/12/image_6c3eacd.jpg",
       "imageCheckedAt": "2026-12-19T12:21:38.464Z"
     },
@@ -286,47 +324,9 @@
       ],
       "baseScore": 84,
       "firstSeenAt": "2026-12-18T21:57:21.160Z",
-      "lastSeenAt": "2026-12-21T15:11:19.024Z",
+      "lastSeenAt": "2026-12-21T22:38:09.105Z",
       "imageUrl": "https://www.provideocoalition.com/wp-content/uploads/halide002.jpg",
       "imageCheckedAt": "2026-12-18T21:57:21.160Z"
-    },
-    {
-      "id": "d4d3d3d35381bff2a2716a603420e2bee711e647",
-      "title": "Ruko is bringing 8K drone, new pocket gimbal camera to CES 2027",
-      "titleZh": "Ruko 携 8K 无人机和新型袖珍万向相机亮相 CES 2027",
-      "summary": "Consumer drone maker Ruko is heading to CES 2027 with two products that put the spotlight on its growing imaging ambitions: the F11PRO 2 Plus (RC4) drone and an all-new pocket gimbal camera making its global debut. more…",
-      "summaryZh": "消费级无人机制造商 Ruko 即将携两款产品亮相 CES 2027，这两款产品凸显了其不断增长的成像雄心：F11PRO 2 Plus (RC4) 无人机和全球首次亮相的全新袖珍万向架相机。更多的…",
-      "url": "https://dronedj.com/2026/12/18/ruko-drone-gimbal-camera-new/",
-      "normalizedUrl": "https://dronedj.com/2026/12/18/ruko-drone-gimbal-camera-new",
-      "publishedAt": "2026-12-18T12:02:28.000Z",
-      "source": {
-        "id": "dronedj",
-        "name": "DroneDJ",
-        "category": "无人机/运动影像",
-        "priority": "P1",
-        "language": "en",
-        "region": "US"
-      },
-      "projectCategory": "运动影像与航拍",
-      "projectStage": "已公布",
-      "projectFormat": "硬件产品",
-      "innovationScore": 72,
-      "innovationReasons": [
-        "便携形态"
-      ],
-      "references": [
-        {
-          "title": "Ruko is bringing 8K drone, new pocket gimbal camera to CES 2027",
-          "url": "https://dronedj.com/2026/12/18/ruko-drone-gimbal-camera-new/",
-          "source": "DroneDJ",
-          "publishedAt": "2026-12-18T12:02:28.000Z"
-        }
-      ],
-      "baseScore": 72,
-      "firstSeenAt": "2026-12-18T17:42:59.812Z",
-      "lastSeenAt": "2026-12-21T15:11:19.024Z",
-      "imageUrl": "https://dronedj.com/wp-content/uploads/sites/2/2026/12/new-ruko-drone-f11pro-plus-2-rc4-touchscreen-controller.jpg?quality=82&strip=all&resize=1200,628",
-      "imageCheckedAt": "2026-12-18T17:42:59.812Z"
     },
     {
       "id": "7f1db66761430bbcdb655fcca0f36de6535cdf7e",
@@ -561,7 +561,7 @@
       ],
       "baseScore": 77,
       "firstSeenAt": "2026-12-17T14:25:10.488Z",
-      "lastSeenAt": "2026-12-21T15:11:19.024Z",
+      "lastSeenAt": "2026-12-21T22:38:09.105Z",
       "imageUrl": "https://www.cined.com/content/uploads/2026/12/meta-muse-video-2-featured-edit-timeline.jpg",
       "imageCheckedAt": "2026-12-17T14:25:10.488Z"
     },
@@ -760,7 +760,7 @@
       ],
       "baseScore": 89,
       "firstSeenAt": "2026-12-15T16:47:43.556Z",
-      "lastSeenAt": "2026-12-21T15:11:19.024Z",
+      "lastSeenAt": "2026-12-21T22:38:09.105Z",
       "imageUrl": "https://ymcinema.com/wp-content/uploads/2026/12/Panasonic-Lumix-S9-Hack-Unlocks-Internal-ProRes-6K-CinemaScope-and-100p-Open-Gate.001.webp",
       "imageCheckedAt": "2026-12-15T16:47:43.556Z"
     },
@@ -878,7 +878,7 @@
       ],
       "baseScore": 86,
       "firstSeenAt": "2026-12-14T05:03:14.512Z",
-      "lastSeenAt": "2026-12-21T15:11:19.024Z",
+      "lastSeenAt": "2026-12-21T22:38:09.105Z",
       "imageUrl": "https://techcrunch.com/wp-content/uploads/2026/11/iphone-duo-GettyImages-2301595744.jpg?w=1024",
       "imageCheckedAt": "2026-12-14T05:03:14.512Z"
     },
@@ -1196,7 +1196,7 @@
       ],
       "baseScore": 84,
       "firstSeenAt": "2026-12-08T16:41:26.638Z",
-      "lastSeenAt": "2026-12-21T15:11:19.024Z",
+      "lastSeenAt": "2026-12-21T22:38:09.105Z",
       "imageUrl": "https://dronedj.com/wp-content/uploads/sites/2/2026/12/insta360-Snap-Remote-selfie-screen.jpg?quality=82&strip=all&resize=1200,628",
       "imageCheckedAt": "2026-12-08T16:41:26.638Z"
     },
@@ -1313,7 +1313,7 @@
       ],
       "baseScore": 82,
       "firstSeenAt": "2026-12-10T06:53:58.693Z",
-      "lastSeenAt": "2026-12-21T15:11:19.024Z",
+      "lastSeenAt": "2026-12-21T22:38:09.105Z",
       "imageUrl": "https://dronedj.com/wp-content/uploads/sites/2/2026/12/XTND-xos-command-ai-remote.jpg?quality=82&strip=all&resize=1200,628",
       "imageCheckedAt": "2026-12-10T06:53:58.693Z"
     },
@@ -1526,7 +1526,7 @@
       ],
       "baseScore": 81,
       "firstSeenAt": "2026-12-01T10:53:32.795Z",
-      "lastSeenAt": "2026-12-21T15:11:19.024Z",
+      "lastSeenAt": "2026-12-21T22:38:09.105Z",
       "imageUrl": "https://dronedj.com/wp-content/uploads/sites/2/2026/12/new-ruko-drone-f11-pro-plus-2-rc4-touchscreen-controller.jpg?quality=82&strip=all&resize=1200,628",
       "imageCheckedAt": "2026-12-01T10:53:32.795Z"
     },
@@ -2200,7 +2200,7 @@
       ],
       "baseScore": 88,
       "firstSeenAt": "2026-11-15T01:53:53.293Z",
-      "lastSeenAt": "2026-12-21T15:11:19.024Z",
+      "lastSeenAt": "2026-12-21T22:38:09.105Z",
       "imageUrl": "https://liliputing.com/wp-content/uploads/2026/11/librem-5v2-e1794696405875.jpg",
       "imageCheckedAt": "2026-11-15T01:53:53.293Z"
     },
@@ -2990,7 +2990,7 @@
       ],
       "baseScore": 88,
       "firstSeenAt": "2026-11-04T21:20:28.318Z",
-      "lastSeenAt": "2026-12-21T15:11:19.024Z",
+      "lastSeenAt": "2026-12-21T22:38:09.105Z",
       "imageUrl": "https://liliputing.com/wp-content/uploads/2026/11/featured-another-mini-laptop-for-distraction-free.webp",
       "imageCheckedAt": "2026-11-04T21:20:28.318Z"
     },
@@ -3111,7 +3111,7 @@
       ],
       "baseScore": 73,
       "firstSeenAt": "2026-11-03T02:54:59.857Z",
-      "lastSeenAt": "2026-12-21T15:11:19.024Z",
+      "lastSeenAt": "2026-12-21T22:38:09.105Z",
       "imageUrl": "https://liliputing.com/wp-content/uploads/2026/11/featured-zotacs-new-fanless-wildcat-lake-mini-pc-a.webp",
       "imageCheckedAt": "2026-11-03T02:54:59.857Z"
     },
@@ -3607,7 +3607,7 @@
       ],
       "baseScore": 89,
       "firstSeenAt": "2026-10-28T21:02:49.460Z",
-      "lastSeenAt": "2026-12-21T15:11:19.024Z",
+      "lastSeenAt": "2026-12-21T22:38:09.105Z",
       "imageUrl": "https://liliputing.com/wp-content/uploads/2026/10/featured-gpd-win-mini-ultra-mini-laptop-with-intel.webp",
       "imageCheckedAt": "2026-10-28T21:02:49.460Z"
     },
@@ -6477,7 +6477,7 @@
       ],
       "baseScore": 77,
       "firstSeenAt": "2026-10-19T09:56:42.316Z",
-      "lastSeenAt": "2026-12-21T15:11:19.024Z",
+      "lastSeenAt": "2026-12-21T22:38:09.105Z",
       "imageUrl": "",
       "imageCheckedAt": "2026-10-19T09:56:42.316Z"
     },
