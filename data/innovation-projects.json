@@ -1,32 +1,32 @@
 {
-  "generatedAt": "2026-12-22T03:55:27.389Z",
-  "sourceGeneratedAt": "2026-12-22T03:55:21.069Z",
+  "generatedAt": "2026-12-22T11:33:05.152Z",
+  "sourceGeneratedAt": "2026-12-22T11:32:45.845Z",
   "criteriaVersion": 2,
   "stats": {
-    "scannedThisRun": 187,
-    "acceptedThisRun": 13,
-    "newThisRun": 0,
-    "projectCount": 163,
+    "scannedThisRun": 193,
+    "acceptedThisRun": 17,
+    "newThisRun": 3,
+    "projectCount": 166,
     "categoryCount": 7,
     "sourceCount": 23,
-    "withImageCount": 146
+    "withImageCount": 149
   },
   "categoryCounts": {
     "专业影像新技术": 59,
+    "创新光学与传感": 33,
     "空间影像与显示": 32,
-    "创新光学与传感": 31,
     "智能相机与机器人": 15,
     "AI 与计算影像": 11,
     "运动影像与航拍": 10,
-    "便携与移动创作": 5
+    "便携与移动创作": 6
   },
   "projects": [
     {
       "id": "1421433a202347f31c3b38b8b2584a145ec5fb7a",
       "title": "【薄さ約1.5cm】レンズを挟んで守る、かさばらない クリップ式の メガネケース",
-      "titleZh": "【薄さ約1.5cm】レンズを挟んで守る、かさばらない クリップ式の メガネケース",
+      "titleZh": "[厚度：约。 1.5cm] 一款轻便的夹式眼镜盒，可保护您的镜片。",
       "summary": "リターン品の配送が完了するまで、extract creative select shop はCLIPCASE S.R.L.の日本における独占販売権を有する正規代理店です。 ＜プロジェクトに関する情報＞ ・プロジェクトの属性：輸入商品 ・代理店によるサポート：日本語カスタマー対応 ・プロジェクト実行者 ：日本 ・製品者 ：ルーマニア・ブカレスト ・製造者 ：ルーマニア",
-      "summaryZh": "リターン品の配送が完了するまで、extract creative select shop はCLIPCASE S.R.L.の日本における独占販売権を有する正規代理店です。 ＜プロジェクトに関する情報＞ ・プロジェクトの属性：輸入商品 ・代理店によるサポート：日本語カスタマー対応 ・プロジェクト実行者 ：日本 ・製品者 ：ルーマニア・ブカレスト ・製造者 ：ルーマニア",
+      "summaryZh": "在退货产品交付之前，extract Creative select shop 是 CLIPCASE S.R.L. 的授权经销商，拥有独家销售权。在日本。 <项目信息> ・项目属性：进口产品 ・代理商支持：日本客户支持 ・项目执行方：日本 ・产品制造商：罗马尼亚布加勒斯特 ・制造商：罗马尼亚",
       "url": "https://www.makuake.com/project/clipcase/",
       "normalizedUrl": "https://makuake.com/project/clipcase",
       "publishedAt": "2027-01-11T23:00:00.000Z",
@@ -55,9 +55,126 @@
       ],
       "baseScore": 73,
       "firstSeenAt": "2026-12-21T15:11:19.024Z",
-      "lastSeenAt": "2026-12-21T22:38:09.105Z",
+      "lastSeenAt": "2026-12-22T11:33:05.152Z",
       "imageUrl": "https://static.makuake.com/upload/project/55125/main_55125.png?version=1797847047&amp;width=690&amp;height=388",
       "imageCheckedAt": "2026-12-21T15:11:19.024Z"
+    },
+    {
+      "id": "29c9730525c73126a9dbc30b651d85ddc851fe16",
+      "title": "Osmo Film Set MCP",
+      "titleZh": "Osmo 胶片套装 MCP",
+      "summary": "Will Hoppin has built Osmo Film Set MCP (Model Context Protocol); it’s open-source software that lets AI agents run a film set. It currently works with ARRI, RED, and Sony. Above, you can see Claude controlling an ARRI AMIRA. Osmo Film Set MCP creates a common shape for each kind of device (camera, light, later ... Read more The post Osmo Film Set MCP appeared first on Newsshooter .",
+      "summaryZh": "Will Hoppin 构建了 Osmo Film Set MCP（模型上下文协议）；它是一款开源软件，可以让人工智能代理运行电影布景。目前它与 ARRI、RED 和 Sony 合作。在上图中，您可以看到 Claude 正在控制一台 ARRI AMIRA。 Osmo Film Set MCP 为每种设备（相机、灯光、后来的……）创建了一个通用的形状。 阅读更多 Osmo Film Set MCP 帖子首先出现在 Newsshooter 上。",
+      "url": "https://www.newsshooter.com/2026/12/21/osmo-film-set-mcp/",
+      "normalizedUrl": "https://newsshooter.com/2026/12/21/osmo-film-set-mcp",
+      "publishedAt": "2026-12-21T23:55:11.000Z",
+      "source": {
+        "id": "newsshooter",
+        "name": "Newsshooter",
+        "category": "电影机/视频器材",
+        "priority": "P1",
+        "language": "en",
+        "region": "Global"
+      },
+      "projectCategory": "创新光学与传感",
+      "projectStage": "原型/开源",
+      "projectFormat": "开源项目",
+      "innovationScore": 85,
+      "innovationReasons": [
+        "AI 影像",
+        "开源可自制",
+        "新产品形态"
+      ],
+      "references": [
+        {
+          "title": "Osmo Film Set MCP",
+          "url": "https://www.newsshooter.com/2026/12/21/osmo-film-set-mcp/",
+          "source": "Newsshooter",
+          "publishedAt": "2026-12-21T23:55:11.000Z"
+        }
+      ],
+      "baseScore": 85,
+      "firstSeenAt": "2026-12-22T11:33:05.152Z",
+      "lastSeenAt": "2026-12-22T11:33:05.152Z",
+      "imageUrl": "https://media.newsshooter.com/wp-content/uploads/2026/12/Osmo-Film-Set.jpg",
+      "imageCheckedAt": "2026-12-22T11:33:05.152Z"
+    },
+    {
+      "id": "06253b29adeea9e72dfa940db70ee815af6f3e27",
+      "title": "NANLITE mr-1 Introduced – Rear-Camera Selfie Light With Wide-Angle Mirror",
+      "titleZh": "NANLITE mr-1 推出 – 后置广角镜自拍灯",
+      "summary": "NANLITE has just introduced the mr-1, a tiny magnetic LED light for smartphones with a clever twist: a built-in wide-angle mirror that lets you frame yourself while shooting with the phone’s rear camera. It offers three color temperatures, CRI 96 and TLCI 98, draws its power from the phone via USB-C and supports pass-through charging from a power bank. And it costs less than $20. Let’s take a closer look! I think every one of us knows this situation. You want to record a quick piece to camera, a vlog, or a group photo with your phone, and the best camera is on the back, exactly where you cannot see […]",
+      "summaryZh": "NANLITE 刚刚推出了 mr-1，这是一款适用于智能手机的微型磁性 LED 灯，其巧妙之处在于：内置广角镜，可让您在使用手机后置摄像头拍摄时为自己取景。它提供三种色温：CRI 96 和 TLCI 98，通过 USB-C 从手机获取电力，并支持移动电源直通充电。而且成本不到 20 美元。让我们仔细看看！我想我们每个人都知道这种情况。您想要将一段简短的片段录制到相机、视频博客或集体视频中",
+      "url": "https://www.cined.com/nanlite-mr-1-introduced-rear-camera-selfie-light-with-wide-angle-mirror/",
+      "normalizedUrl": "https://cined.com/nanlite-mr-1-introduced-rear-camera-selfie-light-with-wide-angle-mirror",
+      "publishedAt": "2026-12-21T12:34:47.000Z",
+      "source": {
+        "id": "cined",
+        "name": "CineD",
+        "category": "电影机/视频器材",
+        "priority": "P1",
+        "language": "en",
+        "region": "Global"
+      },
+      "projectCategory": "便携与移动创作",
+      "projectStage": "已公布",
+      "projectFormat": "硬件产品",
+      "innovationScore": 74,
+      "innovationReasons": [
+        "新产品形态"
+      ],
+      "references": [
+        {
+          "title": "NANLITE mr-1 Introduced – Rear-Camera Selfie Light With Wide-Angle Mirror",
+          "url": "https://www.cined.com/nanlite-mr-1-introduced-rear-camera-selfie-light-with-wide-angle-mirror/",
+          "source": "CineD",
+          "publishedAt": "2026-12-21T12:34:47.000Z"
+        }
+      ],
+      "baseScore": 74,
+      "firstSeenAt": "2026-12-22T11:33:05.152Z",
+      "lastSeenAt": "2026-12-22T11:33:05.152Z",
+      "imageUrl": "https://www.cined.com/content/uploads/2026/12/nanlite-mr-1-rear-camera-selfie-light-featured.jpg",
+      "imageCheckedAt": "2026-12-22T11:33:05.152Z"
+    },
+    {
+      "id": "f6c66782ad3a87ab82a09e1dd5f6606a0a4dcc78",
+      "title": "The Gimbal Shoots Better, the 53-Gram Camera Goes Anywhere Instead",
+      "titleZh": "万向节拍摄效果更好，53 克相机可随身携带",
+      "summary": "A 1-inch gimbal camera at $485 against a 53-gram waterproof wearable at $449.99, split by sensor size, mounting freedom and one US buying quirk.",
+      "summaryZh": "1 英寸万向摄像头售价 485 美元，而 53 克防水可穿戴设备售价 449.99 美元，按传感器尺寸、安装自由度和美国购买习惯进行划分。",
+      "url": "https://the-gadgeteer.com/2026/12/21/dji-osmo-pocket-4-vs-insta360-go-ultra/",
+      "normalizedUrl": "https://the-gadgeteer.com/2026/12/21/dji-osmo-pocket-4-vs-insta360-go-ultra",
+      "publishedAt": "2026-12-21T06:01:00.000Z",
+      "source": {
+        "id": "the-gadgeteer",
+        "name": "The Gadgeteer",
+        "category": "新兴产品/硬件",
+        "priority": "P1",
+        "language": "en",
+        "region": "US"
+      },
+      "projectCategory": "创新光学与传感",
+      "projectStage": "持续观察",
+      "projectFormat": "硬件产品",
+      "innovationScore": 76,
+      "innovationReasons": [
+        "便携形态",
+        "新产品形态"
+      ],
+      "references": [
+        {
+          "title": "The Gimbal Shoots Better, the 53-Gram Camera Goes Anywhere Instead",
+          "url": "https://the-gadgeteer.com/2026/12/21/dji-osmo-pocket-4-vs-insta360-go-ultra/",
+          "source": "The Gadgeteer",
+          "publishedAt": "2026-12-21T06:01:00.000Z"
+        }
+      ],
+      "baseScore": 76,
+      "firstSeenAt": "2026-12-22T11:33:05.152Z",
+      "lastSeenAt": "2026-12-22T11:33:05.152Z",
+      "imageUrl": "https://the-gadgeteer.com/wp-content/uploads/2026/12/hero-579337.jpg",
+      "imageCheckedAt": "2026-12-22T11:33:05.152Z"
     },
     {
       "id": "9e37cf426f0cdb3462fb4e414d49ec884d00b576",
@@ -208,7 +325,7 @@
       ],
       "baseScore": 72,
       "firstSeenAt": "2026-12-18T17:42:59.812Z",
-      "lastSeenAt": "2026-12-22T03:55:27.389Z",
+      "lastSeenAt": "2026-12-22T11:33:05.152Z",
       "imageUrl": "https://dronedj.com/wp-content/uploads/sites/2/2026/12/new-ruko-drone-f11pro-plus-2-rc4-touchscreen-controller.jpg?quality=82&strip=all&resize=1200,628",
       "imageCheckedAt": "2026-12-18T17:42:59.812Z"
     },
@@ -324,7 +441,7 @@
       ],
       "baseScore": 84,
       "firstSeenAt": "2026-12-18T21:57:21.160Z",
-      "lastSeenAt": "2026-12-22T03:55:27.389Z",
+      "lastSeenAt": "2026-12-22T11:33:05.152Z",
       "imageUrl": "https://www.provideocoalition.com/wp-content/uploads/halide002.jpg",
       "imageCheckedAt": "2026-12-18T21:57:21.160Z"
     },
@@ -561,7 +678,7 @@
       ],
       "baseScore": 77,
       "firstSeenAt": "2026-12-17T14:25:10.488Z",
-      "lastSeenAt": "2026-12-22T03:55:27.389Z",
+      "lastSeenAt": "2026-12-22T11:33:05.152Z",
       "imageUrl": "https://www.cined.com/content/uploads/2026/12/meta-muse-video-2-featured-edit-timeline.jpg",
       "imageCheckedAt": "2026-12-17T14:25:10.488Z"
     },
@@ -760,7 +877,7 @@
       ],
       "baseScore": 89,
       "firstSeenAt": "2026-12-15T16:47:43.556Z",
-      "lastSeenAt": "2026-12-22T03:55:27.389Z",
+      "lastSeenAt": "2026-12-22T11:33:05.152Z",
       "imageUrl": "https://ymcinema.com/wp-content/uploads/2026/12/Panasonic-Lumix-S9-Hack-Unlocks-Internal-ProRes-6K-CinemaScope-and-100p-Open-Gate.001.webp",
       "imageCheckedAt": "2026-12-15T16:47:43.556Z"
     },
@@ -878,7 +995,7 @@
       ],
       "baseScore": 86,
       "firstSeenAt": "2026-12-14T05:03:14.512Z",
-      "lastSeenAt": "2026-12-22T03:55:27.389Z",
+      "lastSeenAt": "2026-12-22T11:33:05.152Z",
       "imageUrl": "https://techcrunch.com/wp-content/uploads/2026/11/iphone-duo-GettyImages-2301595744.jpg?w=1024",
       "imageCheckedAt": "2026-12-14T05:03:14.512Z"
     },
@@ -1196,7 +1313,7 @@
       ],
       "baseScore": 84,
       "firstSeenAt": "2026-12-08T16:41:26.638Z",
-      "lastSeenAt": "2026-12-22T03:55:27.389Z",
+      "lastSeenAt": "2026-12-22T11:33:05.152Z",
       "imageUrl": "https://dronedj.com/wp-content/uploads/sites/2/2026/12/insta360-Snap-Remote-selfie-screen.jpg?quality=82&strip=all&resize=1200,628",
       "imageCheckedAt": "2026-12-08T16:41:26.638Z"
     },
@@ -1313,7 +1430,7 @@
       ],
       "baseScore": 82,
       "firstSeenAt": "2026-12-10T06:53:58.693Z",
-      "lastSeenAt": "2026-12-22T03:55:27.389Z",
+      "lastSeenAt": "2026-12-22T11:33:05.152Z",
       "imageUrl": "https://dronedj.com/wp-content/uploads/sites/2/2026/12/XTND-xos-command-ai-remote.jpg?quality=82&strip=all&resize=1200,628",
       "imageCheckedAt": "2026-12-10T06:53:58.693Z"
     },
@@ -1526,7 +1643,7 @@
       ],
       "baseScore": 81,
       "firstSeenAt": "2026-12-01T10:53:32.795Z",
-      "lastSeenAt": "2026-12-22T03:55:27.389Z",
+      "lastSeenAt": "2026-12-22T11:33:05.152Z",
       "imageUrl": "https://dronedj.com/wp-content/uploads/sites/2/2026/12/new-ruko-drone-f11-pro-plus-2-rc4-touchscreen-controller.jpg?quality=82&strip=all&resize=1200,628",
       "imageCheckedAt": "2026-12-01T10:53:32.795Z"
     },
@@ -2200,7 +2317,7 @@
       ],
       "baseScore": 88,
       "firstSeenAt": "2026-11-15T01:53:53.293Z",
-      "lastSeenAt": "2026-12-22T03:55:27.389Z",
+      "lastSeenAt": "2026-12-22T11:33:05.152Z",
       "imageUrl": "https://liliputing.com/wp-content/uploads/2026/11/librem-5v2-e1794696405875.jpg",
       "imageCheckedAt": "2026-11-15T01:53:53.293Z"
     },
@@ -2990,7 +3107,7 @@
       ],
       "baseScore": 88,
       "firstSeenAt": "2026-11-04T21:20:28.318Z",
-      "lastSeenAt": "2026-12-22T03:55:27.389Z",
+      "lastSeenAt": "2026-12-22T11:33:05.152Z",
       "imageUrl": "https://liliputing.com/wp-content/uploads/2026/11/featured-another-mini-laptop-for-distraction-free.webp",
       "imageCheckedAt": "2026-11-04T21:20:28.318Z"
     },
@@ -3111,7 +3228,7 @@
       ],
       "baseScore": 73,
       "firstSeenAt": "2026-11-03T02:54:59.857Z",
-      "lastSeenAt": "2026-12-22T03:55:27.389Z",
+      "lastSeenAt": "2026-12-22T11:33:05.152Z",
       "imageUrl": "https://liliputing.com/wp-content/uploads/2026/11/featured-zotacs-new-fanless-wildcat-lake-mini-pc-a.webp",
       "imageCheckedAt": "2026-11-03T02:54:59.857Z"
     },
@@ -3607,7 +3724,7 @@
       ],
       "baseScore": 89,
       "firstSeenAt": "2026-10-28T21:02:49.460Z",
-      "lastSeenAt": "2026-12-22T03:55:27.389Z",
+      "lastSeenAt": "2026-12-22T11:33:05.152Z",
       "imageUrl": "https://liliputing.com/wp-content/uploads/2026/10/featured-gpd-win-mini-ultra-mini-laptop-with-intel.webp",
       "imageCheckedAt": "2026-10-28T21:02:49.460Z"
     },
@@ -6477,7 +6594,7 @@
       ],
       "baseScore": 77,
       "firstSeenAt": "2026-10-19T09:56:42.316Z",
-      "lastSeenAt": "2026-12-22T03:55:27.389Z",
+      "lastSeenAt": "2026-12-22T11:33:05.152Z",
       "imageUrl": "",
       "imageCheckedAt": "2026-10-19T09:56:42.316Z"
     },
