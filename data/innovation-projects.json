@@ -1,18 +1,18 @@
 {
-  "generatedAt": "2026-12-24T00:19:44.337Z",
-  "sourceGeneratedAt": "2026-12-24T00:19:37.675Z",
+  "generatedAt": "2026-12-24T07:26:18.102Z",
+  "sourceGeneratedAt": "2026-12-24T07:25:48.183Z",
   "criteriaVersion": 2,
   "stats": {
-    "scannedThisRun": 186,
-    "acceptedThisRun": 14,
-    "newThisRun": 0,
-    "projectCount": 167,
+    "scannedThisRun": 190,
+    "acceptedThisRun": 15,
+    "newThisRun": 1,
+    "projectCount": 168,
     "categoryCount": 7,
     "sourceCount": 23,
-    "withImageCount": 150
+    "withImageCount": 151
   },
   "categoryCounts": {
-    "专业影像新技术": 59,
+    "专业影像新技术": 60,
     "创新光学与传感": 34,
     "空间影像与显示": 32,
     "智能相机与机器人": 15,
@@ -55,16 +55,55 @@
       ],
       "baseScore": 73,
       "firstSeenAt": "2026-12-21T15:11:19.024Z",
-      "lastSeenAt": "2026-12-24T00:19:44.337Z",
+      "lastSeenAt": "2026-12-24T07:26:18.102Z",
       "imageUrl": "https://static.makuake.com/upload/project/55125/main_55125.png?version=1797847047&amp;width=690&amp;height=388",
       "imageCheckedAt": "2026-12-21T15:11:19.024Z"
     },
     {
+      "id": "613d474d7b042573fc843e96ef2f58e8568c34a1",
+      "title": "The ASMOKE Elite Is an AI Pellet Grill That Sees When Your Food Is Done",
+      "titleZh": "ASMOKE Elite 是一款人工智能颗粒烧烤炉，可以看到您的食物何时完成",
+      "summary": "The ASMOKE Elite puts an AI camera and infrared sensing over the grate, and its BBQ Agent plans the cook before the fire starts. The Essential covers the cooks who want a pellet grill today.",
+      "summaryZh": "ASMOKE Elite 在炉排上安装了人工智能摄像头和红外感应器，其烧烤代理会在生火前计划烹饪。 Essential 涵盖了当今想要颗粒烤架的厨师。",
+      "url": "https://the-gadgeteer.com/2026/12/22/asmoke-elite-ai-pellet-grill-bbq-agent/",
+      "normalizedUrl": "https://the-gadgeteer.com/2026/12/22/asmoke-elite-ai-pellet-grill-bbq-agent",
+      "publishedAt": "2026-12-22T14:27:26.000Z",
+      "source": {
+        "id": "the-gadgeteer",
+        "name": "The Gadgeteer",
+        "category": "新兴产品/硬件",
+        "priority": "P1",
+        "language": "en",
+        "region": "US"
+      },
+      "projectCategory": "专业影像新技术",
+      "projectStage": "持续观察",
+      "projectFormat": "硬件产品",
+      "innovationScore": 77,
+      "innovationReasons": [
+        "AI 影像",
+        "新产品形态"
+      ],
+      "references": [
+        {
+          "title": "The ASMOKE Elite Is an AI Pellet Grill That Sees When Your Food Is Done",
+          "url": "https://the-gadgeteer.com/2026/12/22/asmoke-elite-ai-pellet-grill-bbq-agent/",
+          "source": "The Gadgeteer",
+          "publishedAt": "2026-12-22T14:27:26.000Z"
+        }
+      ],
+      "baseScore": 77,
+      "firstSeenAt": "2026-12-24T07:26:18.102Z",
+      "lastSeenAt": "2026-12-24T07:26:18.102Z",
+      "imageUrl": "https://the-gadgeteer.com/wp-content/uploads/2026/12/asmoke-elite-outdoor-kitchen-hero-1280x720.jpg",
+      "imageCheckedAt": "2026-12-24T07:26:18.102Z"
+    },
+    {
       "id": "1c492d000ef5579e4a6c65c96a8521c5251f44a0",
       "title": "The UNO Q Gets the Cardputer Treatment",
-      "titleZh": "The UNO Q Gets the Cardputer Treatment",
+      "titleZh": "UNO Q 获得卡片电脑待遇",
       "summary": "M5Stack's new Cardputer turns the Arduino UNO Q into a pocket-sized Linux hacking rig with a keyboard, screen, camera, and sensors.",
-      "summaryZh": "M5Stack's new Cardputer turns the Arduino UNO Q into a pocket-sized Linux hacking rig with a keyboard, screen, camera, and sensors.",
+      "summaryZh": "M5Stack 的新型 Cardputer 将 Arduino UNO Q 转变为带有键盘、屏幕、摄像头和传感器的袖珍 Linux 黑客装备。",
       "url": "https://www.hackster.io/news/the-uno-q-gets-the-cardputer-treatment-76928ddc530b",
       "normalizedUrl": "https://hackster.io/news/the-uno-q-gets-the-cardputer-treatment-76928ddc530b",
       "publishedAt": "2026-12-22T13:30:11.000Z",
@@ -93,7 +132,7 @@
       ],
       "baseScore": 77,
       "firstSeenAt": "2026-12-22T23:53:01.867Z",
-      "lastSeenAt": "2026-12-24T00:19:44.337Z",
+      "lastSeenAt": "2026-12-24T07:26:18.102Z",
       "imageUrl": "https://hackster.imgix.net/uploads/attachments/2041846/_XoUkqrizGS.blob?auto=compress%2Cformat&amp;w=600&amp;h=450&amp;fit=min",
       "imageCheckedAt": "2026-12-22T23:53:01.867Z"
     },
@@ -171,7 +210,7 @@
       ],
       "baseScore": 74,
       "firstSeenAt": "2026-12-22T11:33:05.152Z",
-      "lastSeenAt": "2026-12-24T00:19:44.337Z",
+      "lastSeenAt": "2026-12-24T07:26:18.102Z",
       "imageUrl": "https://www.cined.com/content/uploads/2026/12/nanlite-mr-1-rear-camera-selfie-light-featured.jpg",
       "imageCheckedAt": "2026-12-22T11:33:05.152Z"
     },
@@ -363,7 +402,7 @@
       ],
       "baseScore": 72,
       "firstSeenAt": "2026-12-18T17:42:59.812Z",
-      "lastSeenAt": "2026-12-24T00:19:44.337Z",
+      "lastSeenAt": "2026-12-24T07:26:18.102Z",
       "imageUrl": "https://dronedj.com/wp-content/uploads/sites/2/2026/12/new-ruko-drone-f11pro-plus-2-rc4-touchscreen-controller.jpg?quality=82&strip=all&resize=1200,628",
       "imageCheckedAt": "2026-12-18T17:42:59.812Z"
     },
@@ -915,7 +954,7 @@
       ],
       "baseScore": 89,
       "firstSeenAt": "2026-12-15T16:47:43.556Z",
-      "lastSeenAt": "2026-12-24T00:19:44.337Z",
+      "lastSeenAt": "2026-12-24T07:26:18.102Z",
       "imageUrl": "https://ymcinema.com/wp-content/uploads/2026/12/Panasonic-Lumix-S9-Hack-Unlocks-Internal-ProRes-6K-CinemaScope-and-100p-Open-Gate.001.webp",
       "imageCheckedAt": "2026-12-15T16:47:43.556Z"
     },
@@ -1033,7 +1072,7 @@
       ],
       "baseScore": 86,
       "firstSeenAt": "2026-12-14T05:03:14.512Z",
-      "lastSeenAt": "2026-12-24T00:19:44.337Z",
+      "lastSeenAt": "2026-12-24T07:26:18.102Z",
       "imageUrl": "https://techcrunch.com/wp-content/uploads/2026/11/iphone-duo-GettyImages-2301595744.jpg?w=1024",
       "imageCheckedAt": "2026-12-14T05:03:14.512Z"
     },
@@ -1351,7 +1390,7 @@
       ],
       "baseScore": 84,
       "firstSeenAt": "2026-12-08T16:41:26.638Z",
-      "lastSeenAt": "2026-12-24T00:19:44.337Z",
+      "lastSeenAt": "2026-12-24T07:26:18.102Z",
       "imageUrl": "https://dronedj.com/wp-content/uploads/sites/2/2026/12/insta360-Snap-Remote-selfie-screen.jpg?quality=82&strip=all&resize=1200,628",
       "imageCheckedAt": "2026-12-08T16:41:26.638Z"
     },
@@ -1468,7 +1507,7 @@
       ],
       "baseScore": 82,
       "firstSeenAt": "2026-12-10T06:53:58.693Z",
-      "lastSeenAt": "2026-12-24T00:19:44.337Z",
+      "lastSeenAt": "2026-12-24T07:26:18.102Z",
       "imageUrl": "https://dronedj.com/wp-content/uploads/sites/2/2026/12/XTND-xos-command-ai-remote.jpg?quality=82&strip=all&resize=1200,628",
       "imageCheckedAt": "2026-12-10T06:53:58.693Z"
     },
@@ -1681,7 +1720,7 @@
       ],
       "baseScore": 81,
       "firstSeenAt": "2026-12-01T10:53:32.795Z",
-      "lastSeenAt": "2026-12-24T00:19:44.337Z",
+      "lastSeenAt": "2026-12-24T07:26:18.102Z",
       "imageUrl": "https://dronedj.com/wp-content/uploads/sites/2/2026/12/new-ruko-drone-f11-pro-plus-2-rc4-touchscreen-controller.jpg?quality=82&strip=all&resize=1200,628",
       "imageCheckedAt": "2026-12-01T10:53:32.795Z"
     },
@@ -2355,7 +2394,7 @@
       ],
       "baseScore": 88,
       "firstSeenAt": "2026-11-15T01:53:53.293Z",
-      "lastSeenAt": "2026-12-24T00:19:44.337Z",
+      "lastSeenAt": "2026-12-24T07:26:18.102Z",
       "imageUrl": "https://liliputing.com/wp-content/uploads/2026/11/librem-5v2-e1794696405875.jpg",
       "imageCheckedAt": "2026-11-15T01:53:53.293Z"
     },
@@ -3145,7 +3184,7 @@
       ],
       "baseScore": 88,
       "firstSeenAt": "2026-11-04T21:20:28.318Z",
-      "lastSeenAt": "2026-12-24T00:19:44.337Z",
+      "lastSeenAt": "2026-12-24T07:26:18.102Z",
       "imageUrl": "https://liliputing.com/wp-content/uploads/2026/11/featured-another-mini-laptop-for-distraction-free.webp",
       "imageCheckedAt": "2026-11-04T21:20:28.318Z"
     },
@@ -3266,7 +3305,7 @@
       ],
       "baseScore": 73,
       "firstSeenAt": "2026-11-03T02:54:59.857Z",
-      "lastSeenAt": "2026-12-24T00:19:44.337Z",
+      "lastSeenAt": "2026-12-24T07:26:18.102Z",
       "imageUrl": "https://liliputing.com/wp-content/uploads/2026/11/featured-zotacs-new-fanless-wildcat-lake-mini-pc-a.webp",
       "imageCheckedAt": "2026-11-03T02:54:59.857Z"
     },
@@ -6632,7 +6671,7 @@
       ],
       "baseScore": 77,
       "firstSeenAt": "2026-10-19T09:56:42.316Z",
-      "lastSeenAt": "2026-12-24T00:19:44.337Z",
+      "lastSeenAt": "2026-12-24T07:26:18.102Z",
       "imageUrl": "",
       "imageCheckedAt": "2026-10-19T09:56:42.316Z"
     },
@@ -6708,7 +6747,7 @@
       ],
       "baseScore": 85,
       "firstSeenAt": "2026-11-26T23:50:50.135Z",
-      "lastSeenAt": "2026-12-20T23:31:36.182Z",
+      "lastSeenAt": "2026-12-24T07:26:18.102Z",
       "imageUrl": "",
       "imageCheckedAt": "2026-11-26T23:50:50.135Z"
     }
