@@ -41,6 +41,15 @@ jobs:
           key: radar-data-${{ github.run_id }}
           restore-keys: |
             radar-data-
+      - name: Restore projects from a failed Pages publish
+        uses: actions/cache/restore@v4
+        with:
+          path: .radar-project-checkpoint/innovation-projects.json
+          key: radar-digest-recovery-lookup-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: |
+            radar-digest-recovery-
+      - name: Recover newer project data
+        run: node scripts/restore-project-checkpoint.mjs
       - name: Send digest
         run: node scripts/notify-feishu.mjs --digest ${{ inputs.dry_run && '--dry-run' || '' }}
         env:
