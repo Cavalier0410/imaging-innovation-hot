@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-25T10:26:48.054Z",
-  "sourceGeneratedAt": "2026-12-25T10:26:41.732Z",
+  "generatedAt": "2026-12-26T02:58:25.149Z",
+  "sourceGeneratedAt": "2026-12-26T02:58:18.841Z",
   "criteriaVersion": 2,
   "stats": {
     "scannedThisRun": 188,
-    "acceptedThisRun": 13,
+    "acceptedThisRun": 14,
     "newThisRun": 0,
     "projectCount": 168,
     "categoryCount": 7,
@@ -12,8 +12,8 @@
     "withImageCount": 151
   },
   "categoryCounts": {
-    "专业影像新技术": 60,
-    "创新光学与传感": 34,
+    "专业影像新技术": 61,
+    "创新光学与传感": 33,
     "空间影像与显示": 32,
     "智能相机与机器人": 15,
     "AI 与计算影像": 11,
@@ -55,9 +55,55 @@
       ],
       "baseScore": 73,
       "firstSeenAt": "2026-12-21T15:11:19.024Z",
-      "lastSeenAt": "2026-12-25T10:26:48.054Z",
+      "lastSeenAt": "2026-12-26T02:58:25.149Z",
       "imageUrl": "https://static.makuake.com/upload/project/55125/main_55125.png?version=1797847047&amp;width=690&amp;height=388",
       "imageCheckedAt": "2026-12-21T15:11:19.024Z"
+    },
+    {
+      "id": "f06202ec933a7c08ca29ccdb6da46ea79c48c3b6",
+      "title": "Osmo Film Set MCP Lets AI Agents Control ARRI, RED and Sony Cameras",
+      "titleZh": "Osmo Film Set MCP 让 AI 代理控制 ARRI、RED 和索尼摄像机",
+      "summary": "Osmo Film Set MCP is a free, open-source tool that lets AI agents such as Claude read, check and control real cinema cameras on a film set. It has been tested on an ARRI AMIRA, a RED KOMODO 6K and a Sony FX3, and it can roll and cut all of them at once while it keeps the take log. It is also a very early release, and its own documentation is refreshingly honest about what can go wrong. First things first: this has nothing to do with DJI and its Osmo cameras. The Osmo behind this project is a San Francisco studio that makes launch videos and brand films […]",
+      "summaryZh": "Osmo Film Set MCP 是一款免费的开源工具，可让 Claude 等 AI 代理读取、检查和控制电影布景上的真实电影摄影机。它已经在 ARRI AMIRA、RED KOMODO 6K 和 Sony FX3 上进行了测试，它可以同时滚动和剪切所有这些设备，同时保留拍摄日志。它也是一个非常早期的版本，它自己的文档对于可能出现的问题非常诚实，令人耳目一新。首先，这与 DJI 及其 Osmo 相机无关。这个项目背后的 Osmo 是旧金山的一家工作室",
+      "url": "https://www.cined.com/osmo-film-set-mcp-ai-agents-control-arri-red-sony-cameras/",
+      "normalizedUrl": "https://cined.com/osmo-film-set-mcp-ai-agents-control-arri-red-sony-cameras",
+      "publishedAt": "2026-12-25T11:44:20.000Z",
+      "source": {
+        "id": "cined",
+        "name": "CineD",
+        "category": "电影机/视频器材",
+        "priority": "P1",
+        "language": "en",
+        "region": "Global"
+      },
+      "projectCategory": "专业影像新技术",
+      "projectStage": "原型/开源",
+      "projectFormat": "开源项目",
+      "innovationScore": 95,
+      "innovationReasons": [
+        "AI 影像",
+        "开源可自制",
+        "新产品形态"
+      ],
+      "references": [
+        {
+          "title": "Osmo Film Set MCP Lets AI Agents Control ARRI, RED and Sony Cameras",
+          "url": "https://www.cined.com/osmo-film-set-mcp-ai-agents-control-arri-red-sony-cameras/",
+          "source": "CineD",
+          "publishedAt": "2026-12-25T11:44:20.000Z"
+        },
+        {
+          "title": "Osmo Film Set MCP",
+          "url": "https://www.newsshooter.com/2026/12/21/osmo-film-set-mcp/",
+          "source": "Newsshooter",
+          "publishedAt": "2026-12-21T23:55:11.000Z"
+        }
+      ],
+      "baseScore": 95,
+      "firstSeenAt": "2026-12-22T11:33:05.152Z",
+      "lastSeenAt": "2026-12-26T02:58:25.149Z",
+      "imageUrl": "https://media.newsshooter.com/wp-content/uploads/2026/12/Osmo-Film-Set.jpg",
+      "imageCheckedAt": "2026-12-22T11:33:05.152Z"
     },
     {
       "id": "613d474d7b042573fc843e96ef2f58e8568c34a1",
@@ -132,49 +178,9 @@
       ],
       "baseScore": 77,
       "firstSeenAt": "2026-12-22T23:53:01.867Z",
-      "lastSeenAt": "2026-12-25T10:26:48.054Z",
+      "lastSeenAt": "2026-12-26T02:58:25.149Z",
       "imageUrl": "https://hackster.imgix.net/uploads/attachments/2041846/_XoUkqrizGS.blob?auto=compress%2Cformat&amp;w=600&amp;h=450&amp;fit=min",
       "imageCheckedAt": "2026-12-22T23:53:01.867Z"
-    },
-    {
-      "id": "29c9730525c73126a9dbc30b651d85ddc851fe16",
-      "title": "Osmo Film Set MCP",
-      "titleZh": "Osmo 胶片套装 MCP",
-      "summary": "Will Hoppin has built Osmo Film Set MCP (Model Context Protocol); it’s open-source software that lets AI agents run a film set. It currently works with ARRI, RED, and Sony. Above, you can see Claude controlling an ARRI AMIRA. Osmo Film Set MCP creates a common shape for each kind of device (camera, light, later ... Read more The post Osmo Film Set MCP appeared first on Newsshooter .",
-      "summaryZh": "Will Hoppin 构建了 Osmo Film Set MCP（模型上下文协议）；它是一款开源软件，可以让人工智能代理运行电影布景。目前它与 ARRI、RED 和 Sony 合作。在上图中，您可以看到 Claude 正在控制一台 ARRI AMIRA。 Osmo Film Set MCP 为每种设备（相机、灯光、后来的……）创建了一个通用的形状。 阅读更多 Osmo Film Set MCP 帖子首先出现在 Newsshooter 上。",
-      "url": "https://www.newsshooter.com/2026/12/21/osmo-film-set-mcp/",
-      "normalizedUrl": "https://newsshooter.com/2026/12/21/osmo-film-set-mcp",
-      "publishedAt": "2026-12-21T23:55:11.000Z",
-      "source": {
-        "id": "newsshooter",
-        "name": "Newsshooter",
-        "category": "电影机/视频器材",
-        "priority": "P1",
-        "language": "en",
-        "region": "Global"
-      },
-      "projectCategory": "创新光学与传感",
-      "projectStage": "原型/开源",
-      "projectFormat": "开源项目",
-      "innovationScore": 85,
-      "innovationReasons": [
-        "AI 影像",
-        "开源可自制",
-        "新产品形态"
-      ],
-      "references": [
-        {
-          "title": "Osmo Film Set MCP",
-          "url": "https://www.newsshooter.com/2026/12/21/osmo-film-set-mcp/",
-          "source": "Newsshooter",
-          "publishedAt": "2026-12-21T23:55:11.000Z"
-        }
-      ],
-      "baseScore": 85,
-      "firstSeenAt": "2026-12-22T11:33:05.152Z",
-      "lastSeenAt": "2026-12-24T00:19:44.337Z",
-      "imageUrl": "https://media.newsshooter.com/wp-content/uploads/2026/12/Osmo-Film-Set.jpg",
-      "imageCheckedAt": "2026-12-22T11:33:05.152Z"
     },
     {
       "id": "06253b29adeea9e72dfa940db70ee815af6f3e27",
@@ -210,7 +216,7 @@
       ],
       "baseScore": 74,
       "firstSeenAt": "2026-12-22T11:33:05.152Z",
-      "lastSeenAt": "2026-12-25T10:26:48.054Z",
+      "lastSeenAt": "2026-12-26T02:58:25.149Z",
       "imageUrl": "https://www.cined.com/content/uploads/2026/12/nanlite-mr-1-rear-camera-selfie-light-featured.jpg",
       "imageCheckedAt": "2026-12-22T11:33:05.152Z"
     },
@@ -402,7 +408,7 @@
       ],
       "baseScore": 72,
       "firstSeenAt": "2026-12-18T17:42:59.812Z",
-      "lastSeenAt": "2026-12-25T10:26:48.054Z",
+      "lastSeenAt": "2026-12-26T02:58:25.149Z",
       "imageUrl": "https://dronedj.com/wp-content/uploads/sites/2/2026/12/new-ruko-drone-f11pro-plus-2-rc4-touchscreen-controller.jpg?quality=82&strip=all&resize=1200,628",
       "imageCheckedAt": "2026-12-18T17:42:59.812Z"
     },
@@ -1072,7 +1078,7 @@
       ],
       "baseScore": 86,
       "firstSeenAt": "2026-12-14T05:03:14.512Z",
-      "lastSeenAt": "2026-12-25T10:26:48.054Z",
+      "lastSeenAt": "2026-12-26T02:58:25.149Z",
       "imageUrl": "https://techcrunch.com/wp-content/uploads/2026/11/iphone-duo-GettyImages-2301595744.jpg?w=1024",
       "imageCheckedAt": "2026-12-14T05:03:14.512Z"
     },
@@ -1390,7 +1396,7 @@
       ],
       "baseScore": 84,
       "firstSeenAt": "2026-12-08T16:41:26.638Z",
-      "lastSeenAt": "2026-12-25T10:26:48.054Z",
+      "lastSeenAt": "2026-12-26T02:58:25.149Z",
       "imageUrl": "https://dronedj.com/wp-content/uploads/sites/2/2026/12/insta360-Snap-Remote-selfie-screen.jpg?quality=82&strip=all&resize=1200,628",
       "imageCheckedAt": "2026-12-08T16:41:26.638Z"
     },
@@ -1507,7 +1513,7 @@
       ],
       "baseScore": 82,
       "firstSeenAt": "2026-12-10T06:53:58.693Z",
-      "lastSeenAt": "2026-12-25T10:26:48.054Z",
+      "lastSeenAt": "2026-12-26T02:58:25.149Z",
       "imageUrl": "https://dronedj.com/wp-content/uploads/sites/2/2026/12/XTND-xos-command-ai-remote.jpg?quality=82&strip=all&resize=1200,628",
       "imageCheckedAt": "2026-12-10T06:53:58.693Z"
     },
@@ -1720,7 +1726,7 @@
       ],
       "baseScore": 81,
       "firstSeenAt": "2026-12-01T10:53:32.795Z",
-      "lastSeenAt": "2026-12-25T10:26:48.054Z",
+      "lastSeenAt": "2026-12-26T02:58:25.149Z",
       "imageUrl": "https://dronedj.com/wp-content/uploads/sites/2/2026/12/new-ruko-drone-f11-pro-plus-2-rc4-touchscreen-controller.jpg?quality=82&strip=all&resize=1200,628",
       "imageCheckedAt": "2026-12-01T10:53:32.795Z"
     },
@@ -2394,7 +2400,7 @@
       ],
       "baseScore": 88,
       "firstSeenAt": "2026-11-15T01:53:53.293Z",
-      "lastSeenAt": "2026-12-25T10:26:48.054Z",
+      "lastSeenAt": "2026-12-26T02:58:25.149Z",
       "imageUrl": "https://liliputing.com/wp-content/uploads/2026/11/librem-5v2-e1794696405875.jpg",
       "imageCheckedAt": "2026-11-15T01:53:53.293Z"
     },
@@ -3184,7 +3190,7 @@
       ],
       "baseScore": 88,
       "firstSeenAt": "2026-11-04T21:20:28.318Z",
-      "lastSeenAt": "2026-12-25T10:26:48.054Z",
+      "lastSeenAt": "2026-12-26T02:58:25.149Z",
       "imageUrl": "https://liliputing.com/wp-content/uploads/2026/11/featured-another-mini-laptop-for-distraction-free.webp",
       "imageCheckedAt": "2026-11-04T21:20:28.318Z"
     },
@@ -3305,7 +3311,7 @@
       ],
       "baseScore": 73,
       "firstSeenAt": "2026-11-03T02:54:59.857Z",
-      "lastSeenAt": "2026-12-25T10:26:48.054Z",
+      "lastSeenAt": "2026-12-26T02:58:25.149Z",
       "imageUrl": "https://liliputing.com/wp-content/uploads/2026/11/featured-zotacs-new-fanless-wildcat-lake-mini-pc-a.webp",
       "imageCheckedAt": "2026-11-03T02:54:59.857Z"
     },
@@ -6671,7 +6677,7 @@
       ],
       "baseScore": 77,
       "firstSeenAt": "2026-10-19T09:56:42.316Z",
-      "lastSeenAt": "2026-12-25T10:26:48.054Z",
+      "lastSeenAt": "2026-12-26T02:58:25.149Z",
       "imageUrl": "",
       "imageCheckedAt": "2026-10-19T09:56:42.316Z"
     },
@@ -6747,7 +6753,7 @@
       ],
       "baseScore": 85,
       "firstSeenAt": "2026-11-26T23:50:50.135Z",
-      "lastSeenAt": "2026-12-25T10:26:48.054Z",
+      "lastSeenAt": "2026-12-26T02:58:25.149Z",
       "imageUrl": "",
       "imageCheckedAt": "2026-11-26T23:50:50.135Z"
     }
