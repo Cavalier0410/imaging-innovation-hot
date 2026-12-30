@@ -1,19 +1,19 @@
 {
-  "generatedAt": "2026-12-29T09:30:52.184Z",
-  "sourceGeneratedAt": "2026-12-29T09:30:41.693Z",
+  "generatedAt": "2026-12-29T23:34:41.469Z",
+  "sourceGeneratedAt": "2026-12-29T23:34:33.210Z",
   "criteriaVersion": 2,
   "stats": {
-    "scannedThisRun": 192,
+    "scannedThisRun": 194,
     "acceptedThisRun": 13,
     "newThisRun": 1,
-    "projectCount": 170,
+    "projectCount": 171,
     "categoryCount": 7,
-    "sourceCount": 23,
-    "withImageCount": 153
+    "sourceCount": 24,
+    "withImageCount": 154
   },
   "categoryCounts": {
     "专业影像新技术": 61,
-    "创新光学与传感": 34,
+    "创新光学与传感": 35,
     "空间影像与显示": 32,
     "智能相机与机器人": 15,
     "运动影像与航拍": 11,
@@ -60,6 +60,44 @@
       "imageCheckedAt": "2026-12-21T15:11:19.024Z"
     },
     {
+      "id": "cec679b9e45d6382aa9bb1aa9383a88f681635d9",
+      "title": "Follow-up: Insta360’s upcoming mirrorless camera might not be Micro Four Thirds after all",
+      "titleZh": "Follow-up: Insta360’s upcoming mirrorless camera might not be Micro Four Thirds after all",
+      "summary": "Following our earlier report on Insta360’s new investor filing confirming its first interchangeable-lens mirrorless camera, the company might not use the Micro Four Thirds mount after all. Earlier this year, Insta360 CEO JK Liu confirmed the company is working on two mirrorless cameras, promising that one will have a shape no one has ever […] The post Follow-up: Insta360’s upcoming mirrorless camera might not be Micro Four Thirds after all appeared first on Photo Rumors . Related posts: Insta360 confirms its first interchangeable-lens mirrorless camera in a new investor filing The latest Insta360 Luna camera rumors Insta360 Luna Ultra camera officially announced",
+      "summaryZh": "Following our earlier report on Insta360’s new investor filing confirming its first interchangeable-lens mirrorless camera, the company might not use the Micro Four Thirds mount after all. Earlier this year, Insta360 CEO JK Liu confirmed the company is working on two mirrorless cameras, promising that one will have a shape no one has ever […] The post Follow-up: Insta360’s upcoming mirrorless camera might not be Micro Four Thirds after all appeared first on Photo Rumors . Related posts: Insta360 confirms its first",
+      "url": "https://photorumors.com/2026/12/29/follow-up-insta360s-upcoming-mirrorless-camera-might-not-be-micro-four-thirds-after-all/",
+      "normalizedUrl": "https://photorumors.com/2026/12/29/follow-up-insta360s-upcoming-mirrorless-camera-might-not-be-micro-four-thirds-after-all",
+      "publishedAt": "2026-12-29T21:45:04.000Z",
+      "source": {
+        "id": "photo-rumors",
+        "name": "Photo Rumors",
+        "category": "品牌爆料",
+        "priority": "P2",
+        "language": "en",
+        "region": "Global"
+      },
+      "projectCategory": "创新光学与传感",
+      "projectStage": "已公布",
+      "projectFormat": "硬件产品",
+      "innovationScore": 72,
+      "innovationReasons": [
+        "新视角采集"
+      ],
+      "references": [
+        {
+          "title": "Follow-up: Insta360’s upcoming mirrorless camera might not be Micro Four Thirds after all",
+          "url": "https://photorumors.com/2026/12/29/follow-up-insta360s-upcoming-mirrorless-camera-might-not-be-micro-four-thirds-after-all/",
+          "source": "Photo Rumors",
+          "publishedAt": "2026-12-29T21:45:04.000Z"
+        }
+      ],
+      "baseScore": 72,
+      "firstSeenAt": "2026-12-29T23:34:41.469Z",
+      "lastSeenAt": "2026-12-29T23:34:41.469Z",
+      "imageUrl": "http://photorumors.com/wp-content/uploads/2026/12/Insta360-mirrorless-camera-might-not-be-Micro-Four-Thirds.jpeg",
+      "imageCheckedAt": "2026-12-29T23:34:41.469Z"
+    },
+    {
       "id": "7bf258c8930b5a6c7b93339f3f7e7ad6a94385bc",
       "title": "CamTag– an e-paper badge for the camera department",
       "titleZh": "CamTag——相机部门的电子纸徽章",
@@ -94,7 +132,7 @@
       ],
       "baseScore": 82,
       "firstSeenAt": "2026-12-29T09:30:52.184Z",
-      "lastSeenAt": "2026-12-29T09:30:52.184Z",
+      "lastSeenAt": "2026-12-29T23:34:41.469Z",
       "imageUrl": "https://media.newsshooter.com/wp-content/uploads/2026/12/CamTag.jpg",
       "imageCheckedAt": "2026-12-29T09:30:52.184Z"
     },
@@ -132,7 +170,7 @@
       ],
       "baseScore": 72,
       "firstSeenAt": "2026-12-28T17:45:47.048Z",
-      "lastSeenAt": "2026-12-29T09:30:52.184Z",
+      "lastSeenAt": "2026-12-29T23:34:41.469Z",
       "imageUrl": "https://www.43rumors.com/wp-content/uploads/2026/07/Insta360-MFT-camera-2.png",
       "imageCheckedAt": "2026-12-28T17:45:47.048Z"
     },
@@ -178,7 +216,7 @@
       ],
       "baseScore": 95,
       "firstSeenAt": "2026-12-22T11:33:05.152Z",
-      "lastSeenAt": "2026-12-29T09:30:52.184Z",
+      "lastSeenAt": "2026-12-29T23:34:41.469Z",
       "imageUrl": "https://media.newsshooter.com/wp-content/uploads/2026/12/Osmo-Film-Set.jpg",
       "imageCheckedAt": "2026-12-22T11:33:05.152Z"
     },
@@ -485,7 +523,7 @@
       ],
       "baseScore": 72,
       "firstSeenAt": "2026-12-18T17:42:59.812Z",
-      "lastSeenAt": "2026-12-29T09:30:52.184Z",
+      "lastSeenAt": "2026-12-29T23:34:41.469Z",
       "imageUrl": "https://dronedj.com/wp-content/uploads/sites/2/2026/12/new-ruko-drone-f11pro-plus-2-rc4-touchscreen-controller.jpg?quality=82&strip=all&resize=1200,628",
       "imageCheckedAt": "2026-12-18T17:42:59.812Z"
     },
@@ -1155,7 +1193,7 @@
       ],
       "baseScore": 86,
       "firstSeenAt": "2026-12-14T05:03:14.512Z",
-      "lastSeenAt": "2026-12-29T09:30:52.184Z",
+      "lastSeenAt": "2026-12-29T23:34:41.469Z",
       "imageUrl": "https://techcrunch.com/wp-content/uploads/2026/11/iphone-duo-GettyImages-2301595744.jpg?w=1024",
       "imageCheckedAt": "2026-12-14T05:03:14.512Z"
     },
@@ -1473,7 +1511,7 @@
       ],
       "baseScore": 84,
       "firstSeenAt": "2026-12-08T16:41:26.638Z",
-      "lastSeenAt": "2026-12-29T09:30:52.184Z",
+      "lastSeenAt": "2026-12-29T23:34:41.469Z",
       "imageUrl": "https://dronedj.com/wp-content/uploads/sites/2/2026/12/insta360-Snap-Remote-selfie-screen.jpg?quality=82&strip=all&resize=1200,628",
       "imageCheckedAt": "2026-12-08T16:41:26.638Z"
     },
@@ -1590,7 +1628,7 @@
       ],
       "baseScore": 82,
       "firstSeenAt": "2026-12-10T06:53:58.693Z",
-      "lastSeenAt": "2026-12-29T09:30:52.184Z",
+      "lastSeenAt": "2026-12-29T23:34:41.469Z",
       "imageUrl": "https://dronedj.com/wp-content/uploads/sites/2/2026/12/XTND-xos-command-ai-remote.jpg?quality=82&strip=all&resize=1200,628",
       "imageCheckedAt": "2026-12-10T06:53:58.693Z"
     },
@@ -1955,6 +1993,12 @@
         "云端与远程协作"
       ],
       "references": [
+        {
+          "title": "Telesin Launches Camera Grip for iPhone 18 Pro With Optional 400mm Telephoto Lens",
+          "url": "https://petapixel.com/2026/12/29/telesin-launches-camera-grip-for-iphone-18-pro-with-optional-400mm-telephoto-lens/",
+          "source": "PetaPixel",
+          "publishedAt": "2026-12-29T18:28:50.000Z"
+        },
         {
           "title": "SIRUI PC03 ScopeGrip Introduced – 3x Telephoto Lens Kit with Grip and Bluetooth Remote for iPhone Pro",
           "url": "https://www.cined.com/sirui-pc03-scopegrip-introduced-3x-telephoto-lens-kit-with-grip-and-bluetooth-remote-for-iphone-pro/",
@@ -2477,7 +2521,7 @@
       ],
       "baseScore": 88,
       "firstSeenAt": "2026-11-15T01:53:53.293Z",
-      "lastSeenAt": "2026-12-29T09:30:52.184Z",
+      "lastSeenAt": "2026-12-29T23:34:41.469Z",
       "imageUrl": "https://liliputing.com/wp-content/uploads/2026/11/librem-5v2-e1794696405875.jpg",
       "imageCheckedAt": "2026-11-15T01:53:53.293Z"
     },
@@ -3267,7 +3311,7 @@
       ],
       "baseScore": 88,
       "firstSeenAt": "2026-11-04T21:20:28.318Z",
-      "lastSeenAt": "2026-12-29T09:30:52.184Z",
+      "lastSeenAt": "2026-12-29T23:34:41.469Z",
       "imageUrl": "https://liliputing.com/wp-content/uploads/2026/11/featured-another-mini-laptop-for-distraction-free.webp",
       "imageCheckedAt": "2026-11-04T21:20:28.318Z"
     },
@@ -3388,7 +3432,7 @@
       ],
       "baseScore": 73,
       "firstSeenAt": "2026-11-03T02:54:59.857Z",
-      "lastSeenAt": "2026-12-29T09:30:52.184Z",
+      "lastSeenAt": "2026-12-29T23:34:41.469Z",
       "imageUrl": "https://liliputing.com/wp-content/uploads/2026/11/featured-zotacs-new-fanless-wildcat-lake-mini-pc-a.webp",
       "imageCheckedAt": "2026-11-03T02:54:59.857Z"
     },
@@ -5641,6 +5685,12 @@
           "publishedAt": "2026-12-28T16:20:34.000Z"
         },
         {
+          "title": "DJI Osmo 360 II Review: A More Practical 360 Camera",
+          "url": "https://shotkit.com/dji-osmo-360-ii-review/",
+          "source": "Shotkit",
+          "publishedAt": "2026-12-28T13:47:04.000Z"
+        },
+        {
           "title": "Live from IFA: DJI unveils the Osmo 360 II",
           "url": "https://dronedj.com/2026/09/03/live-from-ifa-dji-unveils-the-osmo-360-ii/",
           "source": "DroneDJ",
@@ -6760,7 +6810,7 @@
       ],
       "baseScore": 77,
       "firstSeenAt": "2026-10-19T09:56:42.316Z",
-      "lastSeenAt": "2026-12-29T09:30:52.184Z",
+      "lastSeenAt": "2026-12-29T23:34:41.469Z",
       "imageUrl": "",
       "imageCheckedAt": "2026-10-19T09:56:42.316Z"
     },
@@ -6836,7 +6886,7 @@
       ],
       "baseScore": 85,
       "firstSeenAt": "2026-11-26T23:50:50.135Z",
-      "lastSeenAt": "2026-12-29T09:30:52.184Z",
+      "lastSeenAt": "2026-12-29T23:34:41.469Z",
       "imageUrl": "",
       "imageCheckedAt": "2026-11-26T23:50:50.135Z"
     }
