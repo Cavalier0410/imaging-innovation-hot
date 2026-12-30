@@ -1,18 +1,18 @@
 {
-  "generatedAt": "2026-12-30T06:18:33.561Z",
-  "sourceGeneratedAt": "2026-12-30T06:18:24.747Z",
+  "generatedAt": "2026-12-30T15:05:25.843Z",
+  "sourceGeneratedAt": "2026-12-30T15:05:15.692Z",
   "criteriaVersion": 2,
   "stats": {
-    "scannedThisRun": 192,
+    "scannedThisRun": 196,
     "acceptedThisRun": 13,
-    "newThisRun": 0,
-    "projectCount": 171,
+    "newThisRun": 1,
+    "projectCount": 172,
     "categoryCount": 7,
     "sourceCount": 24,
-    "withImageCount": 154
+    "withImageCount": 155
   },
   "categoryCounts": {
-    "专业影像新技术": 61,
+    "专业影像新技术": 62,
     "创新光学与传感": 35,
     "空间影像与显示": 32,
     "智能相机与机器人": 15,
@@ -60,6 +60,44 @@
       "imageCheckedAt": "2026-12-21T15:11:19.024Z"
     },
     {
+      "id": "0811344a74371c1d3b28a245239975a2294d5cc1",
+      "title": "Insta360 Toast gives your favorite photos a tiny new home",
+      "titleZh": "Insta360 Toast gives your favorite photos a tiny new home",
+      "summary": "For drone pilots and photography enthusiasts, capturing a spectacular shot is only half the fun. The other half is finding ways to revisit it, share it, and show it off. After all, what’s the point of that incredible aerial sunset, mountain landscape, or once-in-a-lifetime travel photo if it gets buried somewhere in your phone’s camera roll? more…",
+      "summaryZh": "对于无人机飞行员和摄影爱好者来说，捕捉壮观的照片只是乐趣的一半。另一半则寻找重新审视、分享和展示的方法。毕竟，那些令人难以置信的空中日落、山景或千载难逢的旅行照片如果被埋在手机相机胶卷中的某个地方，还有什么意义呢？更多的…",
+      "url": "https://dronedj.com/2026/12/30/insta360-toast-digital-photo-display/",
+      "normalizedUrl": "https://dronedj.com/2026/12/30/insta360-toast-digital-photo-display",
+      "publishedAt": "2026-12-30T10:57:31.000Z",
+      "source": {
+        "id": "dronedj",
+        "name": "DroneDJ",
+        "category": "无人机/运动影像",
+        "priority": "P1",
+        "language": "en",
+        "region": "US"
+      },
+      "projectCategory": "专业影像新技术",
+      "projectStage": "持续观察",
+      "projectFormat": "硬件产品",
+      "innovationScore": 73,
+      "innovationReasons": [
+        "新视角采集"
+      ],
+      "references": [
+        {
+          "title": "Insta360 Toast gives your favorite photos a tiny new home",
+          "url": "https://dronedj.com/2026/12/30/insta360-toast-digital-photo-display/",
+          "source": "DroneDJ",
+          "publishedAt": "2026-12-30T10:57:31.000Z"
+        }
+      ],
+      "baseScore": 73,
+      "firstSeenAt": "2026-12-30T15:05:25.843Z",
+      "lastSeenAt": "2026-12-30T15:05:25.843Z",
+      "imageUrl": "https://dronedj.com/wp-content/uploads/sites/2/2026/12/insta360-toast-digital-photo-display.jpg?quality=82&strip=all&resize=1200,628",
+      "imageCheckedAt": "2026-12-30T15:05:25.843Z"
+    },
+    {
       "id": "cec679b9e45d6382aa9bb1aa9383a88f681635d9",
       "title": "Follow-up: Insta360’s upcoming mirrorless camera might not be Micro Four Thirds after all",
       "titleZh": "Follow-up: Insta360’s upcoming mirrorless camera might not be Micro Four Thirds after all",
@@ -93,7 +131,7 @@
       ],
       "baseScore": 72,
       "firstSeenAt": "2026-12-29T23:34:41.469Z",
-      "lastSeenAt": "2026-12-30T06:18:33.561Z",
+      "lastSeenAt": "2026-12-30T15:05:25.843Z",
       "imageUrl": "http://photorumors.com/wp-content/uploads/2026/12/Insta360-mirrorless-camera-might-not-be-Micro-Four-Thirds.jpeg",
       "imageCheckedAt": "2026-12-29T23:34:41.469Z"
     },
@@ -132,7 +170,7 @@
       ],
       "baseScore": 82,
       "firstSeenAt": "2026-12-29T09:30:52.184Z",
-      "lastSeenAt": "2026-12-30T06:18:33.561Z",
+      "lastSeenAt": "2026-12-30T15:05:25.843Z",
       "imageUrl": "https://media.newsshooter.com/wp-content/uploads/2026/12/CamTag.jpg",
       "imageCheckedAt": "2026-12-29T09:30:52.184Z"
     },
@@ -216,7 +254,7 @@
       ],
       "baseScore": 95,
       "firstSeenAt": "2026-12-22T11:33:05.152Z",
-      "lastSeenAt": "2026-12-30T06:18:33.561Z",
+      "lastSeenAt": "2026-12-30T15:05:25.843Z",
       "imageUrl": "https://media.newsshooter.com/wp-content/uploads/2026/12/Osmo-Film-Set.jpg",
       "imageCheckedAt": "2026-12-22T11:33:05.152Z"
     },
@@ -523,7 +561,7 @@
       ],
       "baseScore": 72,
       "firstSeenAt": "2026-12-18T17:42:59.812Z",
-      "lastSeenAt": "2026-12-30T06:18:33.561Z",
+      "lastSeenAt": "2026-12-30T15:05:25.843Z",
       "imageUrl": "https://dronedj.com/wp-content/uploads/sites/2/2026/12/new-ruko-drone-f11pro-plus-2-rc4-touchscreen-controller.jpg?quality=82&strip=all&resize=1200,628",
       "imageCheckedAt": "2026-12-18T17:42:59.812Z"
     },
@@ -1193,7 +1231,7 @@
       ],
       "baseScore": 86,
       "firstSeenAt": "2026-12-14T05:03:14.512Z",
-      "lastSeenAt": "2026-12-30T06:18:33.561Z",
+      "lastSeenAt": "2026-12-30T15:05:25.843Z",
       "imageUrl": "https://techcrunch.com/wp-content/uploads/2026/11/iphone-duo-GettyImages-2301595744.jpg?w=1024",
       "imageCheckedAt": "2026-12-14T05:03:14.512Z"
     },
@@ -1511,7 +1549,7 @@
       ],
       "baseScore": 84,
       "firstSeenAt": "2026-12-08T16:41:26.638Z",
-      "lastSeenAt": "2026-12-30T06:18:33.561Z",
+      "lastSeenAt": "2026-12-30T15:05:25.843Z",
       "imageUrl": "https://dronedj.com/wp-content/uploads/sites/2/2026/12/insta360-Snap-Remote-selfie-screen.jpg?quality=82&strip=all&resize=1200,628",
       "imageCheckedAt": "2026-12-08T16:41:26.638Z"
     },
@@ -1628,7 +1666,7 @@
       ],
       "baseScore": 82,
       "firstSeenAt": "2026-12-10T06:53:58.693Z",
-      "lastSeenAt": "2026-12-30T06:18:33.561Z",
+      "lastSeenAt": "2026-12-30T15:05:25.843Z",
       "imageUrl": "https://dronedj.com/wp-content/uploads/sites/2/2026/12/XTND-xos-command-ai-remote.jpg?quality=82&strip=all&resize=1200,628",
       "imageCheckedAt": "2026-12-10T06:53:58.693Z"
     },
@@ -2521,7 +2559,7 @@
       ],
       "baseScore": 88,
       "firstSeenAt": "2026-11-15T01:53:53.293Z",
-      "lastSeenAt": "2026-12-30T06:18:33.561Z",
+      "lastSeenAt": "2026-12-30T15:05:25.843Z",
       "imageUrl": "https://liliputing.com/wp-content/uploads/2026/11/librem-5v2-e1794696405875.jpg",
       "imageCheckedAt": "2026-11-15T01:53:53.293Z"
     },
@@ -3311,7 +3349,7 @@
       ],
       "baseScore": 88,
       "firstSeenAt": "2026-11-04T21:20:28.318Z",
-      "lastSeenAt": "2026-12-30T06:18:33.561Z",
+      "lastSeenAt": "2026-12-30T15:05:25.843Z",
       "imageUrl": "https://liliputing.com/wp-content/uploads/2026/11/featured-another-mini-laptop-for-distraction-free.webp",
       "imageCheckedAt": "2026-11-04T21:20:28.318Z"
     },
@@ -3432,7 +3470,7 @@
       ],
       "baseScore": 73,
       "firstSeenAt": "2026-11-03T02:54:59.857Z",
-      "lastSeenAt": "2026-12-30T06:18:33.561Z",
+      "lastSeenAt": "2026-12-30T15:05:25.843Z",
       "imageUrl": "https://liliputing.com/wp-content/uploads/2026/11/featured-zotacs-new-fanless-wildcat-lake-mini-pc-a.webp",
       "imageCheckedAt": "2026-11-03T02:54:59.857Z"
     },
@@ -6810,7 +6848,7 @@
       ],
       "baseScore": 77,
       "firstSeenAt": "2026-10-19T09:56:42.316Z",
-      "lastSeenAt": "2026-12-30T06:18:33.561Z",
+      "lastSeenAt": "2026-12-30T15:05:25.843Z",
       "imageUrl": "",
       "imageCheckedAt": "2026-10-19T09:56:42.316Z"
     },
@@ -6886,7 +6924,7 @@
       ],
       "baseScore": 85,
       "firstSeenAt": "2026-11-26T23:50:50.135Z",
-      "lastSeenAt": "2026-12-30T06:18:33.561Z",
+      "lastSeenAt": "2026-12-30T15:05:25.843Z",
       "imageUrl": "",
       "imageCheckedAt": "2026-11-26T23:50:50.135Z"
     }
