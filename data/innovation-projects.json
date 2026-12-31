@@ -1,22 +1,22 @@
 {
-  "generatedAt": "2026-12-31T02:40:23.486Z",
-  "sourceGeneratedAt": "2026-12-31T02:40:13.546Z",
+  "generatedAt": "2026-12-31T10:49:46.489Z",
+  "sourceGeneratedAt": "2026-12-31T10:49:37.928Z",
   "criteriaVersion": 2,
   "stats": {
-    "scannedThisRun": 205,
-    "acceptedThisRun": 14,
+    "scannedThisRun": 203,
+    "acceptedThisRun": 15,
     "newThisRun": 1,
-    "projectCount": 173,
+    "projectCount": 174,
     "categoryCount": 7,
     "sourceCount": 24,
-    "withImageCount": 156
+    "withImageCount": 157
   },
   "categoryCounts": {
     "专业影像新技术": 63,
     "创新光学与传感": 35,
     "空间影像与显示": 32,
     "智能相机与机器人": 15,
-    "运动影像与航拍": 11,
+    "运动影像与航拍": 12,
     "AI 与计算影像": 11,
     "便携与移动创作": 6
   },
@@ -94,9 +94,48 @@
       ],
       "baseScore": 85,
       "firstSeenAt": "2026-12-31T02:40:23.486Z",
-      "lastSeenAt": "2026-12-31T02:40:23.486Z",
+      "lastSeenAt": "2026-12-31T10:49:46.489Z",
       "imageUrl": "https://the-gadgeteer.com/wp-content/uploads/2026/12/Insta360-GO-Ultra-%C3%97-Hello-Kitty-Sunshine-Edition-4K-Wearable-Vlog-Camera.jpeg",
       "imageCheckedAt": "2026-12-31T02:40:23.486Z"
+    },
+    {
+      "id": "96050abaa5f904fc2181c931a1710a421e1c704b",
+      "title": "DJI Mini 5 Pro owners, it’s time for a software check",
+      "titleZh": "DJI Mini 5 Pro owners, it’s time for a software check",
+      "summary": "The DJI Mini 5 Pro has raised the bar for what pilots can expect from a compact camera drone. A 1-inch CMOS sensor, 50MP still photography, 4K/120fps video, omnidirectional obstacle sensing and intelligent tracking make it a seriously capable aerial photography companion. And DJI is continuing to refine the experience with another firmware release, giving Mini 5 Pro owners one more reason to check that their aircraft is running the latest software. more…",
+      "summaryZh": "DJI Mini 5 Pro 提高了飞行员对紧凑型拍照无人机的期望标准。 1 英寸 CMOS 传感器、50MP 静态摄影、4K/120fps 视频、全向障碍物感应和智能跟踪使其成为真正强大的航拍伴侣。 DJI 正在通过另一个固件版本继续完善体验，让 Mini 5 Pro 用户有更多理由检查他们的飞机是否正在运行最新的软件。更多的…",
+      "url": "https://dronedj.com/2026/12/30/mini-5-pro-firmware-dji/",
+      "normalizedUrl": "https://dronedj.com/2026/12/30/mini-5-pro-firmware-dji",
+      "publishedAt": "2026-12-30T11:16:45.000Z",
+      "source": {
+        "id": "dronedj",
+        "name": "DroneDJ",
+        "category": "无人机/运动影像",
+        "priority": "P1",
+        "language": "en",
+        "region": "US"
+      },
+      "projectCategory": "运动影像与航拍",
+      "projectStage": "持续观察",
+      "projectFormat": "软件/应用",
+      "innovationScore": 85,
+      "innovationReasons": [
+        "便携形态",
+        "新产品形态"
+      ],
+      "references": [
+        {
+          "title": "DJI Mini 5 Pro owners, it’s time for a software check",
+          "url": "https://dronedj.com/2026/12/30/mini-5-pro-firmware-dji/",
+          "source": "DroneDJ",
+          "publishedAt": "2026-12-30T11:16:45.000Z"
+        }
+      ],
+      "baseScore": 85,
+      "firstSeenAt": "2026-12-31T10:49:46.489Z",
+      "lastSeenAt": "2026-12-31T10:49:46.489Z",
+      "imageUrl": "https://dronedj.com/wp-content/uploads/sites/2/2026/09/dji-mini-5-pro-fcc-ban-military-drone.jpg?quality=82&strip=all&resize=1200,628",
+      "imageCheckedAt": "2026-12-31T10:49:46.489Z"
     },
     {
       "id": "0811344a74371c1d3b28a245239975a2294d5cc1",
@@ -132,7 +171,7 @@
       ],
       "baseScore": 73,
       "firstSeenAt": "2026-12-30T15:05:25.843Z",
-      "lastSeenAt": "2026-12-31T02:40:23.486Z",
+      "lastSeenAt": "2026-12-31T10:49:46.489Z",
       "imageUrl": "https://dronedj.com/wp-content/uploads/sites/2/2026/12/insta360-toast-digital-photo-display.jpg?quality=82&strip=all&resize=1200,628",
       "imageCheckedAt": "2026-12-30T15:05:25.843Z"
     },
@@ -208,7 +247,7 @@
       ],
       "baseScore": 72,
       "firstSeenAt": "2026-12-29T23:34:41.469Z",
-      "lastSeenAt": "2026-12-31T02:40:23.486Z",
+      "lastSeenAt": "2026-12-31T10:49:46.489Z",
       "imageUrl": "http://photorumors.com/wp-content/uploads/2026/12/Insta360-mirrorless-camera-might-not-be-Micro-Four-Thirds.jpeg",
       "imageCheckedAt": "2026-12-29T23:34:41.469Z"
     },
@@ -247,7 +286,7 @@
       ],
       "baseScore": 82,
       "firstSeenAt": "2026-12-29T09:30:52.184Z",
-      "lastSeenAt": "2026-12-31T02:40:23.486Z",
+      "lastSeenAt": "2026-12-31T10:49:46.489Z",
       "imageUrl": "https://media.newsshooter.com/wp-content/uploads/2026/12/CamTag.jpg",
       "imageCheckedAt": "2026-12-29T09:30:52.184Z"
     },
@@ -293,7 +332,7 @@
       ],
       "baseScore": 95,
       "firstSeenAt": "2026-12-22T11:33:05.152Z",
-      "lastSeenAt": "2026-12-31T02:40:23.486Z",
+      "lastSeenAt": "2026-12-31T10:49:46.489Z",
       "imageUrl": "https://media.newsshooter.com/wp-content/uploads/2026/12/Osmo-Film-Set.jpg",
       "imageCheckedAt": "2026-12-22T11:33:05.152Z"
     },
@@ -600,7 +639,7 @@
       ],
       "baseScore": 72,
       "firstSeenAt": "2026-12-18T17:42:59.812Z",
-      "lastSeenAt": "2026-12-31T02:40:23.486Z",
+      "lastSeenAt": "2026-12-31T10:49:46.489Z",
       "imageUrl": "https://dronedj.com/wp-content/uploads/sites/2/2026/12/new-ruko-drone-f11pro-plus-2-rc4-touchscreen-controller.jpg?quality=82&strip=all&resize=1200,628",
       "imageCheckedAt": "2026-12-18T17:42:59.812Z"
     },
@@ -1270,7 +1309,7 @@
       ],
       "baseScore": 86,
       "firstSeenAt": "2026-12-14T05:03:14.512Z",
-      "lastSeenAt": "2026-12-31T02:40:23.486Z",
+      "lastSeenAt": "2026-12-31T10:49:46.489Z",
       "imageUrl": "https://techcrunch.com/wp-content/uploads/2026/11/iphone-duo-GettyImages-2301595744.jpg?w=1024",
       "imageCheckedAt": "2026-12-14T05:03:14.512Z"
     },
@@ -1588,7 +1627,7 @@
       ],
       "baseScore": 84,
       "firstSeenAt": "2026-12-08T16:41:26.638Z",
-      "lastSeenAt": "2026-12-31T02:40:23.486Z",
+      "lastSeenAt": "2026-12-31T10:49:46.489Z",
       "imageUrl": "https://dronedj.com/wp-content/uploads/sites/2/2026/12/insta360-Snap-Remote-selfie-screen.jpg?quality=82&strip=all&resize=1200,628",
       "imageCheckedAt": "2026-12-08T16:41:26.638Z"
     },
@@ -2598,7 +2637,7 @@
       ],
       "baseScore": 88,
       "firstSeenAt": "2026-11-15T01:53:53.293Z",
-      "lastSeenAt": "2026-12-31T02:40:23.486Z",
+      "lastSeenAt": "2026-12-31T10:49:46.489Z",
       "imageUrl": "https://liliputing.com/wp-content/uploads/2026/11/librem-5v2-e1794696405875.jpg",
       "imageCheckedAt": "2026-11-15T01:53:53.293Z"
     },
@@ -3388,7 +3427,7 @@
       ],
       "baseScore": 88,
       "firstSeenAt": "2026-11-04T21:20:28.318Z",
-      "lastSeenAt": "2026-12-31T02:40:23.486Z",
+      "lastSeenAt": "2026-12-31T10:49:46.489Z",
       "imageUrl": "https://liliputing.com/wp-content/uploads/2026/11/featured-another-mini-laptop-for-distraction-free.webp",
       "imageCheckedAt": "2026-11-04T21:20:28.318Z"
     },
@@ -3509,7 +3548,7 @@
       ],
       "baseScore": 73,
       "firstSeenAt": "2026-11-03T02:54:59.857Z",
-      "lastSeenAt": "2026-12-31T02:40:23.486Z",
+      "lastSeenAt": "2026-12-31T10:49:46.489Z",
       "imageUrl": "https://liliputing.com/wp-content/uploads/2026/11/featured-zotacs-new-fanless-wildcat-lake-mini-pc-a.webp",
       "imageCheckedAt": "2026-11-03T02:54:59.857Z"
     },
@@ -6887,7 +6926,7 @@
       ],
       "baseScore": 77,
       "firstSeenAt": "2026-10-19T09:56:42.316Z",
-      "lastSeenAt": "2026-12-31T02:40:23.486Z",
+      "lastSeenAt": "2026-12-31T10:49:46.489Z",
       "imageUrl": "",
       "imageCheckedAt": "2026-10-19T09:56:42.316Z"
     },
@@ -6925,7 +6964,7 @@
       ],
       "baseScore": 85,
       "firstSeenAt": "2026-10-31T02:21:19.623Z",
-      "lastSeenAt": "2026-12-26T20:51:58.404Z",
+      "lastSeenAt": "2026-12-31T10:49:46.489Z",
       "imageUrl": "",
       "imageCheckedAt": "2026-10-31T02:21:19.623Z"
     },
@@ -6963,7 +7002,7 @@
       ],
       "baseScore": 85,
       "firstSeenAt": "2026-11-26T23:50:50.135Z",
-      "lastSeenAt": "2026-12-31T02:40:23.486Z",
+      "lastSeenAt": "2026-12-31T10:49:46.489Z",
       "imageUrl": "",
       "imageCheckedAt": "2026-11-26T23:50:50.135Z"
     }
