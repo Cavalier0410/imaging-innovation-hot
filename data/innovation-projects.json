@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2027-01-01T08:14:50.014Z",
-  "sourceGeneratedAt": "2027-01-01T08:14:39.817Z",
+  "generatedAt": "2027-01-01T16:43:04.818Z",
+  "sourceGeneratedAt": "2027-01-01T16:42:58.760Z",
   "criteriaVersion": 2,
   "stats": {
-    "scannedThisRun": 201,
+    "scannedThisRun": 197,
     "acceptedThisRun": 18,
     "newThisRun": 0,
     "projectCount": 178,
@@ -95,7 +95,7 @@
       ],
       "baseScore": 87,
       "firstSeenAt": "2026-12-31T18:43:38.721Z",
-      "lastSeenAt": "2027-01-01T08:14:50.014Z",
+      "lastSeenAt": "2027-01-01T16:43:04.818Z",
       "imageUrl": "https://www.provideocoalition.com/wp-content/uploads/pvc-01a2ccb9.jpg",
       "imageCheckedAt": "2026-12-31T18:43:38.721Z"
     },
@@ -134,7 +134,7 @@
       ],
       "baseScore": 80,
       "firstSeenAt": "2026-12-31T18:43:38.721Z",
-      "lastSeenAt": "2027-01-01T08:14:50.014Z",
+      "lastSeenAt": "2027-01-01T16:43:04.818Z",
       "imageUrl": "https://www.cined.com/content/uploads/2026/12/Focus-Check_ep149_1920x1080.jpg",
       "imageCheckedAt": "2026-12-31T18:43:38.721Z"
     },
@@ -178,6 +178,83 @@
       "imageCheckedAt": "2026-12-31T18:43:38.721Z"
     },
     {
+      "id": "96050abaa5f904fc2181c931a1710a421e1c704b",
+      "title": "DJI Mini 5 Pro owners, it’s time for a software check",
+      "titleZh": "DJI Mini 5 Pro 用户，是时候进行软件检查了",
+      "summary": "The DJI Mini 5 Pro has raised the bar for what pilots can expect from a compact camera drone. A 1-inch CMOS sensor, 50MP still photography, 4K/120fps video, omnidirectional obstacle sensing and intelligent tracking make it a seriously capable aerial photography companion. And DJI is continuing to refine the experience with another firmware release, giving Mini 5 Pro owners one more reason to check that their aircraft is running the latest software. more…",
+      "summaryZh": "DJI Mini 5 Pro 提高了飞行员对紧凑型拍照无人机的期望标准。 1 英寸 CMOS 传感器、50MP 静态摄影、4K/120fps 视频、全向障碍物感应和智能跟踪使其成为真正强大的航拍伴侣。 DJI 正在通过另一个固件版本继续完善体验，让 Mini 5 Pro 用户有更多理由检查他们的飞机是否正在运行最新的软件。更多的…",
+      "url": "https://dronedj.com/2026/12/30/mini-5-pro-firmware-dji/",
+      "normalizedUrl": "https://dronedj.com/2026/12/30/mini-5-pro-firmware-dji",
+      "publishedAt": "2026-12-31T07:16:45.000Z",
+      "source": {
+        "id": "dronedj",
+        "name": "DroneDJ",
+        "category": "无人机/运动影像",
+        "priority": "P1",
+        "language": "en",
+        "region": "US"
+      },
+      "projectCategory": "运动影像与航拍",
+      "projectStage": "持续观察",
+      "projectFormat": "软件/应用",
+      "innovationScore": 85,
+      "innovationReasons": [
+        "便携形态",
+        "新产品形态"
+      ],
+      "references": [
+        {
+          "title": "DJI Mini 5 Pro owners, it’s time for a software check",
+          "url": "https://dronedj.com/2026/12/30/mini-5-pro-firmware-dji/",
+          "source": "DroneDJ",
+          "publishedAt": "2026-12-30T11:16:45.000Z"
+        }
+      ],
+      "baseScore": 85,
+      "firstSeenAt": "2026-12-31T10:49:46.489Z",
+      "lastSeenAt": "2027-01-01T16:43:04.818Z",
+      "imageUrl": "https://dronedj.com/wp-content/uploads/sites/2/2026/09/dji-mini-5-pro-fcc-ban-military-drone.jpg?quality=82&strip=all&resize=1200,628",
+      "imageCheckedAt": "2026-12-31T10:49:46.489Z"
+    },
+    {
+      "id": "0811344a74371c1d3b28a245239975a2294d5cc1",
+      "title": "Insta360 Toast gives your favorite photos a tiny new home",
+      "titleZh": "Insta360 Toast 为您最喜爱的照片提供一个小新家",
+      "summary": "For drone pilots and photography enthusiasts, capturing a spectacular shot is only half the fun. The other half is finding ways to revisit it, share it, and show it off. After all, what’s the point of that incredible aerial sunset, mountain landscape, or once-in-a-lifetime travel photo if it gets buried somewhere in your phone’s camera roll? more…",
+      "summaryZh": "对于无人机飞行员和摄影爱好者来说，捕捉壮观的照片只是乐趣的一半。另一半则寻找重新审视、分享和展示的方法。毕竟，那些令人难以置信的空中日落、山景或千载难逢的旅行照片如果被埋在手机相机胶卷中的某个地方，还有什么意义呢？更多的…",
+      "url": "https://dronedj.com/2026/12/30/insta360-toast-digital-photo-display/",
+      "normalizedUrl": "https://dronedj.com/2026/12/30/insta360-toast-digital-photo-display",
+      "publishedAt": "2026-12-31T06:57:31.000Z",
+      "source": {
+        "id": "dronedj",
+        "name": "DroneDJ",
+        "category": "无人机/运动影像",
+        "priority": "P1",
+        "language": "en",
+        "region": "US"
+      },
+      "projectCategory": "专业影像新技术",
+      "projectStage": "持续观察",
+      "projectFormat": "硬件产品",
+      "innovationScore": 73,
+      "innovationReasons": [
+        "新视角采集"
+      ],
+      "references": [
+        {
+          "title": "Insta360 Toast gives your favorite photos a tiny new home",
+          "url": "https://dronedj.com/2026/12/30/insta360-toast-digital-photo-display/",
+          "source": "DroneDJ",
+          "publishedAt": "2026-12-30T10:57:31.000Z"
+        }
+      ],
+      "baseScore": 73,
+      "firstSeenAt": "2026-12-30T15:05:25.843Z",
+      "lastSeenAt": "2027-01-01T16:43:04.818Z",
+      "imageUrl": "https://dronedj.com/wp-content/uploads/sites/2/2026/12/insta360-toast-digital-photo-display.jpg?quality=82&strip=all&resize=1200,628",
+      "imageCheckedAt": "2026-12-30T15:05:25.843Z"
+    },
+    {
       "id": "75e3c6b60de4ba9dd7889927480f6ec6637d96c0",
       "title": "Insta360’s New Hello Kitty Camera Changes Its Look in Sunlight",
       "titleZh": "Insta360 的新款 Hello Kitty 相机在阳光下会改变外观",
@@ -213,7 +290,7 @@
       ],
       "baseScore": 92,
       "firstSeenAt": "2026-12-31T02:40:23.486Z",
-      "lastSeenAt": "2027-01-01T08:14:50.014Z",
+      "lastSeenAt": "2027-01-01T16:43:04.818Z",
       "imageUrl": "https://the-gadgeteer.com/wp-content/uploads/2026/12/Insta360-GO-Ultra-%C3%97-Hello-Kitty-Sunshine-Edition-4K-Wearable-Vlog-Camera.jpeg",
       "imageCheckedAt": "2026-12-31T02:40:23.486Z"
     },
@@ -252,86 +329,9 @@
       ],
       "baseScore": 75,
       "firstSeenAt": "2026-12-31T18:43:38.721Z",
-      "lastSeenAt": "2027-01-01T08:14:50.014Z",
+      "lastSeenAt": "2027-01-01T16:43:04.818Z",
       "imageUrl": "https://www.provideocoalition.com/wp-content/uploads/2026_review-copy.jpg",
       "imageCheckedAt": "2026-12-31T18:43:38.721Z"
-    },
-    {
-      "id": "96050abaa5f904fc2181c931a1710a421e1c704b",
-      "title": "DJI Mini 5 Pro owners, it’s time for a software check",
-      "titleZh": "DJI Mini 5 Pro 用户，是时候进行软件检查了",
-      "summary": "The DJI Mini 5 Pro has raised the bar for what pilots can expect from a compact camera drone. A 1-inch CMOS sensor, 50MP still photography, 4K/120fps video, omnidirectional obstacle sensing and intelligent tracking make it a seriously capable aerial photography companion. And DJI is continuing to refine the experience with another firmware release, giving Mini 5 Pro owners one more reason to check that their aircraft is running the latest software. more…",
-      "summaryZh": "DJI Mini 5 Pro 提高了飞行员对紧凑型拍照无人机的期望标准。 1 英寸 CMOS 传感器、50MP 静态摄影、4K/120fps 视频、全向障碍物感应和智能跟踪使其成为真正强大的航拍伴侣。 DJI 正在通过另一个固件版本继续完善体验，让 Mini 5 Pro 用户有更多理由检查他们的飞机是否正在运行最新的软件。更多的…",
-      "url": "https://dronedj.com/2026/12/30/mini-5-pro-firmware-dji/",
-      "normalizedUrl": "https://dronedj.com/2026/12/30/mini-5-pro-firmware-dji",
-      "publishedAt": "2026-12-30T11:16:45.000Z",
-      "source": {
-        "id": "dronedj",
-        "name": "DroneDJ",
-        "category": "无人机/运动影像",
-        "priority": "P1",
-        "language": "en",
-        "region": "US"
-      },
-      "projectCategory": "运动影像与航拍",
-      "projectStage": "持续观察",
-      "projectFormat": "软件/应用",
-      "innovationScore": 85,
-      "innovationReasons": [
-        "便携形态",
-        "新产品形态"
-      ],
-      "references": [
-        {
-          "title": "DJI Mini 5 Pro owners, it’s time for a software check",
-          "url": "https://dronedj.com/2026/12/30/mini-5-pro-firmware-dji/",
-          "source": "DroneDJ",
-          "publishedAt": "2026-12-30T11:16:45.000Z"
-        }
-      ],
-      "baseScore": 85,
-      "firstSeenAt": "2026-12-31T10:49:46.489Z",
-      "lastSeenAt": "2027-01-01T08:14:50.014Z",
-      "imageUrl": "https://dronedj.com/wp-content/uploads/sites/2/2026/09/dji-mini-5-pro-fcc-ban-military-drone.jpg?quality=82&strip=all&resize=1200,628",
-      "imageCheckedAt": "2026-12-31T10:49:46.489Z"
-    },
-    {
-      "id": "0811344a74371c1d3b28a245239975a2294d5cc1",
-      "title": "Insta360 Toast gives your favorite photos a tiny new home",
-      "titleZh": "Insta360 Toast 为您最喜爱的照片提供一个小新家",
-      "summary": "For drone pilots and photography enthusiasts, capturing a spectacular shot is only half the fun. The other half is finding ways to revisit it, share it, and show it off. After all, what’s the point of that incredible aerial sunset, mountain landscape, or once-in-a-lifetime travel photo if it gets buried somewhere in your phone’s camera roll? more…",
-      "summaryZh": "对于无人机飞行员和摄影爱好者来说，捕捉壮观的照片只是乐趣的一半。另一半则寻找重新审视、分享和展示的方法。毕竟，那些令人难以置信的空中日落、山景或千载难逢的旅行照片如果被埋在手机相机胶卷中的某个地方，还有什么意义呢？更多的…",
-      "url": "https://dronedj.com/2026/12/30/insta360-toast-digital-photo-display/",
-      "normalizedUrl": "https://dronedj.com/2026/12/30/insta360-toast-digital-photo-display",
-      "publishedAt": "2026-12-30T10:57:31.000Z",
-      "source": {
-        "id": "dronedj",
-        "name": "DroneDJ",
-        "category": "无人机/运动影像",
-        "priority": "P1",
-        "language": "en",
-        "region": "US"
-      },
-      "projectCategory": "专业影像新技术",
-      "projectStage": "持续观察",
-      "projectFormat": "硬件产品",
-      "innovationScore": 73,
-      "innovationReasons": [
-        "新视角采集"
-      ],
-      "references": [
-        {
-          "title": "Insta360 Toast gives your favorite photos a tiny new home",
-          "url": "https://dronedj.com/2026/12/30/insta360-toast-digital-photo-display/",
-          "source": "DroneDJ",
-          "publishedAt": "2026-12-30T10:57:31.000Z"
-        }
-      ],
-      "baseScore": 73,
-      "firstSeenAt": "2026-12-30T15:05:25.843Z",
-      "lastSeenAt": "2027-01-01T08:14:50.014Z",
-      "imageUrl": "https://dronedj.com/wp-content/uploads/sites/2/2026/12/insta360-toast-digital-photo-display.jpg?quality=82&strip=all&resize=1200,628",
-      "imageCheckedAt": "2026-12-30T15:05:25.843Z"
     },
     {
       "id": "7a2bb1150826d1763bce8c68fd47cec750541b38",
@@ -405,7 +405,7 @@
       ],
       "baseScore": 72,
       "firstSeenAt": "2026-12-29T23:34:41.469Z",
-      "lastSeenAt": "2027-01-01T08:14:50.014Z",
+      "lastSeenAt": "2027-01-01T16:43:04.818Z",
       "imageUrl": "http://photorumors.com/wp-content/uploads/2026/12/Insta360-mirrorless-camera-might-not-be-Micro-Four-Thirds.jpeg",
       "imageCheckedAt": "2026-12-29T23:34:41.469Z"
     },
@@ -444,7 +444,7 @@
       ],
       "baseScore": 82,
       "firstSeenAt": "2026-12-29T09:30:52.184Z",
-      "lastSeenAt": "2027-01-01T08:14:50.014Z",
+      "lastSeenAt": "2027-01-01T16:43:04.818Z",
       "imageUrl": "https://media.newsshooter.com/wp-content/uploads/2026/12/CamTag.jpg",
       "imageCheckedAt": "2026-12-29T09:30:52.184Z"
     },
@@ -490,7 +490,7 @@
       ],
       "baseScore": 95,
       "firstSeenAt": "2026-12-22T11:33:05.152Z",
-      "lastSeenAt": "2027-01-01T08:14:50.014Z",
+      "lastSeenAt": "2027-01-01T16:43:04.818Z",
       "imageUrl": "https://media.newsshooter.com/wp-content/uploads/2026/12/Osmo-Film-Set.jpg",
       "imageCheckedAt": "2026-12-22T11:33:05.152Z"
     },
@@ -797,7 +797,7 @@
       ],
       "baseScore": 72,
       "firstSeenAt": "2026-12-18T17:42:59.812Z",
-      "lastSeenAt": "2027-01-01T08:14:50.014Z",
+      "lastSeenAt": "2027-01-01T16:43:04.818Z",
       "imageUrl": "https://dronedj.com/wp-content/uploads/sites/2/2026/12/new-ruko-drone-f11pro-plus-2-rc4-touchscreen-controller.jpg?quality=82&strip=all&resize=1200,628",
       "imageCheckedAt": "2026-12-18T17:42:59.812Z"
     },
@@ -1467,7 +1467,7 @@
       ],
       "baseScore": 86,
       "firstSeenAt": "2026-12-14T05:03:14.512Z",
-      "lastSeenAt": "2027-01-01T08:14:50.014Z",
+      "lastSeenAt": "2027-01-01T16:43:04.818Z",
       "imageUrl": "https://techcrunch.com/wp-content/uploads/2026/11/iphone-duo-GettyImages-2301595744.jpg?w=1024",
       "imageCheckedAt": "2026-12-14T05:03:14.512Z"
     },
@@ -1785,7 +1785,7 @@
       ],
       "baseScore": 84,
       "firstSeenAt": "2026-12-08T16:41:26.638Z",
-      "lastSeenAt": "2027-01-01T08:14:50.014Z",
+      "lastSeenAt": "2027-01-01T16:43:04.818Z",
       "imageUrl": "https://dronedj.com/wp-content/uploads/sites/2/2026/12/insta360-Snap-Remote-selfie-screen.jpg?quality=82&strip=all&resize=1200,628",
       "imageCheckedAt": "2026-12-08T16:41:26.638Z"
     },
@@ -2795,7 +2795,7 @@
       ],
       "baseScore": 88,
       "firstSeenAt": "2026-11-15T01:53:53.293Z",
-      "lastSeenAt": "2027-01-01T08:14:50.014Z",
+      "lastSeenAt": "2027-01-01T16:43:04.818Z",
       "imageUrl": "https://liliputing.com/wp-content/uploads/2026/11/librem-5v2-e1794696405875.jpg",
       "imageCheckedAt": "2026-11-15T01:53:53.293Z"
     },
@@ -3585,7 +3585,7 @@
       ],
       "baseScore": 88,
       "firstSeenAt": "2026-11-04T21:20:28.318Z",
-      "lastSeenAt": "2027-01-01T08:14:50.014Z",
+      "lastSeenAt": "2027-01-01T16:43:04.818Z",
       "imageUrl": "https://liliputing.com/wp-content/uploads/2026/11/featured-another-mini-laptop-for-distraction-free.webp",
       "imageCheckedAt": "2026-11-04T21:20:28.318Z"
     },
@@ -3706,7 +3706,7 @@
       ],
       "baseScore": 73,
       "firstSeenAt": "2026-11-03T02:54:59.857Z",
-      "lastSeenAt": "2027-01-01T08:14:50.014Z",
+      "lastSeenAt": "2027-01-01T16:43:04.818Z",
       "imageUrl": "https://liliputing.com/wp-content/uploads/2026/11/featured-zotacs-new-fanless-wildcat-lake-mini-pc-a.webp",
       "imageCheckedAt": "2026-11-03T02:54:59.857Z"
     },
@@ -7084,7 +7084,7 @@
       ],
       "baseScore": 77,
       "firstSeenAt": "2026-10-19T09:56:42.316Z",
-      "lastSeenAt": "2027-01-01T08:14:50.014Z",
+      "lastSeenAt": "2027-01-01T16:43:04.818Z",
       "imageUrl": "",
       "imageCheckedAt": "2026-10-19T09:56:42.316Z"
     },
@@ -7122,7 +7122,7 @@
       ],
       "baseScore": 85,
       "firstSeenAt": "2026-10-31T02:21:19.623Z",
-      "lastSeenAt": "2026-12-31T18:43:38.721Z",
+      "lastSeenAt": "2027-01-01T16:43:04.818Z",
       "imageUrl": "",
       "imageCheckedAt": "2026-10-31T02:21:19.623Z"
     },
@@ -7160,7 +7160,7 @@
       ],
       "baseScore": 85,
       "firstSeenAt": "2026-11-26T23:50:50.135Z",
-      "lastSeenAt": "2027-01-01T08:14:50.014Z",
+      "lastSeenAt": "2027-01-01T16:43:04.818Z",
       "imageUrl": "",
       "imageCheckedAt": "2026-11-26T23:50:50.135Z"
     }
