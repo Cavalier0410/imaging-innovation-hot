@@ -1,23 +1,23 @@
 {
-  "generatedAt": "2026-12-31T10:49:46.489Z",
-  "sourceGeneratedAt": "2026-12-31T10:49:37.928Z",
+  "generatedAt": "2027-01-01T00:31:45.060Z",
+  "sourceGeneratedAt": "2027-01-01T00:31:38.732Z",
   "criteriaVersion": 2,
   "stats": {
-    "scannedThisRun": 203,
-    "acceptedThisRun": 15,
-    "newThisRun": 1,
-    "projectCount": 174,
+    "scannedThisRun": 196,
+    "acceptedThisRun": 16,
+    "newThisRun": 0,
+    "projectCount": 178,
     "categoryCount": 7,
     "sourceCount": 24,
-    "withImageCount": 157
+    "withImageCount": 161
   },
   "categoryCounts": {
     "专业影像新技术": 63,
-    "创新光学与传感": 35,
+    "创新光学与传感": 37,
     "空间影像与显示": 32,
     "智能相机与机器人": 15,
-    "运动影像与航拍": 12,
-    "AI 与计算影像": 11,
+    "运动影像与航拍": 13,
+    "AI 与计算影像": 12,
     "便携与移动创作": 6
   },
   "projects": [
@@ -60,11 +60,129 @@
       "imageCheckedAt": "2026-12-21T15:11:19.024Z"
     },
     {
+      "id": "fce43c94368f9a90d368645636e917fd27fe6fb0",
+      "title": "Insta360 Is Developing Its First Interchangeable-Lens Mirrorless Camera",
+      "titleZh": "Insta360 正在开发首款可更换镜头无反光镜相机",
+      "summary": "For years, Insta360 has dominated the conversation around 360-degree and action cameras, carving out a reputation for clever software and pocketable hardware built for creators on the move. Now, the company appears ready to step into a much more traditional—and far more crowded—category. On Dec. 28, the board of Arashi Vision, Insta360’s parent company, officially [...] Read More... from Insta360 Is Developing Its First Interchangeable-Lens Mirrorless Camera",
+      "summaryZh": "多年来，Insta360 一直主导着 360 度和运动相机的讨论，因专为移动创作者打造的智能软件和便携式硬件而享有盛誉。现在，该公司似乎已准备好进入一个更加传统且更加拥挤的类别。 12 月 28 日，Insta360 母公司 Arashi Vision 董事会正式 [...] 阅读更多... 来自 Insta360 正在开发首款可更换镜头无反光镜相机",
+      "url": "https://www.provideocoalition.com/insta360-first-mirrorless-camera/",
+      "normalizedUrl": "https://provideocoalition.com/insta360-first-mirrorless-camera",
+      "publishedAt": "2026-12-31T15:31:36.000Z",
+      "source": {
+        "id": "provideocoalition",
+        "name": "ProVideo Coalition",
+        "category": "电影机/视频器材",
+        "priority": "P1",
+        "language": "en",
+        "region": "US"
+      },
+      "projectCategory": "运动影像与航拍",
+      "projectStage": "持续观察",
+      "projectFormat": "软件/应用",
+      "innovationScore": 87,
+      "innovationReasons": [
+        "便携形态",
+        "新视角采集",
+        "新产品形态"
+      ],
+      "references": [
+        {
+          "title": "Insta360 Is Developing Its First Interchangeable-Lens Mirrorless Camera",
+          "url": "https://www.provideocoalition.com/insta360-first-mirrorless-camera/",
+          "source": "ProVideo Coalition",
+          "publishedAt": "2026-12-31T15:31:36.000Z"
+        }
+      ],
+      "baseScore": 87,
+      "firstSeenAt": "2026-12-31T18:43:38.721Z",
+      "lastSeenAt": "2027-01-01T00:31:45.060Z",
+      "imageUrl": "https://www.provideocoalition.com/wp-content/uploads/pvc-01a2ccb9.jpg",
+      "imageCheckedAt": "2026-12-31T18:43:38.721Z"
+    },
+    {
+      "id": "ff9ff62ec5c978986a9751932c370f60ed6327d4",
+      "title": "Camera Lab Tests 2026: The Best, the Worst and a 16-Stop Surprise – Focus Check ep149",
+      "titleZh": "2026 年相机实验室测试：最好的、最差的和 16 站惊喜 – 对焦检查 ep149",
+      "summary": "Every year, Nino asks Gunther to lab test a new device with a small sensor and a fixed lens, and every year Gunther says no. But this year, he finally said yes, and the DJI Osmo Pocket 4P showed 16 stops above the noise floor. We had never seen that before, not even from the ARRI ALEXA 35. We go through all eleven Lab Tests we did this year – from the most impressive results to the most disappointing. In this special podcast episode, Nino is joined in our Vienna studio by Gunther, who runs the CineD Lab Tests together with colleagues Florian and Andreas. They work through the year […]",
+      "summaryZh": "每年，尼诺都会要求冈瑟在实验室测试一种带有小型传感器和固定镜头的新设备，但每年冈瑟都会拒绝。但今年，他终于答应了，DJI Osmo Pocket 4P 显示比本底噪声高出 16 档。我们以前从未见过这种情况，甚至在 ARRI ALEXA 35 上也没有见过。我们完成了今年所做的所有 11 项实验室测试——从最令人印象深刻的结果到最令人失望的结果。在这个特别的播客节目中，Nino 与 Gunther 一起来到了我们的维也纳工作室，Gunther 负责 CineD 实验室测试",
+      "url": "https://www.cined.com/camera-lab-tests-2026-the-best-the-worst-and-a-16-stop-surprise-focus-check-ep149/",
+      "normalizedUrl": "https://cined.com/camera-lab-tests-2026-the-best-the-worst-and-a-16-stop-surprise-focus-check-ep149",
+      "publishedAt": "2026-12-31T15:03:49.000Z",
+      "source": {
+        "id": "cined",
+        "name": "CineD",
+        "category": "电影机/视频器材",
+        "priority": "P1",
+        "language": "en",
+        "region": "Global"
+      },
+      "projectCategory": "创新光学与传感",
+      "projectStage": "持续观察",
+      "projectFormat": "硬件产品",
+      "innovationScore": 80,
+      "innovationReasons": [
+        "便携形态",
+        "新产品形态"
+      ],
+      "references": [
+        {
+          "title": "Camera Lab Tests 2026: The Best, the Worst and a 16-Stop Surprise – Focus Check ep149",
+          "url": "https://www.cined.com/camera-lab-tests-2026-the-best-the-worst-and-a-16-stop-surprise-focus-check-ep149/",
+          "source": "CineD",
+          "publishedAt": "2026-12-31T15:03:49.000Z"
+        }
+      ],
+      "baseScore": 80,
+      "firstSeenAt": "2026-12-31T18:43:38.721Z",
+      "lastSeenAt": "2027-01-01T00:31:45.060Z",
+      "imageUrl": "https://www.cined.com/content/uploads/2026/12/Focus-Check_ep149_1920x1080.jpg",
+      "imageCheckedAt": "2026-12-31T18:43:38.721Z"
+    },
+    {
+      "id": "5c6aa4e54d055fa12e0af0979caeb5e61d53f989",
+      "title": "Nikon ZRc: Could the Unidentified N2528 Be an 8K Super 35 Cinema Camera?",
+      "titleZh": "尼康ZRc：身份不明的N2528会是8K Super 35电影摄影机吗？",
+      "summary": "A Nikon digital camera registered under the internal model number N2528 remains commercially unidentified as 2026 comes to an end. While regulatory documents reveal little about its imaging capabilities, the recent introduction of Nikon’s 41-megapixel DX sensor, combined with the expanding Z CINEMA ecosystem and RED imaging technology, presents an intriguing possibility: a compact 8K Super 35 cinema camera that could sit alongside the full-frame Nikon ZR. For this analysis, we will refer to this hypothetical camera as the Nikon ZRc. The unidentified Nikon N2528 On July 22, 2026, a Nikon digital camera carrying the model number N2528 appeared in The post Nikon ZRc: Could the Unidentified N2528 Be an 8K Super 35 Cinema Camera? appeared first on Y.M.Cinema Magazine .",
+      "summaryZh": "2026 年即将结束，一款内部型号为 N2528 的尼康数码相机在商业上仍处于未知状态。虽然监管文件并未透露其成像能力，但最近推出的尼康 41 兆像素 DX 传感器，结合不断扩展的 Z CINEMA 生态系统和 RED 成像技术，呈现出一种有趣的可能性：一款紧凑型 8K Super 35 电影摄影机，可以与全画幅尼康 ZR 并驾齐驱。对于此分析，我们将参考这个假设的相机",
+      "url": "https://ymcinema.com/2026/12/31/nikon-zrc-n2528-8k-super-35-cinema-camera/",
+      "normalizedUrl": "https://ymcinema.com/2026/12/31/nikon-zrc-n2528-8k-super-35-cinema-camera",
+      "publishedAt": "2026-12-31T10:39:01.000Z",
+      "source": {
+        "id": "ymcinema",
+        "name": "Y.M.Cinema",
+        "category": "电影机/视频器材",
+        "priority": "P1",
+        "language": "en",
+        "region": "Global"
+      },
+      "projectCategory": "创新光学与传感",
+      "projectStage": "已公布",
+      "projectFormat": "硬件产品",
+      "innovationScore": 75,
+      "innovationReasons": [
+        "便携形态",
+        "模块化工作流"
+      ],
+      "references": [
+        {
+          "title": "Nikon ZRc: Could the Unidentified N2528 Be an 8K Super 35 Cinema Camera?",
+          "url": "https://ymcinema.com/2026/12/31/nikon-zrc-n2528-8k-super-35-cinema-camera/",
+          "source": "Y.M.Cinema",
+          "publishedAt": "2026-12-31T10:39:01.000Z"
+        }
+      ],
+      "baseScore": 75,
+      "firstSeenAt": "2026-12-31T18:43:38.721Z",
+      "lastSeenAt": "2027-01-01T00:31:45.060Z",
+      "imageUrl": "https://ymcinema.com/wp-content/uploads/2026/12/Nikon-ZRc-Could-the-Unidentified-N2528-Be-an-8K-Super-35-Cinema-Camera.001.webp",
+      "imageCheckedAt": "2026-12-31T18:43:38.721Z"
+    },
+    {
       "id": "75e3c6b60de4ba9dd7889927480f6ec6637d96c0",
       "title": "Insta360’s New Hello Kitty Camera Changes Its Look in Sunlight",
-      "titleZh": "Insta360’s New Hello Kitty Camera Changes Its Look in Sunlight",
+      "titleZh": "Insta360 的新款 Hello Kitty 相机在阳光下会改变外观",
       "summary": "Step outside with Insta360’s latest Hello Kitty camera and you’ll discover artwork that wasn’t visible indoors. Instead of giving its wearable camera another permanent character print, the company has incorporated a finish that reacts to ultraviolet light. Insta360 GO Ultra…",
-      "summaryZh": "Step outside with Insta360’s latest Hello Kitty camera and you’ll discover artwork that wasn’t visible indoors. Instead of giving its wearable camera another permanent character print, the company has incorporated a finish that reacts to ultraviolet light. Insta360 GO Ultra…",
+      "summaryZh": "带着 Insta360 最新的 Hello Kitty 相机走出去，您会发现在室内看不到的艺术品。该公司没有为其可穿戴相机提供另一个永久的字符打印，而是采用了一种对紫外线有反应的表面处理。 Insta360 GO 超…",
       "url": "https://the-gadgeteer.com/2026/12/30/insta360-go-ultra-hello-kitty-sunshine-edition/",
       "normalizedUrl": "https://the-gadgeteer.com/2026/12/30/insta360-go-ultra-hello-kitty-sunshine-edition",
       "publishedAt": "2026-12-31T00:00:00.000Z",
@@ -79,10 +197,11 @@
       "projectCategory": "专业影像新技术",
       "projectStage": "持续观察",
       "projectFormat": "硬件产品",
-      "innovationScore": 85,
+      "innovationScore": 92,
       "innovationReasons": [
         "便携形态",
-        "新视角采集"
+        "新视角采集",
+        "新产品形态"
       ],
       "references": [
         {
@@ -92,16 +211,55 @@
           "publishedAt": "2026-12-31T00:00:00.000Z"
         }
       ],
-      "baseScore": 85,
+      "baseScore": 92,
       "firstSeenAt": "2026-12-31T02:40:23.486Z",
-      "lastSeenAt": "2026-12-31T10:49:46.489Z",
+      "lastSeenAt": "2027-01-01T00:31:45.060Z",
       "imageUrl": "https://the-gadgeteer.com/wp-content/uploads/2026/12/Insta360-GO-Ultra-%C3%97-Hello-Kitty-Sunshine-Edition-4K-Wearable-Vlog-Camera.jpeg",
       "imageCheckedAt": "2026-12-31T02:40:23.486Z"
     },
     {
+      "id": "fd3fec644e7ac430ef4d3425a9451067543dd67d",
+      "title": "AI everywhere, camera innovations, the future of filmmaking and more for 2027 – A PVC Roundtable Discussion",
+      "titleZh": "人工智能无处不在、相机创新、电影制作的未来以及 2027 年更多内容 – PVC 圆桌讨论",
+      "summary": "AI has been as a major theme in the industry for years now, but things really were different with it in 2026. What changes did it enable or even force across production and post? How has AI impacted the job market, and how much more important is storytelling in this new era of generative AI? [...] Read More... from AI everywhere, camera innovations, the future of filmmaking and more for 2027 – A PVC Roundtable Discussion",
+      "summaryZh": "多年来，人工智能一直是行业的一个主要主题，但到了 2026 年，情况确实有所不同。它给生产和后期带来了哪些变化？人工智能如何影响就业市场？在这个生成式人工智能的新时代，讲故事有多重要？ [...] 阅读更多...人工智能无处不在、相机创新、电影制作的未来以及 2027 年更多内容 – PVC 圆桌讨论",
+      "url": "https://www.provideocoalition.com/ai-cameras-storytelling-2027-pvc-roundtable-discussion/",
+      "normalizedUrl": "https://provideocoalition.com/ai-cameras-storytelling-2027-pvc-roundtable-discussion",
+      "publishedAt": "2026-12-30T15:21:07.000Z",
+      "source": {
+        "id": "provideocoalition",
+        "name": "ProVideo Coalition",
+        "category": "电影机/视频器材",
+        "priority": "P1",
+        "language": "en",
+        "region": "US"
+      },
+      "projectCategory": "AI 与计算影像",
+      "projectStage": "持续观察",
+      "projectFormat": "硬件产品",
+      "innovationScore": 75,
+      "innovationReasons": [
+        "AI 影像",
+        "新产品形态"
+      ],
+      "references": [
+        {
+          "title": "AI everywhere, camera innovations, the future of filmmaking and more for 2027 – A PVC Roundtable Discussion",
+          "url": "https://www.provideocoalition.com/ai-cameras-storytelling-2027-pvc-roundtable-discussion/",
+          "source": "ProVideo Coalition",
+          "publishedAt": "2026-12-30T15:21:07.000Z"
+        }
+      ],
+      "baseScore": 75,
+      "firstSeenAt": "2026-12-31T18:43:38.721Z",
+      "lastSeenAt": "2027-01-01T00:31:45.060Z",
+      "imageUrl": "https://www.provideocoalition.com/wp-content/uploads/2026_review-copy.jpg",
+      "imageCheckedAt": "2026-12-31T18:43:38.721Z"
+    },
+    {
       "id": "96050abaa5f904fc2181c931a1710a421e1c704b",
       "title": "DJI Mini 5 Pro owners, it’s time for a software check",
-      "titleZh": "DJI Mini 5 Pro owners, it’s time for a software check",
+      "titleZh": "DJI Mini 5 Pro 用户，是时候进行软件检查了",
       "summary": "The DJI Mini 5 Pro has raised the bar for what pilots can expect from a compact camera drone. A 1-inch CMOS sensor, 50MP still photography, 4K/120fps video, omnidirectional obstacle sensing and intelligent tracking make it a seriously capable aerial photography companion. And DJI is continuing to refine the experience with another firmware release, giving Mini 5 Pro owners one more reason to check that their aircraft is running the latest software. more…",
       "summaryZh": "DJI Mini 5 Pro 提高了飞行员对紧凑型拍照无人机的期望标准。 1 英寸 CMOS 传感器、50MP 静态摄影、4K/120fps 视频、全向障碍物感应和智能跟踪使其成为真正强大的航拍伴侣。 DJI 正在通过另一个固件版本继续完善体验，让 Mini 5 Pro 用户有更多理由检查他们的飞机是否正在运行最新的软件。更多的…",
       "url": "https://dronedj.com/2026/12/30/mini-5-pro-firmware-dji/",
@@ -133,7 +291,7 @@
       ],
       "baseScore": 85,
       "firstSeenAt": "2026-12-31T10:49:46.489Z",
-      "lastSeenAt": "2026-12-31T10:49:46.489Z",
+      "lastSeenAt": "2027-01-01T00:31:45.060Z",
       "imageUrl": "https://dronedj.com/wp-content/uploads/sites/2/2026/09/dji-mini-5-pro-fcc-ban-military-drone.jpg?quality=82&strip=all&resize=1200,628",
       "imageCheckedAt": "2026-12-31T10:49:46.489Z"
     },
@@ -171,7 +329,7 @@
       ],
       "baseScore": 73,
       "firstSeenAt": "2026-12-30T15:05:25.843Z",
-      "lastSeenAt": "2026-12-31T10:49:46.489Z",
+      "lastSeenAt": "2027-01-01T00:31:45.060Z",
       "imageUrl": "https://dronedj.com/wp-content/uploads/sites/2/2026/12/insta360-toast-digital-photo-display.jpg?quality=82&strip=all&resize=1200,628",
       "imageCheckedAt": "2026-12-30T15:05:25.843Z"
     },
@@ -216,9 +374,9 @@
     {
       "id": "cec679b9e45d6382aa9bb1aa9383a88f681635d9",
       "title": "Follow-up: Insta360’s upcoming mirrorless camera might not be Micro Four Thirds after all",
-      "titleZh": "Follow-up: Insta360’s upcoming mirrorless camera might not be Micro Four Thirds after all",
+      "titleZh": "后续：Insta360即将推出的无反光镜相机可能不是Micro Three Threes",
       "summary": "Following our earlier report on Insta360’s new investor filing confirming its first interchangeable-lens mirrorless camera, the company might not use the Micro Four Thirds mount after all. Earlier this year, Insta360 CEO JK Liu confirmed the company is working on two mirrorless cameras, promising that one will have a shape no one has ever […] The post Follow-up: Insta360’s upcoming mirrorless camera might not be Micro Four Thirds after all appeared first on Photo Rumors . Related posts: Insta360 confirms its first interchangeable-lens mirrorless camera in a new investor filing The latest Insta360 Luna camera rumors Insta360 Luna Ultra camera officially announced",
-      "summaryZh": "Following our earlier report on Insta360’s new investor filing confirming its first interchangeable-lens mirrorless camera, the company might not use the Micro Four Thirds mount after all. Earlier this year, Insta360 CEO JK Liu confirmed the company is working on two mirrorless cameras, promising that one will have a shape no one has ever […] The post Follow-up: Insta360’s upcoming mirrorless camera might not be Micro Four Thirds after all appeared first on Photo Rumors . Related posts: Insta360 confirms its first",
+      "summaryZh": "继我们之前关于 Insta360 新投资者提交的报告确认其首款可互换镜头无反光镜相机后，该公司可能根本不会使用微型三分之四安装座。今年早些时候，Insta360 首席执行官 JK Liu 证实该公司正在开发两款无反光镜相机，并承诺其中一款将具有前所未有的形状 […] 后续报道：Insta360 即将推出的无反光镜相机可能不是 Micro Three Thirds，毕竟首先出现在 Photo Rumors 上。相关文章：Insta360 确认其首个",
       "url": "https://photorumors.com/2026/12/29/follow-up-insta360s-upcoming-mirrorless-camera-might-not-be-micro-four-thirds-after-all/",
       "normalizedUrl": "https://photorumors.com/2026/12/29/follow-up-insta360s-upcoming-mirrorless-camera-might-not-be-micro-four-thirds-after-all",
       "publishedAt": "2026-12-29T21:45:04.000Z",
@@ -247,7 +405,7 @@
       ],
       "baseScore": 72,
       "firstSeenAt": "2026-12-29T23:34:41.469Z",
-      "lastSeenAt": "2026-12-31T10:49:46.489Z",
+      "lastSeenAt": "2027-01-01T00:31:45.060Z",
       "imageUrl": "http://photorumors.com/wp-content/uploads/2026/12/Insta360-mirrorless-camera-might-not-be-Micro-Four-Thirds.jpeg",
       "imageCheckedAt": "2026-12-29T23:34:41.469Z"
     },
@@ -286,7 +444,7 @@
       ],
       "baseScore": 82,
       "firstSeenAt": "2026-12-29T09:30:52.184Z",
-      "lastSeenAt": "2026-12-31T10:49:46.489Z",
+      "lastSeenAt": "2027-01-01T00:31:45.060Z",
       "imageUrl": "https://media.newsshooter.com/wp-content/uploads/2026/12/CamTag.jpg",
       "imageCheckedAt": "2026-12-29T09:30:52.184Z"
     },
@@ -332,7 +490,7 @@
       ],
       "baseScore": 95,
       "firstSeenAt": "2026-12-22T11:33:05.152Z",
-      "lastSeenAt": "2026-12-31T10:49:46.489Z",
+      "lastSeenAt": "2027-01-01T00:31:45.060Z",
       "imageUrl": "https://media.newsshooter.com/wp-content/uploads/2026/12/Osmo-Film-Set.jpg",
       "imageCheckedAt": "2026-12-22T11:33:05.152Z"
     },
@@ -639,7 +797,7 @@
       ],
       "baseScore": 72,
       "firstSeenAt": "2026-12-18T17:42:59.812Z",
-      "lastSeenAt": "2026-12-31T10:49:46.489Z",
+      "lastSeenAt": "2027-01-01T00:31:45.060Z",
       "imageUrl": "https://dronedj.com/wp-content/uploads/sites/2/2026/12/new-ruko-drone-f11pro-plus-2-rc4-touchscreen-controller.jpg?quality=82&strip=all&resize=1200,628",
       "imageCheckedAt": "2026-12-18T17:42:59.812Z"
     },
@@ -1309,7 +1467,7 @@
       ],
       "baseScore": 86,
       "firstSeenAt": "2026-12-14T05:03:14.512Z",
-      "lastSeenAt": "2026-12-31T10:49:46.489Z",
+      "lastSeenAt": "2027-01-01T00:31:45.060Z",
       "imageUrl": "https://techcrunch.com/wp-content/uploads/2026/11/iphone-duo-GettyImages-2301595744.jpg?w=1024",
       "imageCheckedAt": "2026-12-14T05:03:14.512Z"
     },
@@ -1627,7 +1785,7 @@
       ],
       "baseScore": 84,
       "firstSeenAt": "2026-12-08T16:41:26.638Z",
-      "lastSeenAt": "2026-12-31T10:49:46.489Z",
+      "lastSeenAt": "2027-01-01T00:31:45.060Z",
       "imageUrl": "https://dronedj.com/wp-content/uploads/sites/2/2026/12/insta360-Snap-Remote-selfie-screen.jpg?quality=82&strip=all&resize=1200,628",
       "imageCheckedAt": "2026-12-08T16:41:26.638Z"
     },
@@ -2637,7 +2795,7 @@
       ],
       "baseScore": 88,
       "firstSeenAt": "2026-11-15T01:53:53.293Z",
-      "lastSeenAt": "2026-12-31T10:49:46.489Z",
+      "lastSeenAt": "2027-01-01T00:31:45.060Z",
       "imageUrl": "https://liliputing.com/wp-content/uploads/2026/11/librem-5v2-e1794696405875.jpg",
       "imageCheckedAt": "2026-11-15T01:53:53.293Z"
     },
@@ -3427,7 +3585,7 @@
       ],
       "baseScore": 88,
       "firstSeenAt": "2026-11-04T21:20:28.318Z",
-      "lastSeenAt": "2026-12-31T10:49:46.489Z",
+      "lastSeenAt": "2027-01-01T00:31:45.060Z",
       "imageUrl": "https://liliputing.com/wp-content/uploads/2026/11/featured-another-mini-laptop-for-distraction-free.webp",
       "imageCheckedAt": "2026-11-04T21:20:28.318Z"
     },
@@ -3548,7 +3706,7 @@
       ],
       "baseScore": 73,
       "firstSeenAt": "2026-11-03T02:54:59.857Z",
-      "lastSeenAt": "2026-12-31T10:49:46.489Z",
+      "lastSeenAt": "2027-01-01T00:31:45.060Z",
       "imageUrl": "https://liliputing.com/wp-content/uploads/2026/11/featured-zotacs-new-fanless-wildcat-lake-mini-pc-a.webp",
       "imageCheckedAt": "2026-11-03T02:54:59.857Z"
     },
@@ -6926,16 +7084,16 @@
       ],
       "baseScore": 77,
       "firstSeenAt": "2026-10-19T09:56:42.316Z",
-      "lastSeenAt": "2026-12-31T10:49:46.489Z",
+      "lastSeenAt": "2026-12-31T18:43:38.721Z",
       "imageUrl": "",
       "imageCheckedAt": "2026-10-19T09:56:42.316Z"
     },
     {
       "id": "fd10189ce5c21a22ac2ff293c0f41b2b8d4e1a62",
       "title": "Film Carrier MK1: 35mm Roll Film Holder for Camera Scanning - Kickstarter",
-      "titleZh": "Film Carrier MK1: 35mm Roll Film Holder for Camera Scanning - Kickstarter",
+      "titleZh": "胶片支架 MK1：用于相机扫描的 35 毫米胶片卷支架 - Kickstarter",
       "summary": "Film Carrier MK1: 35mm Roll Film Holder for Camera Scanning &nbsp;&nbsp; Kickstarter",
-      "summaryZh": "Film Carrier MK1: 35mm Roll Film Holder for Camera Scanning &nbsp;&nbsp; Kickstarter",
+      "summaryZh": "胶片支架 MK1：用于相机扫描的 35 毫米胶片卷支架 Kickstarter",
       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPQ3BFd0NHbHhza3NQMVpCcWVyTW5CbE1uanFFRGJlUTJCQTVKcXYxZmtrNWQxYTRNOUxmLXFUV1lIaUN3eERwVmppMThZOFMxWWJLeGc2YTRuUWhWaHY1TXNlQlRWT1NfMjV2U2lkczlTeU5DUFlzN0REdVptenBLY0FZeGFMM3pqekh1UGdqNzl0dEZfRjFkMGJDRmZqa2loaU0tQmhCdndrckEyR2xF?oc=5",
       "normalizedUrl": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPQ3BFd0NHbHhza3NQMVpCcWVyTW5CbE1uanFFRGJlUTJCQTVKcXYxZmtrNWQxYTRNOUxmLXFUV1lIaUN3eERwVmppMThZOFMxWWJLeGc2YTRuUWhWaHY1TXNlQlRWT1NfMjV2U2lkczlTeU5DUFlzN0REdVptenBLY0FZeGFMM3pqekh1UGdqNzl0dEZfRjFkMGJDRmZqa2loaU0tQmhCdndrckEyR2xF?oc=5",
       "publishedAt": "2020-12-14T08:00:00.000Z",
@@ -6964,7 +7122,7 @@
       ],
       "baseScore": 85,
       "firstSeenAt": "2026-10-31T02:21:19.623Z",
-      "lastSeenAt": "2026-12-31T10:49:46.489Z",
+      "lastSeenAt": "2026-12-31T18:43:38.721Z",
       "imageUrl": "",
       "imageCheckedAt": "2026-10-31T02:21:19.623Z"
     },
@@ -7002,7 +7160,7 @@
       ],
       "baseScore": 85,
       "firstSeenAt": "2026-11-26T23:50:50.135Z",
-      "lastSeenAt": "2026-12-31T10:49:46.489Z",
+      "lastSeenAt": "2026-12-31T18:43:38.721Z",
       "imageUrl": "",
       "imageCheckedAt": "2026-11-26T23:50:50.135Z"
     }
