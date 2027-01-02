@@ -1,19 +1,19 @@
 {
-  "generatedAt": "2027-01-01T16:43:04.818Z",
-  "sourceGeneratedAt": "2027-01-01T16:42:58.760Z",
+  "generatedAt": "2027-01-01T22:44:10.680Z",
+  "sourceGeneratedAt": "2027-01-01T22:44:04.080Z",
   "criteriaVersion": 2,
   "stats": {
-    "scannedThisRun": 197,
-    "acceptedThisRun": 18,
-    "newThisRun": 0,
-    "projectCount": 178,
+    "scannedThisRun": 200,
+    "acceptedThisRun": 19,
+    "newThisRun": 1,
+    "projectCount": 179,
     "categoryCount": 7,
     "sourceCount": 24,
-    "withImageCount": 161
+    "withImageCount": 162
   },
   "categoryCounts": {
     "专业影像新技术": 63,
-    "创新光学与传感": 37,
+    "创新光学与传感": 38,
     "空间影像与显示": 32,
     "智能相机与机器人": 15,
     "运动影像与航拍": 13,
@@ -60,6 +60,46 @@
       "imageCheckedAt": "2026-12-21T15:11:19.024Z"
     },
     {
+      "id": "588727e4df1de647481c4744decd73bd64eb3337",
+      "title": "Gpixel Introduces a 52MP 8K Micro Four Thirds Cinema Sensor",
+      "titleZh": "Gpixel Introduces a 52MP 8K Micro Four Thirds Cinema Sensor",
+      "summary": "Gpixel has introduced the GCINE2252, a new 52-megapixel Micro Four Thirds back-illuminated CMOS image sensor designed for professional and high-end consumer cameras. Announced on December 31, 2026, the sensor combines 8K video at 30 fps, 4K at 120 fps, up to 15 stops of dynamic range in binned 4K, single-exposure HDR, and all-pixel phase-detection autofocus. Beyond its specifications, the announcement represents an interesting development for the Micro Four Thirds ecosystem and the future of compact cinema cameras. A new sensor designed for filmmakers The GCINE2252 belongs to Gpixel’s GCINE family of high-performance CMOS image sensors developed specifically for professional and The post Gpixel Introduces a 52MP 8K Micro Four Thirds Cinema Sensor appeared first on Y.M.Cinema Magazine .",
+      "summaryZh": "Gpixel has introduced the GCINE2252, a new 52-megapixel Micro Four Thirds back-illuminated CMOS image sensor designed for professional and high-end consumer cameras. Announced on December 31, 2026, the sensor combines 8K video at 30 fps, 4K at 120 fps, up to 15 stops of dynamic range in binned 4K, single-exposure HDR, and all-pixel phase-detection autofocus. Beyond its specifications, the announcement represents an interesting development for the Micro Four Thirds ecosystem and the future of compact cinema cameras.",
+      "url": "https://ymcinema.com/2027/01/01/gpixel-8k-micro-four-thirds-cinema-sensor/",
+      "normalizedUrl": "https://ymcinema.com/2027/01/01/gpixel-8k-micro-four-thirds-cinema-sensor",
+      "publishedAt": "2027-01-01T09:40:16.000Z",
+      "source": {
+        "id": "ymcinema",
+        "name": "Y.M.Cinema",
+        "category": "电影机/视频器材",
+        "priority": "P1",
+        "language": "en",
+        "region": "Global"
+      },
+      "projectCategory": "创新光学与传感",
+      "projectStage": "已公布",
+      "projectFormat": "硬件产品",
+      "innovationScore": 88,
+      "innovationReasons": [
+        "便携形态",
+        "新型光学与传感",
+        "模块化工作流"
+      ],
+      "references": [
+        {
+          "title": "Gpixel Introduces a 52MP 8K Micro Four Thirds Cinema Sensor",
+          "url": "https://ymcinema.com/2027/01/01/gpixel-8k-micro-four-thirds-cinema-sensor/",
+          "source": "Y.M.Cinema",
+          "publishedAt": "2027-01-01T09:40:16.000Z"
+        }
+      ],
+      "baseScore": 88,
+      "firstSeenAt": "2027-01-01T22:44:10.680Z",
+      "lastSeenAt": "2027-01-01T22:44:10.680Z",
+      "imageUrl": "https://ymcinema.com/wp-content/uploads/2027/01/Gpixel-Introduces-a-52MP-8K-Micro-Four-Thirds-Cinema-Sensor.001.webp",
+      "imageCheckedAt": "2027-01-01T22:44:10.680Z"
+    },
+    {
       "id": "fce43c94368f9a90d368645636e917fd27fe6fb0",
       "title": "Insta360 Is Developing Its First Interchangeable-Lens Mirrorless Camera",
       "titleZh": "Insta360 正在开发首款可更换镜头无反光镜相机",
@@ -95,7 +135,7 @@
       ],
       "baseScore": 87,
       "firstSeenAt": "2026-12-31T18:43:38.721Z",
-      "lastSeenAt": "2027-01-01T16:43:04.818Z",
+      "lastSeenAt": "2027-01-01T22:44:10.680Z",
       "imageUrl": "https://www.provideocoalition.com/wp-content/uploads/pvc-01a2ccb9.jpg",
       "imageCheckedAt": "2026-12-31T18:43:38.721Z"
     },
@@ -134,7 +174,7 @@
       ],
       "baseScore": 80,
       "firstSeenAt": "2026-12-31T18:43:38.721Z",
-      "lastSeenAt": "2027-01-01T16:43:04.818Z",
+      "lastSeenAt": "2027-01-01T22:44:10.680Z",
       "imageUrl": "https://www.cined.com/content/uploads/2026/12/Focus-Check_ep149_1920x1080.jpg",
       "imageCheckedAt": "2026-12-31T18:43:38.721Z"
     },
@@ -173,7 +213,7 @@
       ],
       "baseScore": 75,
       "firstSeenAt": "2026-12-31T18:43:38.721Z",
-      "lastSeenAt": "2027-01-01T08:14:50.014Z",
+      "lastSeenAt": "2027-01-01T22:44:10.680Z",
       "imageUrl": "https://ymcinema.com/wp-content/uploads/2026/12/Nikon-ZRc-Could-the-Unidentified-N2528-Be-an-8K-Super-35-Cinema-Camera.001.webp",
       "imageCheckedAt": "2026-12-31T18:43:38.721Z"
     },
@@ -212,7 +252,7 @@
       ],
       "baseScore": 85,
       "firstSeenAt": "2026-12-31T10:49:46.489Z",
-      "lastSeenAt": "2027-01-01T16:43:04.818Z",
+      "lastSeenAt": "2027-01-01T22:44:10.680Z",
       "imageUrl": "https://dronedj.com/wp-content/uploads/sites/2/2026/09/dji-mini-5-pro-fcc-ban-military-drone.jpg?quality=82&strip=all&resize=1200,628",
       "imageCheckedAt": "2026-12-31T10:49:46.489Z"
     },
@@ -250,7 +290,7 @@
       ],
       "baseScore": 73,
       "firstSeenAt": "2026-12-30T15:05:25.843Z",
-      "lastSeenAt": "2027-01-01T16:43:04.818Z",
+      "lastSeenAt": "2027-01-01T22:44:10.680Z",
       "imageUrl": "https://dronedj.com/wp-content/uploads/sites/2/2026/12/insta360-toast-digital-photo-display.jpg?quality=82&strip=all&resize=1200,628",
       "imageCheckedAt": "2026-12-30T15:05:25.843Z"
     },
@@ -329,7 +369,7 @@
       ],
       "baseScore": 75,
       "firstSeenAt": "2026-12-31T18:43:38.721Z",
-      "lastSeenAt": "2027-01-01T16:43:04.818Z",
+      "lastSeenAt": "2027-01-01T22:44:10.680Z",
       "imageUrl": "https://www.provideocoalition.com/wp-content/uploads/2026_review-copy.jpg",
       "imageCheckedAt": "2026-12-31T18:43:38.721Z"
     },
@@ -405,7 +445,7 @@
       ],
       "baseScore": 72,
       "firstSeenAt": "2026-12-29T23:34:41.469Z",
-      "lastSeenAt": "2027-01-01T16:43:04.818Z",
+      "lastSeenAt": "2027-01-01T22:44:10.680Z",
       "imageUrl": "http://photorumors.com/wp-content/uploads/2026/12/Insta360-mirrorless-camera-might-not-be-Micro-Four-Thirds.jpeg",
       "imageCheckedAt": "2026-12-29T23:34:41.469Z"
     },
@@ -444,7 +484,7 @@
       ],
       "baseScore": 82,
       "firstSeenAt": "2026-12-29T09:30:52.184Z",
-      "lastSeenAt": "2027-01-01T16:43:04.818Z",
+      "lastSeenAt": "2027-01-01T22:44:10.680Z",
       "imageUrl": "https://media.newsshooter.com/wp-content/uploads/2026/12/CamTag.jpg",
       "imageCheckedAt": "2026-12-29T09:30:52.184Z"
     },
@@ -490,7 +530,7 @@
       ],
       "baseScore": 95,
       "firstSeenAt": "2026-12-22T11:33:05.152Z",
-      "lastSeenAt": "2027-01-01T16:43:04.818Z",
+      "lastSeenAt": "2027-01-01T22:44:10.680Z",
       "imageUrl": "https://media.newsshooter.com/wp-content/uploads/2026/12/Osmo-Film-Set.jpg",
       "imageCheckedAt": "2026-12-22T11:33:05.152Z"
     },
@@ -797,7 +837,7 @@
       ],
       "baseScore": 72,
       "firstSeenAt": "2026-12-18T17:42:59.812Z",
-      "lastSeenAt": "2027-01-01T16:43:04.818Z",
+      "lastSeenAt": "2027-01-01T22:44:10.680Z",
       "imageUrl": "https://dronedj.com/wp-content/uploads/sites/2/2026/12/new-ruko-drone-f11pro-plus-2-rc4-touchscreen-controller.jpg?quality=82&strip=all&resize=1200,628",
       "imageCheckedAt": "2026-12-18T17:42:59.812Z"
     },
@@ -1467,7 +1507,7 @@
       ],
       "baseScore": 86,
       "firstSeenAt": "2026-12-14T05:03:14.512Z",
-      "lastSeenAt": "2027-01-01T16:43:04.818Z",
+      "lastSeenAt": "2027-01-01T22:44:10.680Z",
       "imageUrl": "https://techcrunch.com/wp-content/uploads/2026/11/iphone-duo-GettyImages-2301595744.jpg?w=1024",
       "imageCheckedAt": "2026-12-14T05:03:14.512Z"
     },
@@ -1785,7 +1825,7 @@
       ],
       "baseScore": 84,
       "firstSeenAt": "2026-12-08T16:41:26.638Z",
-      "lastSeenAt": "2027-01-01T16:43:04.818Z",
+      "lastSeenAt": "2027-01-01T22:44:10.680Z",
       "imageUrl": "https://dronedj.com/wp-content/uploads/sites/2/2026/12/insta360-Snap-Remote-selfie-screen.jpg?quality=82&strip=all&resize=1200,628",
       "imageCheckedAt": "2026-12-08T16:41:26.638Z"
     },
@@ -2795,7 +2835,7 @@
       ],
       "baseScore": 88,
       "firstSeenAt": "2026-11-15T01:53:53.293Z",
-      "lastSeenAt": "2027-01-01T16:43:04.818Z",
+      "lastSeenAt": "2027-01-01T22:44:10.680Z",
       "imageUrl": "https://liliputing.com/wp-content/uploads/2026/11/librem-5v2-e1794696405875.jpg",
       "imageCheckedAt": "2026-11-15T01:53:53.293Z"
     },
@@ -3585,7 +3625,7 @@
       ],
       "baseScore": 88,
       "firstSeenAt": "2026-11-04T21:20:28.318Z",
-      "lastSeenAt": "2027-01-01T16:43:04.818Z",
+      "lastSeenAt": "2027-01-01T22:44:10.680Z",
       "imageUrl": "https://liliputing.com/wp-content/uploads/2026/11/featured-another-mini-laptop-for-distraction-free.webp",
       "imageCheckedAt": "2026-11-04T21:20:28.318Z"
     },
@@ -3706,7 +3746,7 @@
       ],
       "baseScore": 73,
       "firstSeenAt": "2026-11-03T02:54:59.857Z",
-      "lastSeenAt": "2027-01-01T16:43:04.818Z",
+      "lastSeenAt": "2027-01-01T22:44:10.680Z",
       "imageUrl": "https://liliputing.com/wp-content/uploads/2026/11/featured-zotacs-new-fanless-wildcat-lake-mini-pc-a.webp",
       "imageCheckedAt": "2026-11-03T02:54:59.857Z"
     },
@@ -7084,7 +7124,7 @@
       ],
       "baseScore": 77,
       "firstSeenAt": "2026-10-19T09:56:42.316Z",
-      "lastSeenAt": "2027-01-01T16:43:04.818Z",
+      "lastSeenAt": "2027-01-01T22:44:10.680Z",
       "imageUrl": "",
       "imageCheckedAt": "2026-10-19T09:56:42.316Z"
     },
@@ -7122,7 +7162,7 @@
       ],
       "baseScore": 85,
       "firstSeenAt": "2026-10-31T02:21:19.623Z",
-      "lastSeenAt": "2027-01-01T16:43:04.818Z",
+      "lastSeenAt": "2027-01-01T22:44:10.680Z",
       "imageUrl": "",
       "imageCheckedAt": "2026-10-31T02:21:19.623Z"
     },
@@ -7160,7 +7200,7 @@
       ],
       "baseScore": 85,
       "firstSeenAt": "2026-11-26T23:50:50.135Z",
-      "lastSeenAt": "2027-01-01T16:43:04.818Z",
+      "lastSeenAt": "2027-01-01T22:44:10.680Z",
       "imageUrl": "",
       "imageCheckedAt": "2026-11-26T23:50:50.135Z"
     }
